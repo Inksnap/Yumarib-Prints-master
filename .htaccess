@@ -1,0 +1,22 @@
+Options +FollowSymLinks
+RewriteEngine on 
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [NC,L]
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.*)$ $1.html [NC,L]
+ErrorDocument 404 https://yumaribprints.com/404
+Rewriterule ^error_page$ 404.html 
+Rewriterule ^yumarib-home$ home.html
+Rewriterule ^about-yumaribprints$ about-yumaribprints.html
+Rewriterule ^tshirts-printing$ tshirts.html
+Rewriterule ^contact-us$ contact-us.html
+
+
+##Force SSL
+#Normal way (in case you need to deploy to NON-heroku)
+RewriteCond %{HTTPS} !=on
+#Heroku way
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+#If neither above conditions are met, redirect to https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
