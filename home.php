@@ -1,14 +1,14 @@
 <html lang="en">
 
 <head>
-    <title>Yumarib Prints | Printing Company in Lagos, Nigeria.</title>
+    <title>Yumarib Prints | Printing Services Near You in Lagos Nigeria</title>
     <!-- Meta Tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="author" content="Alubankudi Idris Akorede">
-    <meta name="description" content="Creative digital printing company in Lagos, Nigeria.">
+    <meta name="keywords" content="printing services in lagos nigeria, printing company near me, printing services around me, branding company in lagos, shomolu printing, yaba printing, ikeja printing, lekki printing, yumarib prints"><meta name="author" content="Oladipo Azeez Olaniyi / Idris Alubankudi">
+    <meta name="description" content="Looking for printing services in Lagos? Yumarib Prints offers fast branding, packaging and custom printing in Shomolu, Yaba, Surulere, Ikeja, Lekki with nationwide delivery.">
 
-    <!--Start of Tawk.to Script-->
+    <!-- SEO START --><link rel="canonical" href="https://www.yumaribprints.com/"><meta property="og:title" content="Yumarib Prints | Printing Services Near You in Lagos Nigeria"><meta property="og:description" content="Looking for printing services in Lagos? Yumarib Prints offers fast branding, packaging and custom printing in Shomolu, Yaba, Surulere, Ikeja, Lekki with nationwide delivery."><meta property="og:type" content="website"><meta property="og:url" content="https://www.yumaribprints.com/"><meta property="og:image" content="https://www.yumaribprints.com/assets/products/Branding%20identity%20design%20and%20printing%20in%20lagos%20nigeria.png"><meta property="og:image:alt" content="Yumarib Prints"><meta property="og:site_name" content="Yumarib Prints"><meta property="og:locale" content="en_NG"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Yumarib Prints | Printing Services Near You in Lagos Nigeria"><meta name="twitter:description" content="Looking for printing services in Lagos? Yumarib Prints offers fast branding, packaging and custom printing in Shomolu, Yaba, Surulere, Ikeja, Lekki with nationwide delivery."><meta name="twitter:image" content="https://www.yumaribprints.com/assets/products/Branding%20identity%20design%20and%20printing%20in%20lagos%20nigeria.png"><meta name="geo.region" content="NG-LA"><meta name="geo.placename" content="Lagos, Nigeria"><meta name="geo.position" content="6.5244;3.3792"><meta name="ICBM" content="6.5244, 3.3792"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://www.yumaribprints.com/#organization", "name": "Yumarib Prints", "url": "https://www.yumaribprints.com", "logo": "https://www.yumaribprints.com/assets/logo%26favicon/yumarib-concept-brand-logo.png", "image": "https://www.yumaribprints.com/assets/products/Branding%20identity%20design%20and%20printing%20in%20lagos%20nigeria.png", "description": "Looking for printing services in Lagos? Yumarib Prints offers fast branding, packaging and custom printing in Shomolu, Yaba, Surulere, Ikeja, Lekki with nationwide delivery.", "email": "mailto:yumaribprints@gmail.com", "telephone": "+2349133654044", "priceRange": "₦₦", "sameAs": ["https://www.instagram.com/yumarib_prints/", "https://twitter.com/PrintsYumarib", "https://wa.me/2349133654044"], "address": {"@type": "PostalAddress", "streetAddress": "34, Oguntolu Street, Shomolu", "addressLocality": "Shomolu", "addressRegion": "Lagos", "addressCountry": "NG"}, "geo": {"@type": "GeoCoordinates", "latitude": 6.5244, "longitude": 3.3792}, "areaServed": [{"@type": "City", "name": "Lagos"}, {"@type": "City", "name": "Shomolu"}, {"@type": "City", "name": "Yaba"}, {"@type": "City", "name": "Surulere"}, {"@type": "City", "name": "Ikeja"}, {"@type": "City", "name": "Lekki"}, {"@type": "City", "name": "Victoria Island"}, {"@type": "City", "name": "Ikoyi"}], "openingHours": "Mo-Sa 09:00-19:30"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.yumaribprints.com/"}, {"@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.yumaribprints.com/products.html"}, {"@type": "ListItem", "position": 3, "name": "Our Products", "item": "https://www.yumaribprints.com/"}]}, {"@type": "WebSite", "name": "Yumarib Prints", "url": "https://www.yumaribprints.com/", "description": "Looking for printing services in Lagos? Yumarib Prints offers fast branding, packaging and custom printing in Shomolu, Yaba, Surulere, Ikeja, Lekki with nationwide delivery.", "publisher": {"@id": "https://www.yumaribprints.com/#organization"}}]}</script><!-- SEO END --><!--Start of Tawk.to Script-->
 <script type="text/javascript">
 var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
 (function(){
@@ -20,8 +20,38 @@ s1.setAttribute('crossorigin','*');
 s0.parentNode.insertBefore(s1,s0);
 })();
 </script>
-<!--End of Tawk.to Script-->
-    
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What printing services does Yumarib Prints offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We offer comprehensive printing services including custom t-shirts, business cards, banners, brochures, souvenirs, corporate branding, packaging, and large format printing. We serve clients across Lagos and Nigeria with nationwide delivery."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take to complete printing orders?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Standard orders take 3-5 working days within Lagos. For complex projects or bulk orders, turnaround time may vary. Rush orders are available upon request."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer nationwide delivery?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we offer nationwide delivery across Nigeria using reliable courier services. Delivery time varies by location - typically 5-7 working days for states outside Lagos."
+      }
+    }
+  ]
+}
+</script>
     <!-- Favicon -->
     <link rel="shortcut icon" href="assets/logo&favicon/yumarib-favicon-logo.png">
 
@@ -53,141 +83,24 @@ s0.parentNode.insertBefore(s1,s0);
 				<span class="navbar-toggler-icon"></span>
 			</button>
 
-               <!-- Main navbar START --> <div class="collapse navbar-collapse" id="navbarCollapse"> <ul class="navbar-nav navbar-nav-scroll me-auto"> <!-- Nav item 1 Demos --> <li class="nav-item dropdown"> <a class="nav-link" href="home.html" id="homeMenu" aria-expanded="false">HOME</a> </li> <li class="nav-item dropdown"> <a class="nav-link" href="products.html" id="productsMenu" aria-expanded="false">PRODUCTS</a> </li> <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle active" href="#" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">SOUVENIRS</a> <ul class="dropdown-menu" aria-labelledby="pagesMenu"> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle active" href="#">Branded Gifts</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-handfan-printing.html">Custom Handfan</a> </li> <li> <a class="dropdown-item active" href="custom-pen.html">Custom Pen</a> </li> <li> <a class="dropdown-item" href="branded-mouse-printing.html">Branded Mouse</a> </li> <li> <a class="dropdown-item" href="branded-keyholder-printing.html">Branded Keyholder</a> </li> <li> <a class="dropdown-item" href="wedding-handfan-printing.html">Wedding Handfan</a> </li> <li> <a class="dropdown-item" href="custom-mousepad-printing.html">Custom Mousepad</a> </li> <li> <a class="dropdown-item" href="branded-throw-pillow.html">Throw Pillow</a> </li> <li> <a class="dropdown-item" href="throw-pillow-printing.html">Throw Pillow</a> </li> <li> <a class="dropdown-item" href="custom-phone-pouch-printing.html">Custom Phone Pouch</a> </li> <li> <a class="dropdown-item" href="custom-pop-socket-printing.html">Custom Pop Socket</a> </li> <li> <a class="dropdown-item" href="water-bottle-printing.html">Water Bottle</a> </li> <li> <a class="dropdown-item" href="aluminum-bottle-printing.html">Aluminum Bottle</a> </li> <li> <a class="dropdown-item" href="suction-mug-printing.html">Suction mug</a> </li> <li> <a class="dropdown-item" href="custom-flash-drive-printing.html">Custom Flashdrive</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Jotter & Notepads</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="soft-cover-jotter-printing.html">Soft Cover Jotter</a> </li> <li> <a class="dropdown-item" href="hard-cover-jotter-printing.html">Hard Cover Jotter</a> </li> <li> <a class="dropdown-item" href="#">Wedding Jotter</a> </li> <li> <a class="dropdown-item" href="#">Magnetic Pen Hold Notepad</a> </li> <li> <a class="dropdown-item" href="custom-diary-printing.html">Custom Diary</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Custom Bags</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="paper-bag-printing.html">Paper Bag</a> </li> <li> <a class="dropdown-item" href="paper-bag-printing.html">Kraft Paper Bag</a> </li> <li> <a class="dropdown-item" href="tote-bag-printing.html">Tote Bag</a> </li> <li> <a class="dropdown-item" href="drawstring-bag-printing.html">Drawstring Bag</a> </li> <li> <a class="dropdown-item" href="paper-bag-printing.html">Wine Paper Bag</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Custom Calendars</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="table-calendar-printing.html">Table Calendar</a> </li> <li> <a class="dropdown-item" href="wall-calendar-printing.html">Wall Calendar</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Caps</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-face-cap.html">Face Cap</a> </li> <li> <a class="dropdown-item" href="snapback-cap-printing.html">Snapback Cap</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle">Custom Mugs</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-mug">Coated Mug</a> </li> <li> <a class="dropdown-item" href="magic-mug-printing.html">Magic Mug</a> </li> <li> <a class="dropdown-item" href="#">Mirror Lid Mug</a> </li> <li> <a class="dropdown-item" href="travel-mug-printing.html">Travel Mug</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Branded Umbrella</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-umbrella-printing.html">Custom Umbrella</a> </li> <li> <a class="dropdown-item" href="bottle-shaped-umbrella-printing.html">Bottle-Shaped Umbrella</a> </li> </ul> </li> </li> </ul> </li>
-<li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle active" href="#" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">BRANDING & PACKAGING</a>
-                            <ul class="dropdown-menu" aria-labelledby="pagesMenu">
-                               
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle active" href="#">Clothing & Apparel</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="t-shirts.html">Roundneck T-shirt</a> </li>
-                                            <li> <a class="dropdown-item" href="custom-polo-tshirt">Polo T-shirt</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Vneck T-shirt</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Corporate Tshirt</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Safety Jacket</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Varsity Jacket</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Custom Hoodies</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Custom Sweatshirt</a> </li>
-
-                                        </ul>
-                                    </li> <!-- Dropdown submenu -->
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle" href="#">Large Formats</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Custom Roll-Up Banner</a> </li>
-                                            <li> <a class="dropdown-item" href="#">X-Banner</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Sticker Label</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Vehicle Branding</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Pop Up Display Banner</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Bunting Flags</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Teardrop Banner</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Counter Table</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Gazebo Tent</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Lamp Post Banner</a> </li>
-                                            <li> <a class="dropdown-item" href="#">POS Display Stand</a> </li>
-
-                                        </ul>
-                                    </li>
-                        <!-- Dropdown submenu -->
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle" href="#">Cards and Tags</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="custom-business-cards.html">Business Card</a> </li>
-                                            <li> <a class="dropdown-item" href="#">ID Card</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Plastic Business Card</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Thank You Card</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Custom Lanyard</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Woven Label</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Name Tag</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Component Badge</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Door Hanger</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Custom Lapel Pin</a> </li>
-
-                                        </ul>
-                                    </li>
-                                <!-- Dropdown submenu -->
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle" href="#">Office Stationeries</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Custom Letterhead</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Memo Blockpad</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Receipt/Invoice</a> </li>
-                                            <li> <a class="dropdown-item" href="#">C4 Envelope</a> </li>
-                                            <li> <a class="dropdown-item" href="#">File Presentation Folder</a> </li>
-
-                                        </ul>
-                                    </li>
-                                <!-- Dropdown submenu -->
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle" href="#">Brochures</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Bi-fold Brochure</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Company Profile</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Tri-fold brochure</a> </li>
-
-                                        </ul>
-                                    </li>
-                                <!-- Dropdown submenu -->
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle" href="#">Awards & Medals</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Custom Certificate</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Wooden Award</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Crystal Award</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Custom Medal</a> </li>
-
-                                        </ul>
-                                    </li>
-                                <!-- Dropdown submenu -->
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle" href="#">Custom Props</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Instagram Picture Frame</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Dummy Cheque</a> </li>
-
-                                        </ul>
-                                    </li>
-                                  <!-- Dropdown submenu -->
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle" href="#">Signs & Posters</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Acrylic Table Sign</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Advertisement Poster</a> </li>
-                                            <li> <a class="dropdown-item" href="#">3D Company Signage</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Pylon Signage</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Glass Signage</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Neon Sign</a> </li>
-                                        </ul>
-                                    </li>
-                                <!-- Dropdown submenu -->
-                                <li class="dropdown-submenu dropend">
-                                    <a class="dropdown-item dropdown-toggle" href="#">Custom Nylons</a>
-                                        <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Poly Bag Nylon</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Singlet Nylon Bag</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Courier Nylon</a> </li>
-                                        </ul>
-                                    </li></li></li>
-                        </ul>
-                        </li>
-<li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">BRANDING & PACKAGING</a> <ul class="dropdown-menu" aria-labelledby="pagesMenu"> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Clothing & Apparel</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="t-shirts.html">Roundneck T-shirt</a> </li> <li> <a class="dropdown-item" href="custom-polo-tshirt.html">Polo T-shirt</a> </li> <li> <a class="dropdown-item" href="custom-vneck-tshirt-print.html">Vneck T-shirt</a> </li> <li> <a class="dropdown-item" href="custom-corporate-tshirt.html">Corporate Tshirt</a> </li> <li> <a class="dropdown-item" href="#">Safety Jacket</a> </li> <li> <a class="dropdown-item" href="#">Varsity Jacket</a> </li> <li> <a class="dropdown-item" href="#">Custom Hoodies</a> </li> <li> <a class="dropdown-item" href="#">Custom Sweatshirt</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Large Formats</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="roll-up-banner-printing.html">Custom Roll-Up Banner</a> </li> <li> <a class="dropdown-item" href="#">X-Banner</a> </li> <li> <a class="dropdown-item" href="sticker-label-printing.html">Sticker Label</a> </li> <li> <a class="dropdown-item" href="#">Vehicle Branding</a> </li> <li> <a class="dropdown-item" href="#">Pop Up Display Banner</a> </li> <li> <a class="dropdown-item" href="#">Bunting Flags</a> </li> <li> <a class="dropdown-item" href="#">Teardrop Banner</a> </li> <li> <a class="dropdown-item" href="#">Counter Table</a> </li> <li> <a class="dropdown-item" href="#">Gazebo Tent</a> </li> <li> <a class="dropdown-item" href="#">Lamp Post Banner</a> </li> <li> <a class="dropdown-item" href="#">POS Display Stand</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Cards and Tags</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-business-cards.html">Business Card</a> </li> <li> <a class="dropdown-item" href="#">ID Card</a> </li> <li> <a class="dropdown-item" href="#">Plastic Business Card</a> </li> <li> <a class="dropdown-item" href="#">Thank You Card</a> </li> <li> <a class="dropdown-item" href="custom-lanyard.html">Custom Lanyard</a> </li> <li> <a class="dropdown-item" href="#">Woven Label</a> </li> <li> <a class="dropdown-item" href="#">Name Tag</a> </li> <li> <a class="dropdown-item" href="#">Component Badge</a> </li> <li> <a class="dropdown-item" href="#">Door Hanger</a> </li> <li> <a class="dropdown-item" href="#">Custom Lapel Pin</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Office Stationeries</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="#">Custom Letterhead</a> </li> <li> <a class="dropdown-item" href="#">Memo Blockpad</a> </li> <li> <a class="dropdown-item" href="#">Receipt/Invoice</a> </li> <li> <a class="dropdown-item" href="#">C4 Envelope</a> </li> <li> <a class="dropdown-item" href="#">File Presentation Folder</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Brochures</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="#">Bi-fold Brochure</a> </li> <li> <a class="dropdown-item" href="#">Company Profile</a> </li> <li> <a class="dropdown-item" href="#">Tri-fold brochure</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Awards & Medals</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="#">Custom Certificate</a> </li> <li> <a class="dropdown-item" href="#">Wooden Award</a> </li> <li> <a class="dropdown-item" href="#">Crystal Award</a> </li> <li> <a class="dropdown-item" href="#">Custom Medal</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Custom Props</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="#">Instagram Picture Frame</a> </li> <li> <a class="dropdown-item" href="#">Dummy Cheque</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Signs & Posters</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="#">Acrylic Table Sign</a> </li> <li> <a class="dropdown-item" href="#">Advertisement Poster</a> </li> <li> <a class="dropdown-item" href="#">3D Company Signage</a> </li> <li> <a class="dropdown-item" href="#">Pylon Signage</a> </li> <li> <a class="dropdown-item" href="#">Glass Signage</a> </li> <li> <a class="dropdown-item" href="#">Neon Sign</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Custom Nylons</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="#">Poly Bag Nylon</a> </li> <li> <a class="dropdown-item" href="#">Singlet Nylon Bag</a> </li> <li> <a class="dropdown-item" href="#">Courier Nylon</a> </li> </ul> </li></li></li> </ul> </li><li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">EVENT ITEMS</a>
+               <!-- Main navbar START --> <div class="collapse navbar-collapse" id="navbarCollapse"> <ul class="navbar-nav navbar-nav-scroll me-auto"> <!-- Nav item 1 Demos --> <li class="nav-item dropdown"> <a class="nav-link" href="index.html" id="homeMenu" aria-expanded="false">HOME</a> </li> <li class="nav-item dropdown"> <a class="nav-link" href="products.html" id="productsMenu" aria-expanded="false">PRODUCTS</a> </li> <li class="nav-item dropdown"> <a class="nav-link dropdown-toggle active" href="#" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">SOUVENIRS</a> <ul class="dropdown-menu" aria-labelledby="pagesMenu"> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle active" href="#">Branded Gifts</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-handfan-printing.html">Custom Handfan</a> </li> <li> <a class="dropdown-item active" href="custom-pen.html">Custom Pen</a> </li> <li> <a class="dropdown-item" href="branded-mouse-printing.html">Branded Mouse</a> </li> <li> <a class="dropdown-item" href="branded-keyholder-printing.html">Branded Keyholder</a> </li> <li> <a class="dropdown-item" href="wedding-handfan-printing.html">Wedding Handfan</a> </li> <li> <a class="dropdown-item" href="custom-mousepad-printing.html">Custom Mousepad</a> </li> <li> <a class="dropdown-item" href="throw-pillow-printing.html">Throw Pillow</a> </li> <li> <a class="dropdown-item" href="throw-pillow-printing.html">Throw Pillow</a> </li> <li> <a class="dropdown-item" href="custom-phone-pouch-printing.html">Custom Phone Pouch</a> </li> <li> <a class="dropdown-item" href="custom-pop-socket-printing.html">Custom Pop Socket</a> </li> <li> <a class="dropdown-item" href="water-bottle-printing.html">Water Bottle</a> </li> <li> <a class="dropdown-item" href="aluminum-bottle-printing.html">Aluminum Bottle</a> </li> <li> <a class="dropdown-item" href="suction-mug-printing.html">Suction mug</a> </li> <li> <a class="dropdown-item" href="custom-flash-drive-printing.html">Custom Flashdrive</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Jotter & Notepads</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="soft-cover-jotter-printing.html">Soft Cover Jotter</a> </li> <li> <a class="dropdown-item" href="hard-cover-jotter-printing.html">Hard Cover Jotter</a> </li> <li> <a class="dropdown-item" href="#">Wedding Jotter</a> </li> <li> <a class="dropdown-item" href="#">Magnetic Pen Hold Notepad</a> </li> <li> <a class="dropdown-item" href="custom-diary-printing.html">Custom Diary</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Custom Bags</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="paper-bag-printing.html">Paper Bag</a> </li> <li> <a class="dropdown-item" href="paper-bag-printing.html">Kraft Paper Bag</a> </li> <li> <a class="dropdown-item" href="tote-bag-printing.html">Tote Bag</a> </li> <li> <a class="dropdown-item" href="drawstring-bag-printing.html">Drawstring Bag</a> </li> <li> <a class="dropdown-item" href="paper-bag-printing.html">Wine Paper Bag</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Custom Calendars</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="table-calendar-printing.html">Table Calendar</a> </li> <li> <a class="dropdown-item" href="wall-calendar-printing.html">Wall Calendar</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Caps</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-face-cap.html">Face Cap</a> </li> <li> <a class="dropdown-item" href="snapback-cap-printing.html">Snapback Cap</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle">Custom Mugs</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-mug.html">Coated Mug</a> </li> <li> <a class="dropdown-item" href="magic-mug-printing.html">Magic Mug</a> </li> <li> <a class="dropdown-item" href="mugs-printing.html">Mirror Lid Mug</a> </li> <li> <a class="dropdown-item" href="travel-mug-printing.html">Travel Mug</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Branded Umbrella</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-umbrella-printing.html">Custom Umbrella</a> </li> <li> <a class="dropdown-item" href="bottle-shaped-umbrella-printing.html">Bottle-Shaped Umbrella</a> </li> </ul> </li> </li> </ul> </li>
+<li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">BRANDING & PACKAGING</a> <ul class="dropdown-menu" aria-labelledby="pagesMenu"> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Clothing & Apparel</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="t-shirts.html">Roundneck T-shirt</a> </li> <li> <a class="dropdown-item" href="custom-polo-tshirt.html">Polo T-shirt</a> </li> <li> <a class="dropdown-item" href="custom-vneck-tshirt-print.html">Vneck T-shirt</a> </li> <li> <a class="dropdown-item" href="custom-corporate-tshirt.html">Corporate Tshirt</a> </li> <li> <a class="dropdown-item" href="safety-work-vest-reflective-jacket-print-printing.html">Safety Jacket</a> </li> <li> <a class="dropdown-item" href="custom-branded-versity-jacket-print-printing.html">Varsity Jacket</a> </li> <li> <a class="dropdown-item" href="branded-hoodies-printing.html">Custom Hoodies</a> </li> <li> <a class="dropdown-item" href="customized-sweatshirts-printing-printing.html">Custom Sweatshirt</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Large Formats</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="roll-up-banner-printing.html">Custom Roll-Up Banner</a> </li> <li> <a class="dropdown-item" href="x-banner-printing-printing.html">X-Banner</a> </li> <li> <a class="dropdown-item" href="sticker-label-printing.html">Sticker Label</a> </li> <li> <a class="dropdown-item" href="vehicle-branding-printing.html">Vehicle Branding</a> </li> <li> <a class="dropdown-item" href="custom-point-of-sale-display-stand-print-printing.html">Pop Up Display Banner</a> </li> <li> <a class="dropdown-item" href="pvc-bunting-printing-printing.html">Bunting Flags</a> </li> <li> <a class="dropdown-item" href="teardrop-flying-banner-print-printing.html">Teardrop Banner</a> </li> <li> <a class="dropdown-item" href="custom-promotional-counter-table-printing-printing.html">Counter Table</a> </li> <li> <a class="dropdown-item" href="custom-gazebo-canopy-tent-printing-printing.html">Gazebo Tent</a> </li> <li> <a class="dropdown-item" href="lamp-post-banner-sign-print-printing.html">Lamp Post Banner</a> </li> <li> <a class="dropdown-item" href="custom-point-of-sale-display-stand-print-printing.html">POS Display Stand</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Cards and Tags</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-business-cards.html">Business Card</a> </li> <li> <a class="dropdown-item" href="custom-lanyard.html">ID Card</a> </li> <li> <a class="dropdown-item" href="pvc-transparent-plastic-business-card-print-printing.html">Plastic Business Card</a> </li> <li> <a class="dropdown-item" href="custom-business-customer-thank-you-card-print-printing.html">Thank You Card</a> </li> <li> <a class="dropdown-item" href="custom-lanyard.html">Custom Lanyard</a> </li> <li> <a class="dropdown-item" href="custom-clothing-woven-label-printing-printing.html">Woven Label</a> </li> <li> <a class="dropdown-item" href="custom-magnetic-name-tag-print-printing.html">Name Tag</a> </li> <li> <a class="dropdown-item" href="component-button-badge-print-printing.html">Component Badge</a> </li> <li> <a class="dropdown-item" href="#">Door Hanger</a> </li> <li> <a class="dropdown-item" href="#">Custom Lapel Pin</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Office Stationeries</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-letterhead.html">Custom Letterhead</a> </li> <li> <a class="dropdown-item" href="#">Memo Blockpad</a> </li> <li> <a class="dropdown-item" href="#">Receipt/Invoice</a> </li> <li> <a class="dropdown-item" href="custom-c4-envelope-printing-printing.html">C4 Envelope</a> </li> <li> <a class="dropdown-item" href="office-file-folder-print-printing.html">File Presentation Folder</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Brochures</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="bifold-product-printing.html">Bi-fold Brochure</a> </li> <li> <a class="dropdown-item" href="brochure-company-profile-printing-printing.html">Company Profile</a> </li> <li> <a class="dropdown-item" href="trifold-brochure-printing-printing.html">Tri-fold brochure</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Awards & Medals</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-certificate-of-completion-print-printing.html">Custom Certificate</a> </li> <li> <a class="dropdown-item" href="custom-wooden-award-plaque-printing-printing.html">Wooden Award</a> </li> <li> <a class="dropdown-item" href="custom-crystal-award-plaque-printing-printing.html">Crystal Award</a> </li> <li> <a class="dropdown-item" href="commemorative-achievement-medal-print-printing.html">Custom Medal</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Custom Props</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="#">Instagram Picture Frame</a> </li> <li> <a class="dropdown-item" href="#">Dummy Cheque</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Signs & Posters</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="custom-acrylic-business-social-media-signage-printing.html">Acrylic Table Sign</a> </li> <li> <a class="dropdown-item" href="advert-poster-print-printing.html">Advertisement Poster</a> </li> <li> <a class="dropdown-item" href="custom-office-wall-branding-printing.html">3D Company Signage</a> </li> <li> <a class="dropdown-item" href="#">Pylon Signage</a> </li> <li> <a class="dropdown-item" href="custom-office-wall-branding-printing.html">Glass Signage</a> </li> <li> <a class="dropdown-item" href="custom-office-wall-branding-printing.html">Neon Sign</a> </li> </ul> </li> <!-- Dropdown submenu --> <li class="dropdown-submenu dropend"> <a class="dropdown-item dropdown-toggle" href="#">Custom Nylons</a> <ul class="dropdown-menu" data-bs-popper="none"> <li> <a class="dropdown-item" href="nylon-shopping-bag-print-printing.html">Poly Bag Nylon</a> </li> <li> <a class="dropdown-item" href="nylon-shopping-bag-print-printing.html">Singlet Nylon Bag</a> </li> <li> <a class="dropdown-item" href="courier-shopping-bag-print-printing.html">Courier Nylon</a> </li> </ul> </li></li></li> </ul> </li><li class="nav-item dropdown"> <a class="nav-link dropdown-toggle" href="#" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">EVENT ITEMS</a>
                             <ul class="dropdown-menu" aria-labelledby="pagesMenu">
                                 <!-- Dropdown submenu -->
                                 <li class="dropdown-submenu dropend">
                                     <a class="dropdown-item dropdown-toggle" href="#">Menu Card & Tag</a>
                                         <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">A5 Menu Card</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Table Tag</a> </li>
+                                             <li> <a class="dropdown-item" href="a5-menu-card-printing-printing.html">A5 Menu Card</a> </li>
+                                            <li> <a class="dropdown-item" href="event-table-tags-tent-cards-printing-printing.html">Table Tag</a> </li>
 
                                         </ul>
                                     </li> <!-- Dropdown submenu -->
                                 <li class="dropdown-submenu dropend">
                                     <a class="dropdown-item dropdown-toggle" href="#">Program of Event</a>
                                         <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Burial Program</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Wedding Program</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Birthday Program</a> </li>
+                                             <li> <a class="dropdown-item" href="funeral-program-print-printing.html">Burial Program</a> </li>
+                                            <li> <a class="dropdown-item" href="marriage-wedding-program-of-event-brochure-print-printing.html">Wedding Program</a> </li>
+                                            <li> <a class="dropdown-item" href="square-birthday-program-print-printing.html">Birthday Program</a> </li>
 
                                         </ul>
                                     </li>
@@ -195,11 +108,11 @@ s0.parentNode.insertBefore(s1,s0);
                                 <li class="dropdown-submenu dropend">
                                     <a class="dropdown-item dropdown-toggle" href="#">Invites</a>
                                         <ul class="dropdown-menu" data-bs-popper="none">
-                                             <li> <a class="dropdown-item" href="#">Wedding Invite</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Funeral Invite</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Wedding Passport</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Birthday Invite</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Access Card</a> </li>
+                                             <li> <a class="dropdown-item" href="wedding-invitation-card-printing-printing.html">Wedding Invite</a> </li>
+                                            <li> <a class="dropdown-item" href="invitations-printing.html">Funeral Invite</a> </li>
+                                            <li> <a class="dropdown-item" href="wedding-invitation-card-printing-printing.html">Wedding Passport</a> </li>
+                                            <li> <a class="dropdown-item" href="invitations-printing.html">Birthday Invite</a> </li>
+                                            <li> <a class="dropdown-item" href="custom-event-ticket-print-printing.html">Access Card</a> </li>
 
                                         </ul>
                                     </li>
@@ -208,8 +121,8 @@ s0.parentNode.insertBefore(s1,s0);
                                     <a class="dropdown-item dropdown-toggle" href="#">Handbands</a>
                                         <ul class="dropdown-menu" data-bs-popper="none">
                                              <li> <a class="dropdown-item" href="custom-silicon-wristband.html">Silicone Wristband</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Paper Handtag</a> </li>
-                                            <li> <a class="dropdown-item" href="#">Plastic Wristband</a> </li>
+                                            <li> <a class="dropdown-item" href="custom-silicon-wristband.html">Paper Handtag</a> </li>
+                                            <li> <a class="dropdown-item" href="custom-silicon-wristband.html">Plastic Wristband</a> </li>
 
                                         </ul>
                                     </li>
@@ -236,7 +149,7 @@ s0.parentNode.insertBefore(s1,s0);
                 <!-- Main navbar END -->
 <!-- Logo START -->
 <a class="navbar-brand" href="home">
-    <img class="navbar-brand-item me-2" src="assets/logo&favicon/yumarib-concept-brand-logo-light-mode.png" alt="yumarib concept print logo">
+    <img class="navbar-brand-item me-2" src="assets/logo&favicon/yumarib-concept-brand-logo-light-mode.png" alt="yumarib concept print logo" title="Yumarib Prints" loading="lazy">
 </a>
 <!-- Logo END -->
                
@@ -271,7 +184,7 @@ Main hero START -->
 
                                         <!-- Image -->
                                         <div class="col-md-6 align-content-start float-md-start">
-                                            <img src="assets/products/Branding identity design and printing in lagos nigeria.png" alt="brand identity design and printing in lagos." title="brand identity in lagos nigeria">
+                                            <img src="assets/products/Branding identity design and printing in lagos nigeria.png" alt="brand identity design and printing in lagos." title="brand identity in lagos nigeria" loading="lazy">
                                         </div>
                                     </div>
                                 </div>
@@ -292,7 +205,7 @@ Main hero START -->
 
                                         <!-- Image -->
                                         <div class="col-md-6">
-                                            <img src="assets/products/tshirt printing in shomolu lagos nigeria.png" alt="t-shirt design printing in lagos nigeria" title="printing company in lagos nigeria">
+                                            <img src="assets/products/tshirt printing in shomolu lagos nigeria.png" alt="t-shirt design printing in lagos nigeria" title="printing company in lagos nigeria" loading="lazy">
                                         </div>
                                     </div>
                                 </div>
@@ -313,7 +226,7 @@ Main hero START -->
 
                                         <!-- Image -->
                                         <div class="col-md-6">
-                                            <img src="assets/products/box branding in lagos abuja nigeria.png" alt="best quality box branding in lagos nigeria africa" title="branded box design">
+                                            <img src="assets/products/box branding in lagos abuja nigeria.png" alt="best quality box branding in lagos nigeria africa" title="branded box design" loading="lazy">
                                         </div>
                                     </div>
                                 </div>
@@ -335,7 +248,7 @@ Main hero END -->
                     <div class="col-12">
                         <nav aria-label="breadcrumb">
                             <ol class="breadcrumb breadcrumb-dots">
-                                <li class="breadcrumb-item"><a href="  printing-and-branding-company-in-lagos-nigeria-pzielng-home.html"><i class="bi bi-house me-1"></i> Home</a></li>
+                                <li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house me-1"></i> Home</a></li>
                                 <li class="breadcrumb-item active">All post</li>
                             </ol>
                         </nav>
@@ -366,13 +279,13 @@ Main content START -->
                         </div>
                     </div>
                 </div>
-                <div class="row filter-container overflow-hidden" data-isotope='{"layoutMode": "masonry"}'>
+                <div class="row filter-container overflow-hidden" data-isotope='{"layoutMode": "fitRows"}'>
                     <!-- Card item START -->
                     <div class="col-6 col-lg-4 grid-item branding promotional">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-tshirt-high-quality-t-shirt-printing-personalized-tshirt-print-in-lagos-nigeria.jpg" alt="custom tshirt high quality tshirt print in lagos nigeria" title="custom tshirt printing in lagos nigeria">
+                                <a href="t-shirts.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-tshirt-high-quality-t-shirt-printing-personalized-tshirt-print-in-lagos-nigeria.jpg" alt="custom tshirt high quality tshirt print in lagos nigeria" title="custom tshirt printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -381,7 +294,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -395,14 +308,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Branded T-Shirt</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦6,500</h6>
+                                            <h5 class="card-title"><a href="t-shirts.html">Custom Branded T-Shirt</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="t-shirts.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -412,7 +325,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/customized-paper-bag-high-quality-paper-bag-printing-in-lagos-nigeria.jpg" alt="customized paper bag high quality paper bag print" title="customized paper bag design and printing">
+                                <a href="paper-bag-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/customized-paper-bag-high-quality-paper-bag-printing-in-lagos-nigeria.jpg" alt="customized paper bag high quality paper bag print" title="customized paper bag design and printing" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -421,7 +334,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -435,14 +348,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#"></a>Custom Paper Bags</h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦1,500</h6>
+                                            <h5 class="card-title"><a href="paper-bag-printing.html">Custom Paper Bags</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="paper-bag-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -451,7 +364,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-gift-boxes-print.jpg" alt="custom gift boxes high quality gift boxes print in lagos nigeria" title="custom gift boxes printing in lagos nigeria">
+                                <a href="branded-box-printing-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-gift-boxes-print.jpg" alt="custom gift boxes high quality gift boxes print in lagos nigeria" title="custom gift boxes printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -460,7 +373,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -474,14 +387,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Gift Packaging Boxes</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦5,500</h6>
+                                            <h5 class="card-title"><a href="branded-box-printing-printing.html">Gift Packaging Boxes</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;5,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="branded-box-printing-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -490,7 +403,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/business-card-design-and-printing-in-lagos.jpg" alt="custom business card design and printing in lagos nigeria" title="custom business card printing in lagos nigeria">
+                                <a href="custom-business-cards.html" class="d-block h-100"><img class="card-img" src="assets/products/business-card-design-and-printing-in-lagos.jpg" alt="custom business card design and printing in lagos nigeria" title="custom business card printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -499,7 +412,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -513,14 +426,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Business Cards</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦300</h6>
+                                            <h5 class="card-title"><a href="custom-business-cards.html">Custom Business Cards</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;300</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-business-cards.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -529,7 +442,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-poly-bag-nylon-printing-in-lagos-plastic-bag-printing-in-lagos.jpg" alt="custom plastic polybag nylon printing" title="custom plastic polybag nylon printing">
+                                <a href="nylon-shopping-bag-print-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-poly-bag-nylon-printing-in-lagos-plastic-bag-printing-in-lagos.jpg" alt="custom plastic polybag nylon printing" title="custom plastic polybag nylon printing" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -538,7 +451,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -552,14 +465,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Polybag Nylon</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦280</h6>
+                                            <h5 class="card-title"><a href="nylon-shopping-bag-print-printing.html">Custom Polybag Nylon</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;280</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="nylon-shopping-bag-print-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -568,7 +481,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/high-quality-face-cap-custom-face-cap-print-in-lagos-nigeria.jpg" alt="custom branded face cap printing in lagos nigeria" title="custom branded face cap printing">
+                                <a href="custom-face-cap.html" class="d-block h-100"><img class="card-img" src="assets/products/high-quality-face-cap-custom-face-cap-print-in-lagos-nigeria.jpg" alt="custom branded face cap printing in lagos nigeria" title="custom branded face cap printing" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -577,7 +490,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -591,14 +504,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Branded Face Cap</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦3,500</h6>
+                                            <h5 class="card-title"><a href="custom-face-cap.html">Branded Face Cap</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-face-cap.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -607,7 +520,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/courier-mailer-bag.jpg" alt="courier mailer nylon bag printing in lagos nigeria" title="courier mailer nylon bag printing in lagos nigeria">
+                                <a href="courier-shopping-bag-print-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/courier-mailer-bag.jpg" alt="courier mailer nylon bag printing in lagos nigeria" title="courier mailer nylon bag printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -616,7 +529,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -630,14 +543,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Courier Nylon Bag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦300</h6>
+                                            <h5 class="card-title"><a href="courier-shopping-bag-print-printing.html">Courier Nylon Bag</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;300</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="courier-shopping-bag-print-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -646,7 +559,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/wall-calendar-print-high-quality-wall-calendar-design-and-print.jpg" alt="custom wall calendar design and printing in lagos nigeria" title="custom wall calendar design and printing in lagos nigeria">
+                                <a href="wall-calendar-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/wall-calendar-print-high-quality-wall-calendar-design-and-print.jpg" alt="custom wall calendar design and printing in lagos nigeria" title="custom wall calendar design and printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -655,7 +568,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -669,14 +582,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Wall Calendar</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦5,500</h6>
+                                            <h5 class="card-title"><a href="wall-calendar-printing.html">Custom Wall Calendar</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;5,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="wall-calendar-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -685,7 +598,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/bi-fold-brochure-design-and-printing-in-lagos.jpg" alt="custom bi-fold brochure design and printing" title="custom bi-fold brochure design and printing">
+                                <a href="bifold-product-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/bi-fold-brochure-design-and-printing-in-lagos.jpg" alt="custom bi-fold brochure design and printing" title="custom bi-fold brochure design and printing" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -694,7 +607,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -708,14 +621,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Bi-fold Brochure</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦1,200</h6>
+                                            <h5 class="card-title"><a href="bifold-product-printing.html">Bi-fold Brochure</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,200</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="bifold-product-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -724,7 +637,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/customized-birthday-throw-pillow-printing-high-quality-throw-pillow.jpg" alt="custom birthday throw pillow design and printing in lagos" title="custom birthday throw pillow design and print">
+                                <a href="throw-pillow-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/customized-birthday-throw-pillow-printing-high-quality-throw-pillow.jpg" alt="custom birthday throw pillow design and printing in lagos" title="custom birthday throw pillow design and print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -733,7 +646,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -747,14 +660,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Customized Throw Pillow</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦20,000.00</h6>
+                                            <h5 class="card-title"><a href="throw-pillow-printing.html">Customized Throw Pillow</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;20,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="throw-pillow-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -763,7 +676,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-flyer-print-business-flyers-event-flyer-print.jpg" alt="custom flyers business flyers event flyers printing" title="custom flyers business flyers event flyers printing">
+                                <a href="flyer-printing-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-flyer-print-business-flyers-event-flyer-print.jpg" alt="custom flyers business flyers event flyers printing" title="custom flyers business flyers event flyers printing" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -772,7 +685,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -786,14 +699,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Promotional Flyers</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦235.00</h6>
+                                            <h5 class="card-title"><a href="flyer-printing-printing.html">Promotional Flyers</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;235.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="flyer-printing-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -802,7 +715,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/customized-pen-plastic-pen-office-pen-print-in-lagos-nigeria.jpg" alt="custom branded office pen souvenir pen print" title="custom branded office pen souvenir pen print">
+                                <a href="custom-pen.html" class="d-block h-100"><img class="card-img" src="assets/products/customized-pen-plastic-pen-office-pen-print-in-lagos-nigeria.jpg" alt="custom branded office pen souvenir pen print" title="custom branded office pen souvenir pen print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -811,7 +724,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -825,14 +738,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Branded Pens</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦620.00</h6>
+                                            <h5 class="card-title"><a href="custom-pen.html">Custom Branded Pens</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;620.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-pen.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -841,7 +754,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-company-profile-business-brochure-company-profile-printing-in-lagos-nigeria.jpg" alt="high quality company profile brochure design and printing in lagos nigeria" title="high quality company profile brochure design and printing in lagos nigeria">
+                                <a href="brochure-company-profile-printing-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-company-profile-business-brochure-company-profile-printing-in-lagos-nigeria.jpg" alt="high quality company profile brochure design and printing in lagos nigeria" title="high quality company profile brochure design and printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -850,7 +763,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -864,14 +777,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Company Profile</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦3,000.00</h6>
+                                            <h5 class="card-title"><a href="brochure-company-profile-printing-printing.html">Custom Company Profile</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="brochure-company-profile-printing-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -880,7 +793,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-glass-signage-office-wall-glass-signage-printing-in-lagos-nigeria.jpg" alt="custom glass signage office wall glass signage printing in lagos nigeria" title="custom glass signage office wall glass signage printing in lagos nigeria">
+                                <a href="custom-office-wall-branding-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-glass-signage-office-wall-glass-signage-printing-in-lagos-nigeria.jpg" alt="custom glass signage office wall glass signage printing in lagos nigeria" title="custom glass signage office wall glass signage printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -889,7 +802,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -903,14 +816,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Glass Signage</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦85,000.00</h6>
+                                            <h5 class="card-title"><a href="custom-office-wall-branding-printing.html">Custom Glass Signage</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;85,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-office-wall-branding-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -919,7 +832,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-singlet-nylon-bags-supermarket-nylon-bag-printing.jpg" alt="singlet nylon design and printing in lagos" title="singlet nylon design and printing in lagos">
+                                <a href="nylon-shopping-bag-print-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-singlet-nylon-bags-supermarket-nylon-bag-printing.jpg" alt="singlet nylon design and printing in lagos" title="singlet nylon design and printing in lagos" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -928,7 +841,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -942,14 +855,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Singlet Nylon Bags</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦250.00</h6>
+                                            <h5 class="card-title"><a href="nylon-shopping-bag-print-printing.html">Custom Singlet Nylon Bags</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;250.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="nylon-shopping-bag-print-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -958,7 +871,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/vehicle-car-branding-bus-branding-truck-branding-in-lagos-nigeria.jpg" alt="custom vehicle car branding bus branding in lagos nigeria" title="custom vehicle car branding bus branding in lagos nigeria">
+                                <a href="vehicle-branding-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/vehicle-car-branding-bus-branding-truck-branding-in-lagos-nigeria.jpg" alt="custom vehicle car branding bus branding in lagos nigeria" title="custom vehicle car branding bus branding in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -967,7 +880,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -981,14 +894,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Vehicle Branding</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦135,000.00</h6>
+                                            <h5 class="card-title"><a href="vehicle-branding-printing.html">Custom Vehicle Branding</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;135,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="vehicle-branding-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -997,7 +910,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <a href="#"><img class="card-img" src="assets/products/custom-branded-polo-tshirt-print-high-quality-polo-t-shirt-printing.jpg" alt="custom polo tshirts branded polo tshirt printing in lagos nigeria" title="custom vehicle car branding bus branding in lagos nigeria"></a>
+                                <a href="custom-polo-tshirt.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-branded-polo-tshirt-print-high-quality-polo-t-shirt-printing.jpg" alt="custom polo tshirts branded polo tshirt printing in lagos nigeria" title="custom vehicle car branding bus branding in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1006,7 +919,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1020,14 +933,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Polo T-shirt</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦8,500.00</h6>
+                                            <h5 class="card-title"><a href="custom-polo-tshirt.html">Custom Polo T-shirt</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;8,500.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-polo-tshirt.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1036,7 +949,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-gazebo-canopy-tent-exhibition-gazebo-tent-canopy-tent-printing.jpg" alt="custom gazebo canopy tent exhibition gazebo tent printing in lagos nigeria" title="custom gazebo canopy tent exhibition gazebo tent printing in lagos nigeria">
+                                <a href="custom-gazebo-canopy-tent-printing-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-gazebo-canopy-tent-exhibition-gazebo-tent-canopy-tent-printing.jpg" alt="custom gazebo canopy tent exhibition gazebo tent printing in lagos nigeria" title="custom gazebo canopy tent exhibition gazebo tent printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1045,7 +958,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1059,14 +972,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Exhibition Gazebo Tent</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦285,000.00</h6>
+                                            <h5 class="card-title"><a href="custom-gazebo-canopy-tent-printing-printing.html">Exhibition Gazebo Tent</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;285,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-gazebo-canopy-tent-printing-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1075,7 +988,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-promotional-counter-table-printing.jpg" alt="custom branded promotional counter table printing in lagos nigeria" title="custom branded promotional counter table printing in lagos nigeria">
+                                <a href="custom-promotional-counter-table-printing-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-promotional-counter-table-printing.jpg" alt="custom branded promotional counter table printing in lagos nigeria" title="custom branded promotional counter table printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1084,7 +997,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1098,14 +1011,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Promotional Counter Table</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦175,000.00</h6>
+                                            <h5 class="card-title"><a href="custom-promotional-counter-table-printing-printing.html">Promotional Counter Table</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;175,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-promotional-counter-table-printing-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1114,7 +1027,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-keyholder-high-quality-branded-keyholder-printing-in-lagos-nigeria.jpg" alt="custom branded keyholder keyring printing in lagos" title="custom branded keyholder keyring printing in lagos">
+                                <a href="branded-keyholder-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-keyholder-high-quality-branded-keyholder-printing-in-lagos-nigeria.jpg" alt="custom branded keyholder keyring printing in lagos" title="custom branded keyholder keyring printing in lagos" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1123,7 +1036,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1137,14 +1050,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Customized Keyholder</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦1,800.00</h6>
+                                            <h5 class="card-title"><a href="branded-keyholder-printing.html">Customized Keyholder</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,800.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="branded-keyholder-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1153,7 +1066,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/customized-lanyard-branded-lanyard-id-card-rope-lanyard-print.jpg" alt="lanyard printing custom ID card rope lanyard print in lagos nigeria" title="lanyard printing custom ID card rope lanyard print in lagos nigeria">
+                                <a href="custom-lanyard.html" class="d-block h-100"><img class="card-img" src="assets/products/customized-lanyard-branded-lanyard-id-card-rope-lanyard-print.jpg" alt="lanyard printing custom ID card rope lanyard print in lagos nigeria" title="lanyard printing custom ID card rope lanyard print in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1162,7 +1075,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">8.5</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1176,15 +1089,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Lanyard (ID Card Rope)</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦1,800.00</h6>
+                                            <h5 class="card-title"><a href="custom-lanyard.html">Lanyard (ID Card Rope)</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,800.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Add to cart</a>
+                                            <a href="custom-lanyard.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Add to cart</a>
                                         </div>
                         </div>
                     </div>
@@ -1193,7 +1106,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-funeral-paper-bag-high-quality-burial-funeral-paper-bag-print-in-lagos-nigeria.jpg" alt="custom funeral paper bag print for burial event souvenirs" title="custom funeral paper bag print for burial event souvenirs">
+                                <a href="paper-bag-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-funeral-paper-bag-high-quality-burial-funeral-paper-bag-print-in-lagos-nigeria.jpg" alt="custom funeral paper bag print for burial event souvenirs" title="custom funeral paper bag print for burial event souvenirs" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1202,7 +1115,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">JPG</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1216,15 +1129,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Funeral Paper Bag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦1,400.00</h6>
+                                            <h5 class="card-title"><a href="paper-bag-printing.html">Funeral Paper Bag</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,400.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="paper-bag-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1233,7 +1146,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-button-up-tshirt-corporate-button-down-tshirt-print-in-lagos-nigeria.jpg" alt="custom corporate button up tshirt office tshirt print in lagos" title="custom corporate button up tshirt office tshirt print in lagos nigeria">
+                                <a href="custom-corporate-tshirt.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-button-up-tshirt-corporate-button-down-tshirt-print-in-lagos-nigeria.jpg" alt="custom corporate button up tshirt office tshirt print in lagos" title="custom corporate button up tshirt office tshirt print in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1242,7 +1155,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">Img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1256,15 +1169,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Funeral Paper Bag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦15,500.00</h6>
+                                            <h5 class="card-title"><a href="custom-corporate-tshirt.html">Corporate Button-Up T-shirt</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;15,500.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-corporate-tshirt.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1273,7 +1186,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-wedding-invitation-card-design-and-printing-wedding-invites-in-lagos-nigeria.jpg" alt="custom wedding invite wedding invitation card" title="custom wedding invite wedding invitation card">
+                                <a href="wedding-invitation-card-printing-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-wedding-invitation-card-design-and-printing-wedding-invites-in-lagos-nigeria.jpg" alt="custom wedding invite wedding invitation card" title="custom wedding invite wedding invitation card" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1282,7 +1195,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">Img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1296,15 +1209,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Wedding Invitation Card</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦1,200.00</h6>
+                                            <h5 class="card-title"><a href="wedding-invitation-card-printing-printing.html">Wedding Invitation Card</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,200.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="wedding-invitation-card-printing-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1313,7 +1226,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-circle-led-signage-indoor-signage-with-light.jpg" alt="custom office indoor signage with light" title="custom office indoor signage with light">
+                                <a href="custom-office-wall-branding-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-circle-led-signage-indoor-signage-with-light.jpg" alt="custom office indoor signage with light" title="custom office indoor signage with light" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1322,7 +1235,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">JPG</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1336,15 +1249,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Indoor Circle Led Signage</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦120,000.00</h6>
+                                            <h5 class="card-title"><a href="custom-office-wall-branding-printing.html">Indoor Circle Led Signage</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;120,000.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-office-wall-branding-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1353,7 +1266,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/roll-up-banner-print-custom-roll-up-retractable-banner-printing.jpg" alt="roll up banner printing in lagos" title="roll up banner printing in lagos">
+                                <a href="roll-up-banner-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/roll-up-banner-print-custom-roll-up-retractable-banner-printing.jpg" alt="roll up banner printing in lagos" title="roll up banner printing in lagos" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1362,7 +1275,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">JPG</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1376,15 +1289,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Roll Up Banner</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦85,000.00</h6>
+                                            <h5 class="card-title"><a href="roll-up-banner-printing.html">Custom Roll Up Banner</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;58,000.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="roll-up-banner-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1393,7 +1306,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/ustom-file-folder-jacket-print-in-lagos.jpg" alt="custom file folder jacket" title="custom file folder jacket">
+                                <a href="office-file-folder-print-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/ustom-file-folder-jacket-print-in-lagos.jpg" alt="custom file folder jacket" title="custom file folder jacket" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1402,7 +1315,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">Img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1416,15 +1329,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">File Folder Jacket</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦1,200.00</h6>
+                                            <h5 class="card-title"><a href="office-file-folder-print-printing.html">File Folder Jacket</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,000.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="office-file-folder-print-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1433,7 +1346,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-snapback-face-cap-printing-in-lagos-nigeria.jpg" alt="custom trucker cap hat print" title="custom trucker cap hat print">
+                                <a href="snapback-cap-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-snapback-face-cap-printing-in-lagos-nigeria.jpg" alt="custom trucker cap hat print" title="custom trucker cap hat print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1442,7 +1355,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">Img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1456,15 +1369,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Trucker Cap</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦6,500.00</h6>
+                                            <h5 class="card-title"><a href="snapback-cap-printing.html">Custom Snapback Cap</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,500.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="snapback-cap-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1473,7 +1386,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-funeral-brochure-high-quality-burial-program-printing-in-lagos-nigeria.jpg" alt="custom funeral program burial brochure print" title="custom funeral program burial brochure print">
+                                <a href="funeral-program-print-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-funeral-brochure-high-quality-burial-program-printing-in-lagos-nigeria.jpg" alt="custom funeral program burial brochure print" title="custom funeral program burial brochure print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1482,7 +1395,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">Img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1496,15 +1409,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Funeral Brochure</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦2,800.00</h6>
+                                            <h5 class="card-title"><a href="funeral-program-print-printing.html">Funeral Brochure</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;2,800.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="funeral-program-print-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1513,7 +1426,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-clothing-hang-tags-card-printing-clothing-tags.jpg" alt="custom clothing hang tags" title="custom clothing hang tags">
+                                <a href="custom-clothing-hang-tag-label-cards-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-clothing-hang-tags-card-printing-clothing-tags.jpg" alt="custom clothing hang tags" title="custom clothing hang tags" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1522,7 +1435,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">JPG</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1536,15 +1449,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Clothing Hang tags</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦450.00</h6>
+                                            <h5 class="card-title"><a href="custom-clothing-hang-tag-label-cards-printing.html">Clothing Hang tags</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;450.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-clothing-hang-tag-label-cards-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1553,7 +1466,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-branded-mug-high-quality-personalized-mugs.jpg" alt="custom branded mug printing" title="custom branded mug printing">
+                                <a href="mugs-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-branded-mug-high-quality-personalized-mugs.jpg" alt="custom branded mug printing" title="custom branded mug printing" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1562,7 +1475,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">Img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1576,15 +1489,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Branded Mugs</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦3,500.00</h6>
+                                            <h5 class="card-title"><a href="mugs-printing.html">Branded Mugs</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,500.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="mugs-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1593,7 +1506,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-journal-notebooks-personalized-leather-cover-journal-notebook-print.jpg" alt="custom journal notebook printing in lagos nigeria" title="custom journal notebook printing in lagos nigeria">
+                                <a href="custom-notebooks-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-journal-notebooks-personalized-leather-cover-journal-notebook-print.jpg" alt="custom journal notebook printing in lagos nigeria" title="custom journal notebook printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1602,7 +1515,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">Img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1616,15 +1529,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Journal Notebook</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦5,500.00</h6>
+                                            <h5 class="card-title"><a href="custom-notebooks-printing.html">Journal Notebook</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;5,500.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="notepad-jotter-printing-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1633,7 +1546,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-paper-cups-event-paper-coffee-cup-printing-in-lagos-nigeria.jpg" alt="custom paper cup coffee cup print" title="custom paper cup coffee cup print">
+                                <a href="branded-paper-coffee-cup-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/Branded-Paper-Coffee Cup-near-me.jpg" alt="custom paper cup coffee cup print" title="custom paper cup coffee cup print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1642,7 +1555,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">JPG</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1656,15 +1569,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Branded Paper Coffee Cup</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦550.00</h6>
+                                            <h5 class="card-title"><a href="branded-paper-coffee-cup-printing.html">Branded Paper Coffee Cup</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;550.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="branded-paper-coffee-cup-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1673,7 +1586,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-bottle-shaped-umbrella-high-quality-bottle-shaped-umbrella-print.jpg" alt="custom bottle shaped umbrella" title="custom bottle shaped umbrella">
+                                <a href="bottle-shaped-umbrella-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-bottle-shaped-umbrella-high-quality-bottle-shaped-umbrella-print.jpg" alt="custom bottle shaped umbrella" title="custom bottle shaped umbrella" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1682,7 +1595,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1696,14 +1609,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Bottle Shape Umbrella</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦6,500</h6>
+                                            <h5 class="card-title"><a href="bottle-shaped-umbrella-printing.html">Custom Bottle Shape Umbrella</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="bottle-shaped-umbrella-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1712,7 +1625,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-pizza-box-high-quality-pizza-box-printing-in-lagos-nigeria.jpg" alt="custom branded pizza box print" title="custom branded pizza box print">
+                                <a href="custom-pizza-box-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-pizza-box-high-quality-pizza-box-printing-in-lagos-nigeria.jpg" alt="custom branded pizza box print" title="custom branded pizza box print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1721,7 +1634,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1735,14 +1648,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Pizza Box</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦2,500</h6>
+                                            <h5 class="card-title"><a href="custom-pizza-box-printing.html">Custom Pizza Box</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;2,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-pizza-box-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1751,7 +1664,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-mirror-lid-mug-branded-mirror-mug-printing.jpg" alt="custom mirror lid mug print" title="custom mirror lid mug print">
+                                <a href="custom-mirror-lid-mug-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-mirror-lid-mug-branded-mirror-mug-printing.jpg" alt="custom mirror lid mug print" title="custom mirror lid mug print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1760,7 +1673,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1774,14 +1687,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Mirror Lid Mug</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦4,500</h6>
+                                            <h5 class="card-title"><a href=custom-mirror-lid-mug-printing.html">Custom Mirror Lid Mug</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;4,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-mirror-lid-mug-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1790,7 +1703,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/wedding-access-card-marriage-access-card-print.jpg" alt="custom wedding access card printing" title="custom wedding access card design and print">
+                                <a href="custom-wedding-access-card-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/wedding-access-card-marriage-access-card-print.jpg" alt="custom wedding access card printing" title="custom wedding access card design and print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1799,7 +1712,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1813,14 +1726,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Wedding Access Card</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦600</h6>
+                                            <h5 class="card-title"><a href="custom-wedding-access-card-printing.html">Custom Wedding Access Card</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;600</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-wedding-access-card-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1829,7 +1742,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-neon-signage-indoor-neon-sign-in-lagos.jpg" alt="neon signage design and printing in lagos nigeria" title="neon signage design and printing in lagos nigeria">
+                                <a href="logo-neon-signage-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-neon-signage-indoor-neon-sign-in-lagos.jpg" alt="neon signage design and printing in lagos nigeria" title="neon signage design and printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1838,7 +1751,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1852,14 +1765,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Logo Neon Signage</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦85,800</h6>
+                                            <h5 class="card-title"><a href="logo-neon-signage-printing.html">Logo Neon Signage</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;85,800</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="logo-neon-signage-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1868,7 +1781,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-plastic-event-handtag-high-quality-event-handtag.jpg" alt="custom plastic event handtag" title="custom plastic event handtag">
+                                <a href="plastic-event-handtag-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-plastic-event-handtag-high-quality-event-handtag.jpg" alt="custom plastic event handtag" title="custom plastic event handtag" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1877,7 +1790,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1891,14 +1804,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Plastic Event Handtag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦450.00</h6>
+                                            <h5 class="card-title"><a href="plastic-event-handtag-printing.html">Plastic Event Handtag</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;450.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="plastic-event-handtag-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1907,7 +1820,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/customized-USB-flashdrive-branded-flashdrive-printing-in-lagos.jpg" alt="custom USB Flashdrive printing in lagos nigeria" title="custom USB Flashdrive printing in lagos nigeria">
+                                <a href="custom-flash-drive-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/customized-USB-flashdrive-branded-flashdrive-printing-in-lagos.jpg" alt="custom USB Flashdrive printing in lagos nigeria" title="custom USB Flashdrive printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1916,7 +1829,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1930,14 +1843,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom USB Flashdrive</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦5,700</h6>
+                                            <h5 class="card-title"><a href="custom-flash-drive-printing.html">Custom USB Flashdrive</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;5,700</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-flash-drive-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1946,7 +1859,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-event-paper-wristband-paper-handtag-for-event.jpg" alt="tyvek paper wristband print" title="tyvek paper wristband print">
+                                <a href="tyvek-paper-handtag-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-event-paper-wristband-paper-handtag-for-event.jpg" alt="tyvek paper wristband print" title="tyvek paper wristband print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1955,7 +1868,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -1969,14 +1882,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Tyvek Paper Handtag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦280.00</h6>
+                                            <h5 class="card-title"><a href="tyvek-paper-handtag-printing.html">Tyvek Paper Handtag</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;280.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="tyvek-paper-handtag-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1985,7 +1898,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/customized-umbrella-branded-umbrella-print-top-quality-umbrella-in-lagos-nigeria.jpg" alt="custom branded umbrella print" title="custom branded umbrella print">
+                                <a href="custom-umbrella-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/customized-umbrella-branded-umbrella-print-top-quality-umbrella-in-lagos-nigeria.jpg" alt="custom branded umbrella print" title="custom branded umbrella print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1994,7 +1907,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -2008,14 +1921,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Umbrella Print</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦6,800</h6>
+                                            <h5 class="card-title"><a href="custom-umbrella-printing.html">Custom Umbrella Print</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,800</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="custom-umbrella-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -2024,7 +1937,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/custom-desk-calendar-print.jpg" alt="custom desk calendar design and printing in lagos nigeria" title="custom desk calendar design and printing in lagos nigeria">
+                                <a href="table-calendar-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-desk-calendar-print.jpg" alt="custom desk calendar design and printing in lagos nigeria" title="custom desk calendar design and printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -2033,7 +1946,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -2047,14 +1960,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Table Calendar</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦3,800</h6>
+                                            <h5 class="card-title"><a href="table-calendar-printing.html">Custom Table Calendar</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,800</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="table-calendar-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -2063,7 +1976,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <img class="card-img" src="assets/products/high-quality-sticker-label-print-in-lagos-nigeria.jpg" alt="custom sticker label print" title="custom sticker label print">
+                                <a href="sticker-label-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/high-quality-sticker-label-print-in-lagos-nigeria.jpg" alt="custom sticker label print" title="custom sticker label print" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -2072,7 +1985,7 @@ Main content START -->
                                             <div class="icon-md bg-white bg-opacity-10 bg-blur text-white fw-bold rounded-circle" title="8.5 rating">img</div>
                                         </div>
                                     </div>
-                                </div>
+                                </div></a>
                             </div>
                             <div class="card-body text-start p-3 px-0">
                                             <!-- Badge and price -->
@@ -2086,14 +1999,14 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="#">Custom Sticker Label</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at ₦150.00</h6>
+                                            <h5 class="card-title"><a href="sticker-label-printing.html">Custom Sticker Label</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;150.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="#" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="sticker-label-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -2114,7 +2027,7 @@ Footer START -->
             <!-- About and Newsletter START -->
             <div class="row pt-3 pb-4">
                 <div class="col-md-3">
-                    <a href="home.html" class=" mb-2 align-items-center"><img src="assets/logo&favicon/yumarib-concept-brand-logo.png" alt="website design, graphics design and printing company in lagos nigeria africa" width="200px" height="auto"></a>
+                    <a href="index.html" class=" mb-2 align-items-center"><img src="assets/logo&favicon/yumarib-concept-brand-logo.png" alt="website design, graphics design and printing company in lagos nigeria africa" width="200px" height="auto" title="Yumarib Prints" loading="lazy"></a>
 
                 </div>
                 <div class="col-md-5">
@@ -2152,7 +2065,7 @@ Footer START -->
                     <div class="row">
                         <div class="col-6">
                             <ul class="nav flex-column text-primary-hover">
-                                <li> <a class="dropdown-item" href="#">Roll-Up Banner</a> </li>
+                                <li> <a class="dropdown-item" href="roll-up-banner-printing.html">Roll-Up Banner</a> </li>
                                             <li class="nav-item"><a class="nav-link" href="#">X-Banner</a> </li>
                                             <li class="nav-item"><a class="nav-link" href="#">Sticker Label</a> </li>
                                             <li class="nav-item"><a class="nav-link" href="#">Car Branding</a> </li>
@@ -2183,12 +2096,12 @@ Footer START -->
                     <h5 class="mb-4 text-white">Event Items</h5>
                     <ul class="nav flex-column text-primary-hover">
                          <li class="nav-item"><a class="nav-link" href="#">Burial Program</a> </li>
-                         <li class="nav-item"><a class="nav-link" href="#">Wedding Program</a> </li>
-                         <li class="nav-item"><a class="nav-link" href="#">Birthday Program</a> </li>
+                         <li class="nav-item"><a class="nav-link" href="marriage-wedding-program-of-event-brochure-print-printing.html">Wedding Program</a> </li>
+                         <li class="nav-item"><a class="nav-link" href="square-birthday-program-print-printing.html">Birthday Program</a> </li>
                          <li class="nav-item"><a class="nav-link" href="#">Wedding Invite</a> </li>
-                         <li class="nav-item"><a class="nav-link" href="#">Funeral Invite</a> </li>
-                         <li class="nav-item"><a class="nav-link" href="#">Wedding Passport</a> </li>
-                         <li class="nav-item"><a class="nav-link" href="#">Birthday Invite</a> </li>
+                         <li class="nav-item"><a class="nav-link" href="invitations-printing.html">Funeral Invite</a> </li>
+                         <li class="nav-item"><a class="nav-link" href="wedding-invitation-card-printing-printing.html">Wedding Passport</a> </li>
+                         <li class="nav-item"><a class="nav-link" href="invitations-printing.html">Birthday Invite</a> </li>
                          <li class="nav-item"><a class="nav-link" href="#">Access Card</a> </li></ul>
                 </div>
 
@@ -2218,7 +2131,7 @@ Footer START -->
                 <div class="row align-items-center justify-content-md-between py-4">
                     <div class="col-md-6">
                         <!-- Copyright -->
-                        <div class="text-center text-md-start text-primary-hover text-muted">Â©2026 <a href="https://home/" class="text-reset btn-link" target="_blank">Yumarib Prints</a>. All rights reserved
+                        <div class="text-center text-md-start text-primary-hover text-muted">©2026 <a href="https://www.yumaribprints.com/" class="text-reset btn-link" target="_blank">Yumarib Prints</a>. All rights reserved
                         </div>
                     </div>
                     
