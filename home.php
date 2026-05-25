@@ -253,6 +253,17 @@ Main hero END -->
                             </ol>
                         </nav>
                         <h1>Our Products</h1>
+                        <!-- Search Bar -->
+                        <div class="row mt-3 mb-1">
+                            <div class="col-md-6">
+                                <div class="input-group shadow-sm">
+                                    <span class="input-group-text bg-white border-end-0 text-primary"><i class="bi bi-search fs-5"></i></span>
+                                    <input type="text" id="productSearch" class="form-control border-start-0 ps-1 py-2" placeholder="Search products e.g. T-shirt, Mug, Banner..." autocomplete="off">
+                                    <button class="btn btn-outline-secondary border-start-0" type="button" id="clearSearch" title="Clear search" style="display:none;"><i class="bi bi-x-lg"></i></button>
+                                </div>
+                                <p id="searchNoResults" class="text-muted small mt-2 mb-0" style="display:none;"><i class="bi bi-emoji-frown me-1"></i>No products found. Try a different keyword.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -388,7 +399,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="branded-box-printing-printing.html">Gift Packaging Boxes</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;5,500</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -427,7 +438,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-business-cards.html">Custom Business Cards</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;300</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;15,000</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -505,7 +516,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-face-cap.html">Branded Face Cap</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,500</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;4,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -544,7 +555,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="courier-shopping-bag-print-printing.html">Courier Nylon Bag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;300</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;250</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -622,7 +633,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="bifold-product-printing.html">Bi-fold Brochure</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,200</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;600</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -661,7 +672,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="throw-pillow-printing.html">Customized Throw Pillow</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;20,000.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;15,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -700,7 +711,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="flyer-printing-printing.html">Promotional Flyers</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;235.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;25,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -739,7 +750,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-pen.html">Custom Branded Pens</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;620.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;600.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -778,7 +789,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="brochure-company-profile-printing-printing.html">Custom Company Profile</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,000.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,500.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -817,7 +828,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-office-wall-branding-printing.html">Custom Glass Signage</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;85,000.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;155,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -856,7 +867,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="nylon-shopping-bag-print-printing.html">Custom Singlet Nylon Bags</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;250.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;28,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -895,7 +906,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="vehicle-branding-printing.html">Custom Vehicle Branding</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;135,000.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;230,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -973,7 +984,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-gazebo-canopy-tent-printing-printing.html">Exhibition Gazebo Tent</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;285,000.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;350,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -1012,7 +1023,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-promotional-counter-table-printing-printing.html">Promotional Counter Table</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;175,000.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;158,000.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -1051,7 +1062,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="branded-keyholder-printing.html">Customized Keyholder</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,800.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;2,500.00</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -1146,7 +1157,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <a href="custom-corporate-tshirt.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-button-up-tshirt-corporate-button-down-tshirt-print-in-lagos-nigeria.jpg" alt="custom corporate button up tshirt office tshirt print in lagos" title="custom corporate button up tshirt office tshirt print in lagos nigeria" loading="lazy">
+                                <a href="button-down-polo-tshirt-printing-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-button-up-tshirt-corporate-button-down-tshirt-print-in-lagos-nigeria.jpg" alt="custom corporate button up tshirt office tshirt print in lagos" title="custom corporate button up tshirt office tshirt print in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1169,15 +1180,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="custom-corporate-tshirt.html">Corporate Button-Up T-shirt</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;15,500.00</h6>
+                                            <h5 class="card-title"><a href="button-down-polo-tshirt-printing-printing.html">Corporate Button-Down T-shirt</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;18,000.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="custom-corporate-tshirt.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="button-down-polo-tshirt-printing-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1226,7 +1237,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <a href="custom-office-wall-branding-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-circle-led-signage-indoor-signage-with-light.jpg" alt="custom office indoor signage with light" title="custom office indoor signage with light" loading="lazy">
+                                <a href="logo-neon-signage-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-circle-led-signage-indoor-signage-with-light.jpg" alt="custom office indoor signage with light" title="custom office indoor signage with light" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1249,15 +1260,15 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="custom-office-wall-branding-printing.html">Indoor Circle Led Signage</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;120,000.00</h6>
+                                            <h5 class="card-title"><a href="logo-neon-signage-printing.html">Indoor Circle Led Signage</a></h5>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;35,000.00</h6>
                                             
                                         </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="custom-office-wall-branding-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
+                                            <a href="logo-neon-signage-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1370,7 +1381,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="snapback-cap-printing.html">Custom Snapback Cap</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,500.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;7,000.00</h6>
                                             
                                         </div>
 
@@ -1410,7 +1421,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="funeral-program-print-printing.html">Funeral Brochure</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;2,800.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,500.00</h6>
                                             
                                         </div>
 
@@ -1450,7 +1461,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-clothing-hang-tag-label-cards-printing.html">Clothing Hang tags</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;450.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;18,000.00</h6>
                                             
                                         </div>
 
@@ -1490,7 +1501,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="mugs-printing.html">Branded Mugs</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,500.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;4,000.00</h6>
                                             
                                         </div>
 
@@ -1506,7 +1517,7 @@ Main content START -->
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
-                                <a href="custom-notebooks-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-journal-notebooks-personalized-leather-cover-journal-notebook-print.jpg" alt="custom journal notebook printing in lagos nigeria" title="custom journal notebook printing in lagos nigeria" loading="lazy">
+                                <a href="notepad-jotter-printing-printing.html" class="d-block h-100"><img class="card-img" src="assets/products/custom-journal-notebooks-personalized-leather-cover-journal-notebook-print.jpg" alt="custom journal notebook printing in lagos nigeria" title="custom journal notebook printing in lagos nigeria" loading="lazy">
                                 <div class="card-img-overlay d-flex align-items-start flex-column p-3">
                                     <!-- Card overlay Top -->
                                     <div class="w-100 mb-auto d-flex justify-content-end">
@@ -1529,7 +1540,7 @@ Main content START -->
                                                 </ul>
                                             </div>
                                             <!-- Title -->
-                                            <h5 class="card-title"><a href="custom-notebooks-printing.html">Journal Notebook</a></h5>
+                                            <h5 class="card-title"><a href="notepad-jotter-printing-printing.html">Journal Notebook</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;5,500.00</h6>
                                             
                                         </div>
@@ -1570,7 +1581,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="branded-paper-coffee-cup-printing.html">Branded Paper Coffee Cup</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;550.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;400.00</h6>
                                             
                                         </div>
 
@@ -1688,7 +1699,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href=custom-mirror-lid-mug-printing.html">Custom Mirror Lid Mug</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;4,500</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;5,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -1727,7 +1738,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-wedding-access-card-printing.html">Custom Wedding Access Card</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;600</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;350</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -1766,7 +1777,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="logo-neon-signage-printing.html">Logo Neon Signage</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;85,800</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;35,000</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -1844,7 +1855,7 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-flash-drive-printing.html">Custom USB Flashdrive</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;5,700</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,500</h6>
                                         </div>
 
                                         <!-- Card footer -->
@@ -2159,6 +2170,233 @@ JS libraries, plugins and custom scripts -->
 
 <!-- Template Functions -->
 <script src="assets/js/functions.js"></script>
+
+<!-- Product Search -->
+<script>
+(function () {
+    /* ── Full site-wide product catalogue ── */
+    var allProducts = [
+        // Souvenirs – Branded Gifts
+        { name: 'Custom Handfan', url: 'custom-handfan-printing.html', category: 'Souvenirs' },
+        { name: 'Custom Pen', url: 'custom-pen.html', category: 'Souvenirs' },
+        { name: 'Branded Mouse', url: 'branded-mouse-printing.html', category: 'Souvenirs' },
+        { name: 'Branded Keyholder', url: 'branded-keyholder-printing.html', category: 'Souvenirs' },
+        { name: 'Wedding Handfan', url: 'wedding-handfan-printing.html', category: 'Souvenirs' },
+        { name: 'Custom Mousepad', url: 'custom-mousepad-printing.html', category: 'Souvenirs' },
+        { name: 'Throw Pillow', url: 'throw-pillow-printing.html', category: 'Souvenirs' },
+        { name: 'Custom Phone Pouch', url: 'custom-phone-pouch-printing.html', category: 'Souvenirs' },
+        { name: 'Custom Pop Socket', url: 'custom-pop-socket-printing.html', category: 'Souvenirs' },
+        { name: 'Water Bottle', url: 'water-bottle-printing.html', category: 'Souvenirs' },
+        { name: 'Aluminum Bottle', url: 'aluminum-bottle-printing.html', category: 'Souvenirs' },
+        { name: 'Suction Mug', url: 'suction-mug-printing.html', category: 'Souvenirs' },
+        { name: 'Custom Flashdrive / USB', url: 'custom-flash-drive-printing.html', category: 'Souvenirs' },
+        // Souvenirs – Jotters & Notepads
+        { name: 'Soft Cover Jotter', url: 'soft-cover-jotter-printing.html', category: 'Souvenirs' },
+        { name: 'Hard Cover Jotter', url: 'hard-cover-jotter-printing.html', category: 'Souvenirs' },
+        { name: 'Custom Diary', url: 'custom-diary-printing.html', category: 'Souvenirs' },
+        { name: 'Journal Notebook / Notepad', url: 'notepad-jotter-printing-printing.html', category: 'Souvenirs' },
+        // Souvenirs – Custom Bags
+        { name: 'Paper Bag', url: 'paper-bag-printing.html', category: 'Souvenirs' },
+        { name: 'Kraft Paper Bag', url: 'paper-bag-printing.html', category: 'Souvenirs' },
+        { name: 'Wine Paper Bag', url: 'paper-bag-printing.html', category: 'Souvenirs' },
+        { name: 'Funeral Paper Bag', url: 'paper-bag-printing.html', category: 'Souvenirs' },
+        { name: 'Tote Bag', url: 'tote-bag-printing.html', category: 'Souvenirs' },
+        { name: 'Drawstring Bag', url: 'drawstring-bag-printing.html', category: 'Souvenirs' },
+        // Souvenirs – Custom Calendars
+        { name: 'Table Calendar', url: 'table-calendar-printing.html', category: 'Souvenirs' },
+        { name: 'Wall Calendar', url: 'wall-calendar-printing.html', category: 'Souvenirs' },
+        // Souvenirs – Caps
+        { name: 'Face Cap', url: 'custom-face-cap.html', category: 'Souvenirs' },
+        { name: 'Snapback Cap', url: 'snapback-cap-printing.html', category: 'Souvenirs' },
+        // Souvenirs – Custom Mugs
+        { name: 'Coated Mug', url: 'custom-mug.html', category: 'Souvenirs' },
+        { name: 'Magic Mug', url: 'magic-mug-printing.html', category: 'Souvenirs' },
+        { name: 'Mirror Lid Mug', url: 'mugs-printing.html', category: 'Souvenirs' },
+        { name: 'Custom Mirror Lid Mug', url: 'custom-mirror-lid-mug-printing.html', category: 'Souvenirs' },
+        { name: 'Travel Mug', url: 'travel-mug-printing.html', category: 'Souvenirs' },
+        { name: 'Branded Paper Coffee Cup', url: 'branded-paper-coffee-cup-printing.html', category: 'Souvenirs' },
+        // Souvenirs – Branded Umbrella
+        { name: 'Custom Umbrella', url: 'custom-umbrella-printing.html', category: 'Souvenirs' },
+        { name: 'Bottle-Shaped Umbrella', url: 'bottle-shaped-umbrella-printing.html', category: 'Souvenirs' },
+        // Branding & Packaging – Clothing & Apparel
+        { name: 'Roundneck T-Shirt', url: 't-shirts.html', category: 'Branding & Packaging' },
+        { name: 'Polo T-Shirt', url: 'custom-polo-tshirt.html', category: 'Branding & Packaging' },
+        { name: 'V-Neck T-Shirt', url: 'custom-vneck-tshirt-print.html', category: 'Branding & Packaging' },
+        { name: 'Corporate T-Shirt', url: 'custom-corporate-tshirt.html', category: 'Branding & Packaging' },
+        { name: 'Corporate Button-Down T-Shirt', url: 'button-down-polo-tshirt-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Safety Jacket / Reflective Vest', url: 'safety-work-vest-reflective-jacket-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Varsity Jacket', url: 'custom-branded-versity-jacket-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Custom Hoodies', url: 'branded-hoodies-printing.html', category: 'Branding & Packaging' },
+        { name: 'Custom Sweatshirt', url: 'customized-sweatshirts-printing-printing.html', category: 'Branding & Packaging' },
+        // Branding & Packaging – Large Formats
+        { name: 'Roll-Up Banner', url: 'roll-up-banner-printing.html', category: 'Branding & Packaging' },
+        { name: 'X-Banner', url: 'x-banner-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Sticker Label / Sticker Printing', url: 'sticker-label-printing.html', category: 'Branding & Packaging' },
+        { name: 'Vehicle Branding / Car Wrap', url: 'vehicle-branding-printing.html', category: 'Branding & Packaging' },
+        { name: 'Bunting Flags / PVC Bunting', url: 'pvc-bunting-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Teardrop / Flying Banner', url: 'teardrop-flying-banner-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Promotional Counter Table', url: 'custom-promotional-counter-table-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Gazebo / Canopy Tent', url: 'custom-gazebo-canopy-tent-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Lamp Post Banner', url: 'lamp-post-banner-sign-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'POS Display Stand', url: 'custom-point-of-sale-display-stand-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Advertisement Poster / Advert Poster', url: 'advert-poster-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Flyer / Promotional Flyer', url: 'flyer-printing-printing.html', category: 'Branding & Packaging' },
+        // Branding & Packaging – Cards and Tags
+        { name: 'Business Card', url: 'custom-business-cards.html', category: 'Branding & Packaging' },
+        { name: 'Plastic Business Card / PVC Card', url: 'pvc-transparent-plastic-business-card-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Thank You Card', url: 'custom-business-customer-thank-you-card-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Custom Lanyard / ID Card Rope', url: 'custom-lanyard.html', category: 'Branding & Packaging' },
+        { name: 'Woven Label / Clothing Label', url: 'custom-clothing-woven-label-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Magnetic Name Tag', url: 'custom-magnetic-name-tag-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Component Badge / Button Badge', url: 'component-button-badge-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Clothing Hang Tags', url: 'custom-clothing-hang-tag-label-cards-printing.html', category: 'Branding & Packaging' },
+        // Branding & Packaging – Office Stationeries
+        { name: 'Custom Letterhead', url: 'custom-letterhead.html', category: 'Branding & Packaging' },
+        { name: 'C4 Envelope', url: 'custom-c4-envelope-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'File Presentation Folder', url: 'office-file-folder-print-printing.html', category: 'Branding & Packaging' },
+        // Branding & Packaging – Brochures
+        { name: 'Bi-fold Brochure', url: 'bifold-product-printing.html', category: 'Branding & Packaging' },
+        { name: 'Company Profile / Booklet', url: 'brochure-company-profile-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Tri-fold Brochure', url: 'trifold-brochure-printing-printing.html', category: 'Branding & Packaging' },
+        // Branding & Packaging – Awards & Medals
+        { name: 'Custom Certificate', url: 'custom-certificate-of-completion-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Wooden Award Plaque', url: 'custom-wooden-award-plaque-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Crystal Award Plaque', url: 'custom-crystal-award-plaque-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Custom Medal', url: 'commemorative-achievement-medal-print-printing.html', category: 'Branding & Packaging' },
+        // Branding & Packaging – Signs & Posters
+        { name: 'Acrylic Table Sign', url: 'custom-acrylic-business-social-media-signage-printing.html', category: 'Branding & Packaging' },
+        { name: '3D Company Signage / Wall Branding', url: 'custom-office-wall-branding-printing.html', category: 'Branding & Packaging' },
+        { name: 'Glass Signage', url: 'custom-office-wall-branding-printing.html', category: 'Branding & Packaging' },
+        { name: 'Neon Sign', url: 'custom-office-wall-branding-printing.html', category: 'Branding & Packaging' },
+        { name: 'Logo Neon Signage', url: 'logo-neon-signage-printing.html', category: 'Branding & Packaging' },
+        { name: 'Indoor Circle LED Signage', url: 'logo-neon-signage-printing.html', category: 'Branding & Packaging' },
+        // Branding & Packaging – Custom Nylons & Boxes
+        { name: 'Poly Bag Nylon / Singlet Nylon Bag', url: 'nylon-shopping-bag-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Courier Nylon / Mailer Bag', url: 'courier-shopping-bag-print-printing.html', category: 'Branding & Packaging' },
+        { name: 'Gift Packaging Box', url: 'branded-box-printing-printing.html', category: 'Branding & Packaging' },
+        { name: 'Custom Pizza Box', url: 'custom-pizza-box-printing.html', category: 'Branding & Packaging' },
+        // Event Items – Menu & Tags
+        { name: 'A5 Menu Card', url: 'a5-menu-card-printing-printing.html', category: 'Event Items' },
+        { name: 'Table Tag / Tent Card', url: 'event-table-tags-tent-cards-printing-printing.html', category: 'Event Items' },
+        // Event Items – Program of Event
+        { name: 'Burial / Funeral Program', url: 'funeral-program-print-printing.html', category: 'Event Items' },
+        { name: 'Wedding Program of Event', url: 'marriage-wedding-program-of-event-brochure-print-printing.html', category: 'Event Items' },
+        { name: 'Birthday Program', url: 'square-birthday-program-print-printing.html', category: 'Event Items' },
+        // Event Items – Invites
+        { name: 'Wedding Invitation Card', url: 'wedding-invitation-card-printing-printing.html', category: 'Event Items' },
+        { name: 'Funeral / Birthday Invite', url: 'invitations-printing.html', category: 'Event Items' },
+        { name: 'Event Ticket / Access Card', url: 'custom-event-ticket-print-printing.html', category: 'Event Items' },
+        { name: 'Custom Wedding Access Card', url: 'custom-wedding-access-card-printing.html', category: 'Event Items' },
+        // Event Items – Handbands & Handtags
+        { name: 'Silicone / Rubber Wristband', url: 'custom-silicon-wristband.html', category: 'Event Items' },
+        { name: 'Plastic Event Handtag', url: 'plastic-event-handtag-printing.html', category: 'Event Items' },
+        { name: 'Tyvek Paper Handtag', url: 'tyvek-paper-handtag-printing.html', category: 'Event Items' }
+    ];
+
+    var searchInput  = document.getElementById('productSearch');
+    var clearBtn     = document.getElementById('clearSearch');
+    var noResults    = document.getElementById('searchNoResults');
+    if (!searchInput) return;
+
+    /* ── Dropdown container ── */
+    var dropdown = document.createElement('ul');
+    dropdown.id = 'searchDropdown';
+    dropdown.style.cssText = [
+        'position:absolute', 'z-index:9999', 'background:#fff',
+        'border:1px solid #dee2e6', 'border-radius:0.5rem',
+        'box-shadow:0 6px 24px rgba(0,0,0,.12)', 'list-style:none',
+        'margin:0', 'padding:0', 'width:100%', 'max-height:320px',
+        'overflow-y:auto', 'display:none'
+    ].join(';');
+
+    var wrapper = searchInput.closest('.input-group').parentElement;
+    wrapper.style.position = 'relative';
+    wrapper.appendChild(dropdown);
+
+    /* ── Category colour map ── */
+    var catColour = {
+        'Souvenirs': '#0d6efd',
+        'Branding & Packaging': '#198754',
+        'Event Items': '#dc3545'
+    };
+
+    function renderDropdown(matches) {
+        dropdown.innerHTML = '';
+        if (!matches.length) { dropdown.style.display = 'none'; return; }
+        matches.forEach(function (p) {
+            var li = document.createElement('li');
+            li.style.cssText = 'padding:9px 14px;cursor:pointer;border-bottom:1px solid #f0f0f0;display:flex;justify-content:space-between;align-items:center;';
+            li.innerHTML =
+                '<span style="font-size:.95rem;font-weight:500;">' + p.name + '</span>' +
+                '<span style="font-size:.72rem;background:' + (catColour[p.category] || '#6c757d') + ';color:#fff;padding:2px 8px;border-radius:20px;white-space:nowrap;margin-left:8px;">' + p.category + '</span>';
+            li.addEventListener('mousedown', function (e) {
+                e.preventDefault();
+                window.location.href = p.url;
+            });
+            li.addEventListener('mouseover', function () { this.style.background = '#f8f9fa'; });
+            li.addEventListener('mouseout',  function () { this.style.background = ''; });
+            dropdown.appendChild(li);
+        });
+        dropdown.style.display = 'block';
+    }
+
+    function filterPageCards(query) {
+        var items = document.querySelectorAll('.filter-container .grid-item');
+        var visibleCount = 0;
+        items.forEach(function (item) {
+            var titleEl = item.querySelector('.card-title');
+            var title = titleEl ? titleEl.textContent.toLowerCase() : '';
+            if (!query || title.includes(query)) { item.style.display = ''; visibleCount++; }
+            else { item.style.display = 'none'; }
+        });
+        noResults.style.display = (query && visibleCount === 0) ? 'block' : 'none';
+    }
+
+    searchInput.addEventListener('input', function () {
+        var query = this.value.trim().toLowerCase();
+        clearBtn.style.display = query ? 'block' : 'none';
+
+        if (!query) {
+            dropdown.style.display = 'none';
+            filterPageCards('');
+            return;
+        }
+
+        /* search full catalogue */
+        var matches = allProducts.filter(function (p) {
+            return p.name.toLowerCase().includes(query);
+        }).slice(0, 10);
+
+        renderDropdown(matches);
+        filterPageCards(query);
+    });
+
+    searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { dropdown.style.display = 'none'; }
+        if (e.key === 'Enter') {
+            var first = dropdown.querySelector('li');
+            if (first) first.dispatchEvent(new MouseEvent('mousedown'));
+        }
+    });
+
+    document.addEventListener('click', function (e) {
+        if (!wrapper.contains(e.target)) dropdown.style.display = 'none';
+    });
+
+    searchInput.addEventListener('focus', function () {
+        if (this.value.trim()) dropdown.style.display = 'block';
+    });
+
+    clearBtn.addEventListener('click', function () {
+        searchInput.value = '';
+        dropdown.style.display = 'none';
+        clearBtn.style.display = 'none';
+        noResults.style.display = 'none';
+        filterPageCards('');
+        searchInput.focus();
+    });
+})();
+</script>
 
 </body>
 
