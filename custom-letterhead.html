@@ -41,6 +41,33 @@ s0.parentNode.insertBefore(s1,s0);
 </head>
 
 <body>
+<!-- ===== DISCOUNT FORTUNE WHEEL POPUP ===== -->
+<div id="ypWheelOverlay" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:99999;align-items:center;justify-content:center;padding:16px;">
+  <div id="ypWheelModal" style="background:#fff;border-radius:20px;padding:28px 22px 22px;max-width:430px;width:100%;position:relative;text-align:center;transform:scale(0);transition:transform .45s cubic-bezier(.34,1.56,.64,1);box-shadow:0 24px 80px rgba(0,0,0,.35);">
+    <button onclick="ypCloseWheel()" style="position:absolute;top:12px;right:16px;background:none;border:none;font-size:26px;line-height:1;cursor:pointer;color:#aaa;" title="Close">&times;</button>
+    <div style="margin-bottom:12px;">
+      <div style="font-size:2.4rem;line-height:1;">&#127873;</div>
+      <h3 style="margin:6px 0 4px;font-weight:800;color:#0d6efd;font-size:1.5rem;">Spin &amp; Win a Discount!</h3>
+      <p style="color:#6c757d;font-size:.88rem;margin:0;">Spin the wheel for an exclusive deal on your order today.</p>
+    </div>
+    <div style="position:relative;display:inline-block;">
+      <div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:26px solid #0d6efd;z-index:2;filter:drop-shadow(0 3px 4px rgba(0,0,0,.25));"></div>
+      <canvas id="ypWheelCanvas" width="300" height="300" style="display:block;cursor:pointer;border-radius:50%;" title="Click to spin!"></canvas>
+    </div>
+    <button id="ypSpinBtn" onclick="ypSpin()" style="margin-top:16px;width:100%;padding:13px;background:linear-gradient(135deg,#0d6efd,#0a58ca);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:700;cursor:pointer;letter-spacing:.6px;box-shadow:0 4px 14px rgba(13,110,253,.4);">&#127919; SPIN THE WHEEL</button>
+    <div id="ypWheelResult" style="display:none;margin-top:16px;padding:16px;border-radius:12px;border:2px dashed #0d6efd;background:#f0f7ff;transition:all .3s;">
+      <p style="margin:0 0 4px;font-size:.85rem;color:#555;">You won:</p>
+      <h4 id="ypResultText" style="margin:0 0 8px;color:#0d6efd;font-size:1.5rem;font-weight:800;"></h4>
+      <p style="margin:0 0 6px;font-size:.82rem;color:#666;">Show this code on WhatsApp when placing your order:</p>
+      <div id="ypCouponCode" style="background:#0d6efd;color:#fff;padding:9px 18px;border-radius:8px;font-size:1.15rem;font-weight:800;letter-spacing:3px;display:inline-block;"></div>
+      <br>
+      <button id="ypWABtn" style="margin-top:12px;width:100%;padding:11px;background:#25D366;color:#fff;border:none;border-radius:9px;font-size:.95rem;font-weight:700;cursor:pointer;">&#128172; Claim on WhatsApp</button>
+    </div>
+    <p style="margin-top:12px;margin-bottom:0;font-size:.72rem;color:#bbb;">One spin per visitor. Valid for new orders only.</p>
+  </div>
+</div>
+<!-- ===== END FORTUNE WHEEL ===== -->
+
     <header class="navbar-light navbar-sticky header-static">
         <!-- Logo Nav START -->
         <nav class="navbar navbar-expand-xl">
@@ -954,6 +981,101 @@ JS libraries, plugins and custom scripts -->
 <!-- Template Functions -->
 <script src="assets/js/functions.js"></script>
 
+
+<!-- ===== FORTUNE WHEEL SCRIPT ===== -->
+<script>
+(function () {
+    var STORAGE_KEY = 'ypWheelShown';
+    var segments = [
+        { label: '5% Off',        code: 'YUMARIB5',   color: '#0d6efd', bg: '#cfe2ff' },
+        { label: '10% Off',       code: 'YUMARIB10',  color: '#198754', bg: '#d1e7dd' },
+        { label: 'Free Delivery', code: 'YUMFREE',    color: '#fd7e14', bg: '#ffe5d0' },
+        { label: '15% Off',       code: 'YUMARIB15',  color: '#dc3545', bg: '#f8d7da' },
+        { label: 'Try Again',     code: null,          color: '#6c757d', bg: '#e9ecef' },
+        { label: '20% Off',       code: 'YUMARIB20',  color: '#6f42c1', bg: '#ede0fd' },
+        { label: '5% Off',        code: 'YUMARIB5',   color: '#0dcaf0', bg: '#cff4fc' },
+        { label: '10% Off',       code: 'YUMARIB10',  color: '#e67e22', bg: '#fef3e2' }
+    ];
+    var n = segments.length, arc = (2 * Math.PI) / n, angle = 0, spinning = false, spun = false;
+    var overlay = document.getElementById('ypWheelOverlay');
+    var modal   = document.getElementById('ypWheelModal');
+    var canvas  = document.getElementById('ypWheelCanvas');
+    var ctx     = canvas ? canvas.getContext('2d') : null;
+    var spinBtn = document.getElementById('ypSpinBtn');
+    var resultEl= document.getElementById('ypWheelResult');
+    var textEl  = document.getElementById('ypResultText');
+    var codeEl  = document.getElementById('ypCouponCode');
+    var waBtn   = document.getElementById('ypWABtn');
+    if (!canvas || !ctx) return;
+    function draw(a) {
+        var cx = canvas.width/2, cy = canvas.height/2, r = cx-6;
+        ctx.clearRect(0,0,canvas.width,canvas.height);
+        for (var i=0;i<n;i++) {
+            var s=a+i*arc, e=s+arc;
+            ctx.beginPath(); ctx.moveTo(cx,cy); ctx.arc(cx,cy,r,s,e); ctx.closePath();
+            ctx.fillStyle=segments[i].color; ctx.fill();
+            ctx.strokeStyle='#fff'; ctx.lineWidth=2.5; ctx.stroke();
+            ctx.save(); ctx.translate(cx,cy); ctx.rotate(s+arc/2);
+            ctx.textAlign='right'; ctx.fillStyle='#fff'; ctx.font='bold 12.5px Rubik,sans-serif';
+            ctx.shadowColor='rgba(0,0,0,.5)'; ctx.shadowBlur=3;
+            ctx.fillText(segments[i].label,r-10,5); ctx.restore();
+        }
+        ctx.beginPath(); ctx.arc(cx,cy,24,0,2*Math.PI);
+        ctx.fillStyle='#fff'; ctx.fill(); ctx.strokeStyle='#0d6efd'; ctx.lineWidth=3; ctx.stroke();
+        ctx.fillStyle='#0d6efd'; ctx.font='bold 16px sans-serif';
+        ctx.textAlign='center'; ctx.textBaseline='middle';
+        ctx.fillText('\uD83C\uDFAF',cx,cy);
+    }
+    function ease(t){return 1-Math.pow(1-t,4);}
+    window.ypSpin = function(){
+        if(spinning||spun) return;
+        spinning=true; spinBtn.disabled=true; spinBtn.textContent='Spinning\u2026';
+        var idx; do{idx=Math.floor(Math.random()*n);}while(segments[idx].label==='Try Again'&&Math.random()>0.12);
+        var duration=4500+Math.random()*1500;
+        var landAngle=-Math.PI/2-(idx*arc+arc/2);
+        var target=angle+6*2*Math.PI+((landAngle-angle)%(2*Math.PI));
+        var init=angle,t0=null;
+        function frame(ts){
+            if(!t0)t0=ts;
+            var p=Math.min((ts-t0)/duration,1);
+            angle=init+ease(p)*(target-init); draw(angle);
+            if(p<1){requestAnimationFrame(frame);}
+            else{angle=angle%(2*Math.PI);spinning=false;spun=true;showResult(segments[idx]);}
+        }
+        requestAnimationFrame(frame);
+    };
+    function showResult(seg){
+        spinBtn.style.display='none'; resultEl.style.display='block';
+        resultEl.style.borderColor=seg.color; resultEl.style.background=seg.bg;
+        if(seg.label==='Try Again'){
+            textEl.innerHTML='\uD83D\uDE05 Better luck next time!'; textEl.style.color='#6c757d';
+            codeEl.style.display='none'; waBtn.style.background='#0d6efd';
+            waBtn.textContent='\uD83D\uDCAC Chat Us \u2013 Get a Deal Anyway';
+            waBtn.onclick=function(){window.open('https://wa.me/2349133654044?text=Hi%20Yumarib%20Prints!%20I%20visited%20your%20website%20and%20would%20love%20to%20place%20an%20order.','_blank');};
+        } else {
+            textEl.innerHTML='\uD83C\uDF89 You won '+seg.label+'!'; textEl.style.color=seg.color;
+            codeEl.style.display='inline-block'; codeEl.style.background=seg.color; codeEl.textContent=seg.code;
+            waBtn.textContent='\uD83D\uDCAC Claim on WhatsApp';
+            waBtn.onclick=function(){window.open('https://wa.me/2349133654044?text=Hi%20Yumarib%20Prints!%20I%20just%20won%20'+encodeURIComponent(seg.label)+'%20on%20your%20website.%20My%20discount%20code%20is%20'+encodeURIComponent(seg.code)+'.%20I%27d%20like%20to%20place%20an%20order!','_blank');};
+        }
+        localStorage.setItem(STORAGE_KEY,'1');
+    }
+    window.ypCloseWheel=function(){
+        modal.style.transform='scale(0)';
+        setTimeout(function(){overlay.style.display='none';},380);
+        localStorage.setItem(STORAGE_KEY,'1');
+    };
+    function openWheel(){
+        overlay.style.display='flex';
+        setTimeout(function(){modal.style.transform='scale(1)';},60);
+        draw(angle);
+    }
+    canvas.addEventListener('click',window.ypSpin);
+    overlay.addEventListener('click',function(e){if(e.target===overlay)window.ypCloseWheel();});
+    if(!localStorage.getItem(STORAGE_KEY)){setTimeout(openWheel,2000);}
+})();
+</script>
+<!-- ===== END FORTUNE WHEEL SCRIPT ===== -->
 </body>
 
 </html>
