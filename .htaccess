@@ -1,22 +1,51 @@
-Options +FollowSymLinks
-RewriteEngine on 
+Options +FollowSymLinks -MultiViews
+RewriteEngine On
+
+# Do not rewrite real files or directories (fixes sitemap.xml 500 / static assets)
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Force HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Force www
+RewriteCond %{HTTP_HOST} ^yumaribprints\.com$ [NC]
+RewriteRule ^ https://www.yumaribprints.com%{REQUEST_URI} [L,R=301]
+
+# Duplicate / alternate URL consolidations (301 to canonical)
+RewriteRule ^paper-bag-printing-printing\.html$ /paper-bag-printing.html [L,R=301]
+RewriteRule ^roll-up-banner-printing-printing\.html$ /roll-up-banner-printing.html [L,R=301]
+RewriteRule ^tote-bag-printing-printing\.html$ /tote-bag-printing.html [L,R=301]
+RewriteRule ^brochure-printing-printing\.html$ /brochure-company-profile-printing-printing.html [L,R=301]
+RewriteRule ^custom-branded-wireless-mouse-print-printing\.html$ /branded-mouse-printing.html [L,R=301]
+RewriteRule ^custom-business-cards\.html$ /business-cards-printing.html [L,R=301]
+RewriteRule ^custom-mousepad-printing\.html$ /branded-mousepad-printing-printing.html [L,R=301]
+RewriteRule ^sticker-label-printing\.html$ /label-sticker-printing-printing.html [L,R=301]
+RewriteRule ^sticker-printing-printing\.html$ /label-sticker-printing-printing.html [L,R=301]
+RewriteRule ^table-calendar-printing\.html$ /table-calendar-print-printing.html [L,R=301]
+RewriteRule ^vehicle-car-branding-printing\.html$ /vehicle-branding-printing.html [L,R=301]
+RewriteRule ^soft-cover-jotter-printing\.html$ /soft-cover-jotter-print-printing.html [L,R=301]
+RewriteRule ^home\.html$ / [L,R=301]
+RewriteRule ^home\.php$ / [L,R=301]
+RewriteRule ^index\.html$ / [L,R=301]
+
+# Pretty URL helpers
+RewriteRule ^error_page$ /404.html [L]
+RewriteRule ^yumarib-home$ / [L,R=301]
+RewriteRule ^about-yumaribprints$ /about-yumaribprints.html [L]
+RewriteRule ^tshirts-printing$ /t-shirts.html [L,R=301]
+RewriteRule ^contact-us$ /contact-us.html [L]
+
+# Extensionless PHP/HTML fallback (only if file does not already exist)
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.php -f
 RewriteRule ^(.*)$ $1.php [NC,L]
+
+RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.html -f
 RewriteRule ^(.*)$ $1.html [NC,L]
-ErrorDocument 404 https://yumaribprints.com/404
-Rewriterule ^error_page$ 404.html 
-Rewriterule ^yumarib-home$ home.html
-Rewriterule ^about-yumaribprints$ about-yumaribprints.html
-Rewriterule ^tshirts-printing$ tshirts.html
-Rewriterule ^contact-us$ contact-us.html
 
-
-##Force SSL
-#Normal way (in case you need to deploy to NON-heroku)
-RewriteCond %{HTTPS} !=on
-#Heroku way
-RewriteCond %{HTTP:X-Forwarded-Proto} !https
-#If neither above conditions are met, redirect to https
-RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+ErrorDocument 404 /404.html

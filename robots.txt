@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# Prefer clean sitemap; PHP fallback available at /sitemap.php
 Sitemap: https://www.yumaribprints.com/sitemap.xml
+Sitemap: https://www.yumaribprints.com/sitemap.php
+Sitemap: https://www.yumaribprints.com/image-sitemap.xml
+
+Host: https://www.yumaribprints.com
