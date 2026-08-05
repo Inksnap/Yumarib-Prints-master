@@ -259,25 +259,25 @@ Main hero END -->
             <div class="container">
                 <div class="row align-items-center g-4">
                     <div class="col-lg-7">
-                        <h2 class="mb-3">Printing Company in Shomolu, Lagos</h2>
-                        <p class="mb-3">Yumarib Prints is a printing, branding and packaging company based at <strong>34, Oguntolu Street, Shomolu, Lagos</strong>. We help businesses, churches, schools and event planners get custom prints with clear pricing, fast turnaround and nationwide delivery.</p>
-                        <p class="mb-3">From branded t-shirts, business cards and roll-up banners to souvenirs, packaging and event materials, our team handles design support through production. We serve clients in Yaba, Surulere, Ikeja, Lekki, Victoria Island, Ikoyi and across Nigeria.</p>
+                        <h2 class="mb-3">Branding &amp; Creative Agency in Lagos</h2>
+                        <p class="mb-3">Yumarib Prints is a branding and creative agency helping businesses build strong visual identities and memorable brand experiences. From strategy and design to production, we turn ideas into polished brand assets that look consistent across every touchpoint.</p>
+                        <p class="mb-3">We partner with startups, growing brands, churches, schools and corporate organisations to deliver brand identity, packaging, promotional materials, corporate gifts and campaign visuals. Whether you need a full brand rollout or a single campaign piece, our team handles concept, design and finishing with agency-level attention to detail.</p>
                         <ul class="list-group list-group-borderless mb-0">
-                            <li class="list-group-item px-0 py-1"><i class="bi bi-check-circle-fill text-primary me-2"></i>Custom printing &amp; branding for businesses and events</li>
-                            <li class="list-group-item px-0 py-1"><i class="bi bi-check-circle-fill text-primary me-2"></i>Quantity-based pricing (higher quantity, lower unit price)</li>
-                            <li class="list-group-item px-0 py-1"><i class="bi bi-check-circle-fill text-primary me-2"></i>WhatsApp ordering and free quotes</li>
-                            <li class="list-group-item px-0 py-1"><i class="bi bi-check-circle-fill text-primary me-2"></i>Delivery across Lagos and nationwide</li>
+                            <li class="list-group-item px-0 py-1"><i class="bi bi-check-circle-fill text-primary me-2"></i>Brand identity, visual design and creative direction</li>
+                            <li class="list-group-item px-0 py-1"><i class="bi bi-check-circle-fill text-primary me-2"></i>Packaging, promotional items and corporate branding</li>
+                            <li class="list-group-item px-0 py-1"><i class="bi bi-check-circle-fill text-primary me-2"></i>End-to-end support from concept to finished production</li>
+                            <li class="list-group-item px-0 py-1"><i class="bi bi-check-circle-fill text-primary me-2"></i>Trusted by brands across Lagos and nationwide</li>
                         </ul>
                     </div>
                     <div class="col-lg-5">
                         <div class="bg-light rounded-3 p-4">
-                            <h3 class="h5 mb-3">Visit or Contact Us</h3>
+                            <h3 class="h5 mb-3">Start a Project With Us</h3>
                             <p class="mb-2"><i class="bi bi-geo-alt-fill text-primary me-2"></i>34, Oguntolu Street, Shomolu, Lagos, Nigeria</p>
                             <p class="mb-2"><i class="bi bi-telephone-fill text-primary me-2"></i><a href="tel:+2349133654044">+234 913 365 4044</a></p>
                             <p class="mb-2"><i class="bi bi-envelope-fill text-primary me-2"></i><a href="mailto:yumaribprints@gmail.com">yumaribprints@gmail.com</a></p>
                             <p class="mb-3"><i class="bi bi-clock-fill text-primary me-2"></i>Mon - Sat: 09:00am - 7:30pm</p>
-                            <a href="https://wa.me/2349133654044" class="btn btn-primary"><i class="fab fa-whatsapp me-2"></i>Chat on WhatsApp</a>
-                            <a href="contact-us.html" class="btn btn-outline-primary ms-2">Contact Page</a>
+                            <a href="https://wa.me/2349133654044" class="btn btn-primary"><i class="fab fa-whatsapp me-2"></i>Discuss Your Brand</a>
+                            <a href="contact-us.html" class="btn btn-outline-primary ms-2">Contact Us</a>
                         </div>
                     </div>
                 </div>
