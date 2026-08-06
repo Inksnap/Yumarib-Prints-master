@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, maximum-scale=1">
+  <title>Catalogue Flipbook | Yumarib Prints</title>
+  <meta name="description" content="Flip through the Yumarib Prints product catalogue like a book. Branding, packaging and printing products in Lagos.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.yumaribprints.com/catalogue-viewer.html">
+  <link rel="shortcut icon" href="assets/logo&favicon/yumarib-favicon-logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+  <style>
+    :root {
+      --bg: #1a1d24;
+      --panel: #232833;
+      --accent: #0d6efd;
+      --text: #f5f7fb;
+      --muted: #9aa3b5;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: radial-gradient(circle at top, #2b3344 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: Rubik, sans-serif;
+      overflow: hidden;
+    }
+    .viewer-shell {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .viewer-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: rgba(0,0,0,.35);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      z-index: 5;
+    }
+    .viewer-top h1 {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .viewer-top a, .viewer-top button {
+      color: var(--text);
+      text-decoration: none;
+      background: transparent;
+      border: 1px solid rgba(255,255,255,.18);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: .85rem;
+      cursor: pointer;
+    }
+    .viewer-top a:hover, .viewer-top button:hover {
+      background: rgba(255,255,255,.08);
+    }
+    .viewer-stage {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      position: relative;
+      min-height: 0;
+    }
+    #book {
+      margin: 0 auto;
+      box-shadow: 0 18px 50px rgba(0,0,0,.45);
+    }
+    .page-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #fff;
+      display: block;
+    }
+    .viewer-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 12px 14px 18px;
+      background: rgba(0,0,0,.28);
+      border-top: 1px solid rgba(255,255,255,.08);
+    }
+    .viewer-controls button {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      font-size: 1.25rem;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(13,110,253,.35);
+    }
+    .viewer-controls button:disabled {
+      opacity: .45;
+      cursor: default;
+      box-shadow: none;
+    }
+    #pageLabel {
+      min-width: 90px;
+      text-align: center;
+      color: var(--muted);
+      font-size: .95rem;
+    }
+    .hint {
+      position: absolute;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,.65);
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: .8rem;
+      pointer-events: none;
+      opacity: 1;
+      transition: opacity .4s ease;
+      z-index: 4;
+    }
+    .hint.hide { opacity: 0; }
+    .loading {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(26,29,36,.85);
+      z-index: 6;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .spinner {
+      width: 42px;
+      height: 42px;
+      border: 3px solid rgba(255,255,255,.2);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin .8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (min-width: 900px) {
+      .viewer-top h1 { font-size: 1.15rem; }
+      .hint { content: "Click corners or use arrows to turn pages"; }
+    }
+  </style>
+</head>
+<body>
+  <div class="viewer-shell">
+    <div class="viewer-top">
+      <a href="catalogue.html"><i class="bi bi-arrow-left"></i> Back</a>
+      <h1>Yumarib Prints Catalogue</h1>
+      <a href="assets/catalogue/yumarib-prints-catalogue.pdf" download><i class="bi bi-download"></i> PDF</a>
+    </div>
+
+    <div class="viewer-stage">
+      <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <div>Opening catalogue...</div>
+      </div>
+      <div id="book"></div>
+      <div id="hint" class="hint">Swipe or tap edges to turn pages</div>
+    </div>
+
+    <div class="viewer-controls">
+      <button type="button" id="prevBtn" aria-label="Previous page"><i class="bi bi-chevron-left"></i></button>
+      <div id="pageLabel">1 / 114</div>
+      <button type="button" id="nextBtn" aria-label="Next page"><i class="bi bi-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <script>
+  (function () {
+    var TOTAL = 114;
+    var images = [];
+    for (var i = 1; i <= TOTAL; i++) {
+      var n = String(i).padStart(3, '0');
+      images.push('assets/catalogue/pages/page-' + n + '.jpg');
+    }
+
+    var bookEl = document.getElementById('book');
+    var loading = document.getElementById('loading');
+    var pageLabel = document.getElementById('pageLabel');
+    var prevBtn = document.getElementById('prevBtn');
+    var nextBtn = document.getElementById('nextBtn');
+    var hint = document.getElementById('hint');
+
+    function stageSize() {
+      var stage = document.querySelector('.viewer-stage');
+      var w = Math.max(280, stage.clientWidth - 24);
+      var h = Math.max(360, stage.clientHeight - 24);
+      // Keep page proportions close to portrait catalogue pages
+      var pageW = Math.min(w, Math.floor(h * 0.72));
+      var pageH = Math.min(h, Math.floor(pageW / 0.72));
+      if (window.innerWidth >= 900) {
+        // desktop: allow two-page spread width
+        pageW = Math.min(Math.floor(w / 2) - 8, 420);
+        pageH = Math.min(h, Math.floor(pageW / 0.72));
+      }
+      return { w: pageW, h: pageH };
+    }
+
+    var size = stageSize();
+    var isMobile = window.innerWidth < 900;
+
+    var pageFlip = new St.PageFlip(bookEl, {
+      width: size.w,
+      height: size.h,
+      size: 'fixed',
+      minWidth: 280,
+      maxWidth: 900,
+      minHeight: 360,
+      maxHeight: 1200,
+      drawShadow: true,
+      flippingTime: 800,
+      usePortrait: isMobile,
+      startPage: 0,
+      autoSize: true,
+      maxShadowOpacity: 0.45,
+      showCover: true,
+      mobileScrollSupport: false,
+      swipeDistance: 30,
+      clickEventForward: true,
+      useMouseEvents: true,
+      showPageCorners: true,
+      disableFlipByClick: false
+    });
+
+    pageFlip.loadFromImages(images);
+
+    function syncUI(pageIndex) {
+      var current = pageIndex + 1;
+      pageLabel.textContent = current + ' / ' + TOTAL;
+      prevBtn.disabled = pageIndex <= 0;
+      nextBtn.disabled = pageIndex >= TOTAL - 1;
+    }
+
+    pageFlip.on('flip', function (e) {
+      syncUI(e.data);
+      hint.classList.add('hide');
+    });
+
+    pageFlip.on('changeState', function () {
+      loading.style.display = 'none';
+    });
+
+    // Hide loading once first images settle
+    setTimeout(function () {
+      loading.style.display = 'none';
+      syncUI(0);
+    }, 700);
+
+    setTimeout(function () { hint.classList.add('hide'); }, 3500);
+
+    prevBtn.addEventListener('click', function () { pageFlip.flipPrev(); });
+    nextBtn.addEventListener('click', function () { pageFlip.flipNext(); });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') pageFlip.flipPrev();
+      if (e.key === 'ArrowRight') pageFlip.flipNext();
+    });
+
+    window.addEventListener('resize', function () {
+      // Keep simple: reload size on orientation change
+      // StPageFlip updates via autoSize; force UI refresh
+      syncUI(pageFlip.getCurrentPageIndex());
+    });
+  })();
+  </script>
+</body>
+</html>
