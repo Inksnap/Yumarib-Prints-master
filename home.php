@@ -144,7 +144,7 @@ s0.parentNode.insertBefore(s1,s0);
                         </ul>
                         </li>
                         <!-- Nav item 4 link-->
-                        <li class="nav-item"> <a class="nav-link" href="about-yumaribprints.html">ABOUT</a></li>
+                        <li class="nav-item"> <a class="nav-link" href="catalogue.html">CATALOGUE</a></li> <li class="nav-item"> <a class="nav-link" href="about-yumaribprints.html">ABOUT</a></li>
                         <li class="nav-item"> <a class="nav-link" href="contact-us.html">CONTACT US</a></li>
                     </ul>
                 <ul class="nav navbar-brand mb-n3">
@@ -277,7 +277,8 @@ Main hero END -->
                             <p class="mb-2"><i class="bi bi-envelope-fill text-primary me-2"></i><a href="mailto:yumaribprints@gmail.com">yumaribprints@gmail.com</a></p>
                             <p class="mb-3"><i class="bi bi-clock-fill text-primary me-2"></i>Mon - Sat: 09:00am - 7:30pm</p>
                             <a href="https://wa.me/2349133654044" class="btn btn-primary"><i class="fab fa-whatsapp me-2"></i>Discuss Your Brand</a>
-                            <a href="contact-us.html" class="btn btn-outline-primary ms-2">Contact Us</a>
+                            <a href="catalogue.html" class="btn btn-outline-primary ms-2"><i class="bi bi-journal-richtext me-1"></i>View Catalogue</a>
+                            <a href="contact-us.html" class="btn btn-outline-secondary ms-2">Contact Us</a>
                         </div>
                     </div>
                 </div>
