@@ -119,9 +119,36 @@ s0.parentNode.insertBefore(s1,s0);
 <!-- <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE" /> -->
 
 <style>
-.yumarib-quote{border:1px solid #dee2e6;border-radius:.75rem;background:#fff;padding:1.25rem}
+.yumarib-quote{border:1px solid #dee2e6;border-radius:1rem;background:#fff;padding:1.5rem;box-shadow:0 4px 18px rgba(0,0,0,.05)}
 .yumarib-quote .form-control,.yumarib-quote .form-select{margin-bottom:.75rem}
 .grid-menu .nav{flex-wrap:wrap}
+/* Light theme refresh, same colours and fonts, same layout: slightly rounder
+   cards and buttons, softer shadows, cleaner spacing, fresher headings. */
+h1,h2{letter-spacing:-.01em}
+.filter-container .card{border-radius:1rem;box-shadow:0 2px 10px rgba(0,0,0,.05);transition:transform .25s ease,box-shadow .25s ease}
+.filter-container .card .card-body{padding-top:1rem}
+.filter-container .card .card-option{line-height:1.45}
+.btn{border-radius:.75rem;transition:transform .15s ease,box-shadow .25s ease,background-color .15s ease}
+.btn:active{transform:scale(.97)}
+.filter-container .btn,.yumarib-quote .btn{min-height:44px}
+.filter-container .card .text-start.p-0{display:flex;flex-wrap:wrap;gap:.4rem}
+.filter-container .card .text-start.p-0 .btn{padding:.55rem .9rem}
+.quote-stepper .btn{min-width:44px;min-height:44px;font-size:1.1rem}
+/* 3D lift on desktop only, no tilt on touch. */
+@media (hover:hover) and (pointer:fine){
+  .filter-container .grid-item{perspective:800px}
+  .filter-container .grid-item .card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(0,0,0,.12)}
+}
+@media (prefers-reduced-motion:reduce){
+  .filter-container .card,.btn{transition:none}
+}
+/* Sticky order bar, mobile only. Body padding keeps it off the footer. */
+.yumarib-sticky-bar{display:none}
+@media (max-width:767px){
+  body{padding-bottom:76px}
+  .yumarib-sticky-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:1030;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #dee2e6;box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+  .yumarib-sticky-bar .btn{flex:1;min-height:48px}
+}
 @media (max-width:390px){.yumarib-quote{padding:1rem}.grid-menu .nav-link{padding:.4rem .6rem;font-size:.9rem}}
 </style>
 </head>
@@ -335,7 +362,7 @@ Main hero END -->
 
         
         <!-- Instant Quote START -->
-        <section class="py-4">
+        <section class="py-4" id="instant-quote">
             <div class="container">
                 <div class="yumarib-quote">
                     <h2 class="h4 mb-2">Instant Quote</h2>
@@ -344,62 +371,71 @@ Main hero END -->
                         <div class="col-md-5">
                             <label class="form-label" for="quoteProduct">Product</label>
                             <select id="quoteProduct" class="form-select">
-<option value="6500" data-name="Custom Branded T-Shirt" data-url="t-shirts.html">Custom Branded T-Shirt - Starting at NGN 6,500</option>
-<option value="1500" data-name="Custom Paper Bags" data-url="paper-bag-printing.html">Custom Paper Bags - Starting at NGN 1,500</option>
-<option value="6500" data-name="Gift Packaging Boxes" data-url="branded-box-printing-printing.html">Gift Packaging Boxes - Starting at NGN 6,500</option>
-<option value="15000" data-name="Custom Business Cards" data-url="custom-business-cards.html">Custom Business Cards - Starting at NGN 15,000</option>
-<option value="280" data-name="Custom Polybag Nylon" data-url="nylon-shopping-bag-print-printing.html">Custom Polybag Nylon - Starting at NGN 280</option>
-<option value="4500" data-name="Branded Face Cap" data-url="custom-face-cap.html">Branded Face Cap - Starting at NGN 4,500</option>
-<option value="250" data-name="Courier Nylon Bag" data-url="courier-shopping-bag-print-printing.html">Courier Nylon Bag - Starting at NGN 250</option>
-<option value="5500" data-name="Custom Wall Calendar" data-url="wall-calendar-printing.html">Custom Wall Calendar - Starting at NGN 5,500</option>
-<option value="600" data-name="Bi-fold Brochure" data-url="bifold-product-printing.html">Bi-fold Brochure - Starting at NGN 600</option>
-<option value="15000" data-name="Customized Throw Pillow" data-url="throw-pillow-printing.html">Customized Throw Pillow - Starting at NGN 15,000</option>
-<option value="25000" data-name="Promotional Flyers" data-url="flyer-printing-printing.html">Promotional Flyers - Starting at NGN 25,000</option>
-<option value="600" data-name="Custom Branded Pens" data-url="custom-pen.html">Custom Branded Pens - Starting at NGN 600</option>
-<option value="3500" data-name="Custom Company Profile" data-url="brochure-company-profile-printing-printing.html">Custom Company Profile - Starting at NGN 3,500</option>
-<option value="155000" data-name="Custom Glass Signage" data-url="custom-office-wall-branding-printing.html">Custom Glass Signage - Starting at NGN 155,000</option>
-<option value="28000" data-name="Custom Singlet Nylon Bags" data-url="nylon-shopping-bag-print-printing.html">Custom Singlet Nylon Bags - Starting at NGN 28,000</option>
-<option value="230000" data-name="Custom Vehicle Branding" data-url="vehicle-branding-printing.html">Custom Vehicle Branding - Starting at NGN 230,000</option>
-<option value="8500" data-name="Custom Polo T-shirt" data-url="custom-polo-tshirt.html">Custom Polo T-shirt - Starting at NGN 8,500</option>
-<option value="350000" data-name="Exhibition Gazebo Tent" data-url="custom-gazebo-canopy-tent-printing-printing.html">Exhibition Gazebo Tent - Starting at NGN 350,000</option>
-<option value="158000" data-name="Promotional Counter Table" data-url="custom-promotional-counter-table-printing-printing.html">Promotional Counter Table - Starting at NGN 158,000</option>
-<option value="2500" data-name="Customized Keyholder" data-url="branded-keyholder-printing.html">Customized Keyholder - Starting at NGN 2,500</option>
-<option value="1800" data-name="Lanyard (ID Card Rope)" data-url="custom-lanyard.html">Lanyard (ID Card Rope) - Starting at NGN 1,800</option>
-<option value="1400" data-name="Funeral Paper Bag" data-url="paper-bag-printing.html">Funeral Paper Bag - Starting at NGN 1,400</option>
-<option value="18000" data-name="Corporate Button-Down T-shirt" data-url="button-down-polo-tshirt-printing-printing.html">Corporate Button-Down T-shirt - Starting at NGN 18,000</option>
-<option value="1200" data-name="Wedding Invitation Card" data-url="wedding-invitation-card-printing-printing.html">Wedding Invitation Card - Starting at NGN 1,200</option>
-<option value="35000" data-name="Indoor Circle Led Signage" data-url="logo-neon-signage-printing.html">Indoor Circle Led Signage - Starting at NGN 35,000</option>
-<option value="58000" data-name="Custom Roll Up Banner" data-url="roll-up-banner-printing.html">Custom Roll Up Banner - Starting at NGN 58,000</option>
-<option value="3000" data-name="File Folder Jacket" data-url="office-file-folder-print-printing.html">File Folder Jacket - Starting at NGN 3,000</option>
-<option value="7000" data-name="Custom Snapback Cap" data-url="snapback-cap-printing.html">Custom Snapback Cap - Starting at NGN 7,000</option>
-<option value="3500" data-name="Funeral Brochure" data-url="funeral-program-print-printing.html">Funeral Brochure - Starting at NGN 3,500</option>
-<option value="18000" data-name="Clothing Hang tags" data-url="custom-clothing-hang-tag-label-cards-printing.html">Clothing Hang tags - Starting at NGN 18,000</option>
-<option value="4000" data-name="Branded Mugs" data-url="mugs-printing.html">Branded Mugs - Starting at NGN 4,000</option>
-<option value="5500" data-name="Journal Notebook" data-url="notepad-jotter-printing-printing.html">Journal Notebook - Starting at NGN 5,500</option>
-<option value="400" data-name="Branded Paper Coffee Cup" data-url="branded-paper-coffee-cup-printing.html">Branded Paper Coffee Cup - Starting at NGN 400</option>
-<option value="6500" data-name="Custom Bottle Shape Umbrella" data-url="bottle-shaped-umbrella-printing.html">Custom Bottle Shape Umbrella - Starting at NGN 6,500</option>
-<option value="2500" data-name="Custom Pizza Box" data-url="custom-pizza-box-printing.html">Custom Pizza Box - Starting at NGN 2,500</option>
-<option value="5500" data-name="Custom Mirror Lid Mug" data-url="custom-mirror-lid-mug-printing.html">Custom Mirror Lid Mug - Starting at NGN 5,500</option>
-<option value="350" data-name="Custom Wedding Access Card" data-url="custom-wedding-access-card-printing.html">Custom Wedding Access Card - Starting at NGN 350</option>
-<option value="35000" data-name="Logo Neon Signage" data-url="logo-neon-signage-printing.html">Logo Neon Signage - Starting at NGN 35,000</option>
-<option value="450" data-name="Plastic Event Handtag" data-url="plastic-event-handtag-printing.html">Plastic Event Handtag - Starting at NGN 450</option>
-<option value="6500" data-name="Custom USB Flashdrive" data-url="custom-flash-drive-printing.html">Custom USB Flashdrive - Starting at NGN 6,500</option>
-<option value="280" data-name="Tyvek Paper Handtag" data-url="tyvek-paper-handtag-printing.html">Tyvek Paper Handtag - Starting at NGN 280</option>
-<option value="6800" data-name="Custom Umbrella Print" data-url="custom-umbrella-printing.html">Custom Umbrella Print - Starting at NGN 6,800</option>
-<option value="3800" data-name="Custom Table Calendar" data-url="table-calendar-printing.html">Custom Table Calendar - Starting at NGN 3,800</option>
-<option value="150" data-name="Custom Sticker Label" data-url="sticker-label-printing.html">Custom Sticker Label - Starting at NGN 150</option>
+<option value="6500" data-name="Custom Branded T-Shirt" data-url="t-shirts.html" data-tiers="6500,5700,4700,3900,3100,2600" data-sizes="Medium,Large,XL,XXL,XXXL">Custom Branded T-Shirt - Starting at NGN 6,500</option>
+<option value="1500" data-name="Custom Paper Bags" data-url="paper-bag-printing.html" data-tiers="1500,1300,1100,900,700,600">Custom Paper Bags - Starting at NGN 1,500</option>
+<option value="6500" data-name="Gift Packaging Boxes" data-url="branded-box-printing-printing.html" data-tiers="6500,5700,4700,3900,3100,2600">Gift Packaging Boxes - Starting at NGN 6,500</option>
+<option value="15000" data-name="Custom Business Cards" data-url="custom-business-cards.html" data-tiers="15000,13200,10800,9000,7200,6000" data-unit="for 100">Custom Business Cards - Starting at NGN 15,000 for 100</option>
+<option value="280" data-name="Custom Polybag Nylon" data-url="nylon-shopping-bag-print-printing.html" data-tiers="280">Custom Polybag Nylon - Starting at NGN 280</option>
+<option value="4500" data-name="Branded Face Cap" data-url="custom-face-cap.html" data-tiers="4500,3950,3250,2700,2150,1800" data-sizes="Medium,Large,XL,XXL,XXXL">Branded Face Cap - Starting at NGN 4,500</option>
+<option value="8350" data-name="Courier Nylon Bag" data-url="courier-shopping-bag-print-printing.html" data-tiers="8350,7350,6000,5000,4000,3350" data-unit="per 100">Courier Nylon Bag - Starting at NGN 8,350 per 100</option>
+<option value="4050" data-name="Custom Wall Calendar" data-url="wall-calendar-printing.html" data-tiers="4050,3550,2900,2450,1950,1600">Custom Wall Calendar - Starting at NGN 4,050</option>
+<option value="600" data-name="Bi-fold Brochure" data-url="bifold-product-printing.html" data-tiers="600,550,450,350,300,250">Bi-fold Brochure - Starting at NGN 600</option>
+<option value="15000" data-name="Customized Throw Pillow" data-url="throw-pillow-printing.html" data-tiers="15000,13200,10800,9000,7200,6000">Customized Throw Pillow - Starting at NGN 15,000</option>
+<option value="25000" data-name="Promotional Flyers" data-url="flyer-printing-printing.html" data-tiers="25000,22000,18000,15000,12000,10000">Promotional Flyers - Starting at NGN 25,000</option>
+<option value="600" data-name="Custom Branded Pens" data-url="custom-pen.html" data-tiers="600,550,450,350,300,250" data-alt-label="Metallic pen" data-alt-price="1400">Custom Branded Pens - Starting at NGN 600</option>
+<option value="3500" data-name="Custom Company Profile" data-url="brochure-company-profile-printing-printing.html" data-tiers="3500,3100,2500,2100,1700,1400">Custom Company Profile - Starting at NGN 3,500</option>
+<option value="155000" data-name="Custom Glass Signage" data-url="custom-office-wall-branding-printing.html" data-tiers="155000,136400,111600,93000,74400,62000">Custom Glass Signage - Starting at NGN 155,000</option>
+<option value="28000" data-name="Custom Singlet Nylon Bags" data-url="nylon-shopping-bag-print-printing.html" data-tiers="28000,24650,20150,16800,13450,11200" data-unit="per piece">Custom Singlet Nylon Bags - Starting at NGN 28,000 per piece</option>
+<option value="230575" data-name="Custom Vehicle Branding" data-url="vehicle-branding-printing.html" data-tiers="230575,202900,166000,138350,110700,92250">Custom Vehicle Branding - Starting at NGN 230,575</option>
+<option value="8500" data-name="Custom Polo T-shirt" data-url="custom-polo-tshirt.html" data-tiers="8500,7500,6100,5100,4100,3400" data-sizes="Medium,Large,XL,XXL,XXXL">Custom Polo T-shirt - Starting at NGN 8,500</option>
+<option value="350000" data-name="Exhibition Gazebo Tent" data-url="custom-gazebo-canopy-tent-printing-printing.html" data-tiers="350000,308000,252000,210000,168000,140000">Exhibition Gazebo Tent - Starting at NGN 350,000</option>
+<option value="158000" data-name="Promotional Counter Table" data-url="custom-promotional-counter-table-printing-printing.html" data-tiers="158000,139050,113750,94800,75850,63200">Promotional Counter Table - Starting at NGN 158,000</option>
+<option value="2500" data-name="Customized Keyholder" data-url="branded-keyholder-printing.html" data-tiers="2500,2200,1800,1500,1200,1000">Customized Keyholder - Starting at NGN 2,500</option>
+<option value="1800" data-name="Lanyard (ID Card Rope)" data-url="custom-lanyard.html" data-tiers="1800,1600,1300,1100,850,700">Lanyard (ID Card Rope) - Starting at NGN 1,800</option>
+<option value="1500" data-name="Funeral Paper Bag" data-url="paper-bag-printing.html" data-tiers="1500,1300,1100,900,700,600">Funeral Paper Bag - Starting at NGN 1,500</option>
+<option value="18000" data-name="Corporate Button-Down T-shirt" data-url="button-down-polo-tshirt-printing-printing.html" data-tiers="18000,15850,12950,10800,8650,7200">Corporate Button-Down T-shirt - Starting at NGN 18,000</option>
+<option value="1200" data-name="Wedding Invitation Card" data-url="wedding-invitation-card-printing-printing.html" data-tiers="1200,1050,850,700,600,500">Wedding Invitation Card - Starting at NGN 1,200</option>
+<option value="35000" data-name="Indoor Circle Led Signage" data-url="logo-neon-signage-printing.html" data-tiers="35000,30800,25200,21000,16800,14000">Indoor Circle Led Signage - Starting at NGN 35,000</option>
+<option value="58000" data-name="Custom Roll Up Banner" data-url="roll-up-banner-printing.html" data-tiers="58000,51050,41750,34800,27850,23200">Custom Roll Up Banner - Starting at NGN 58,000</option>
+<option value="3000" data-name="File Folder Jacket" data-url="office-file-folder-print-printing.html" data-tiers="3000,2650,2150,1800,1450,1200">File Folder Jacket - Starting at NGN 3,000</option>
+<option value="7000" data-name="Custom Snapback Cap" data-url="snapback-cap-printing.html" data-tiers="7000,6150,5050,4200,3350,2800">Custom Snapback Cap - Starting at NGN 7,000</option>
+<option value="3500" data-name="Funeral Brochure" data-url="funeral-program-print-printing.html" data-tiers="3500,3100,2500,2100,1700,1400">Funeral Brochure - Starting at NGN 3,500</option>
+<option value="18000" data-name="Clothing Hang tags" data-url="custom-clothing-hang-tag-label-cards-printing.html" data-tiers="18000,15850,12950,10800,8650,7200">Clothing Hang tags - Starting at NGN 18,000</option>
+<option value="4000" data-name="Branded Mugs" data-url="mugs-printing.html" data-tiers="4000,3500,2900,2400,1900,1600">Branded Mugs - Starting at NGN 4,000</option>
+<option value="5500" data-name="Journal Notebook" data-url="notepad-jotter-printing-printing.html" data-tiers="5500,4850,3950,3300,2650,2200">Journal Notebook - Starting at NGN 5,500</option>
+<option value="400" data-name="Branded Paper Coffee Cup" data-url="branded-paper-coffee-cup-printing.html" data-tiers="400,350,300,250,200,150" data-unit="per one">Branded Paper Coffee Cup - Starting at NGN 400 per one</option>
+<option value="6500" data-name="Custom Bottle Shape Umbrella" data-url="bottle-shaped-umbrella-printing.html" data-tiers="6500,6150,5050,4200,3350,2800">Custom Bottle Shape Umbrella - Starting at NGN 6,500</option>
+<option value="2500" data-name="Custom Pizza Box" data-url="custom-pizza-box-printing.html" data-tiers="2500,2200,1800,1500,1200,1000">Custom Pizza Box - Starting at NGN 2,500</option>
+<option value="5500" data-name="Custom Mirror Lid Mug" data-url="custom-mirror-lid-mug-printing.html" data-tiers="5500,4850,3950,3300,2650,2200">Custom Mirror Lid Mug - Starting at NGN 5,500</option>
+<option value="350" data-name="Custom Wedding Access Card" data-url="custom-wedding-access-card-printing.html" data-tiers="350,300,250,200,150,100">Custom Wedding Access Card - Starting at NGN 350</option>
+<option value="35000" data-name="Logo Neon Signage" data-url="logo-neon-signage-printing.html" data-tiers="35000,30800,25200,21000,16800,14000">Logo Neon Signage - Starting at NGN 35,000</option>
+<option value="150" data-name="Plastic Event Handtag" data-url="plastic-event-handtag-printing.html" data-tiers="150,100,50,50,50,50">Plastic Event Handtag - Starting at NGN 150</option>
+<option value="6345" data-name="Custom USB Flashdrive" data-url="custom-flash-drive-printing.html" data-tiers="6345,5600,4550,3800,3050,2550">Custom USB Flashdrive - Starting at NGN 6,345</option>
+<option value="280" data-name="Tyvek Paper Handtag" data-url="tyvek-paper-handtag-printing.html" data-tiers="280,250,200,150,100,50">Tyvek Paper Handtag - Starting at NGN 280</option>
+<option value="6800" data-name="Custom Umbrella Print" data-url="custom-umbrella-printing.html" data-tiers="6800,6000,4900,4100,3250,2700">Custom Umbrella Print - Starting at NGN 6,800</option>
+<option value="3500" data-name="Custom Table Calendar" data-url="table-calendar-printing.html" data-tiers="3500,3100,2500,2100,1700,1400">Custom Table Calendar - Starting at NGN 3,500</option>
+<option value="15000" data-name="Custom Sticker Label" data-url="sticker-label-printing.html" data-tiers="15000,13200,10800,9000,7200,6000">Custom Sticker Label - Starting at NGN 15,000</option>
                             </select>
                         </div>
                         <div class="col-md-3">
                             <label class="form-label" for="quoteQty">Quantity</label>
-                            <input id="quoteQty" type="number" class="form-control" min="1" value="10">
+                            <div class="input-group quote-stepper">
+                                <button class="btn btn-outline-secondary" type="button" id="qtyMinus" aria-label="Reduce quantity">-</button>
+                                <input id="quoteQty" type="number" class="form-control text-center" min="1" value="10">
+                                <button class="btn btn-outline-secondary" type="button" id="qtyPlus" aria-label="Increase quantity">+</button>
+                            </div>
+                            <p class="text-muted small mb-0 mt-1">Bulk price drops at 50, 100, 200, 500 and 1,000 pieces.</p>
                         </div>
-                        <div class="col-md-4">
-                            <label class="form-label" for="quoteDetail">Size or finish, if needed</label>
-                            <input id="quoteDetail" type="text" class="form-control" placeholder="For example, A5, Large">
+                        <div class="col-md-4" id="quoteOptionWrap" style="display:none;">
+                            <label class="form-label" for="quoteDetail">Size or finish</label>
+                            <select id="quoteDetail" class="form-select">
+                                <option value="">No size or finish needed</option>
+                            </select>
+                            <p class="text-muted small mb-0 mt-1">Shown only when the product page states a size or finish.</p>
                         </div>
                     </div>
                     <p id="quoteResult" class="fw-bold mt-2 mb-2">Estimation: NGN 65,000 for 10 x Custom Branded T-Shirt</p>
+                    <p id="quoteTierHint" class="text-muted small mb-2">Unit NGN 6,500 per one. Starting price.</p>
                     <p class="text-muted small mb-3">Estimation only. Delivery is separate. We confirm the final price on WhatsApp before we print.</p>
                     <a id="quoteWhatsApp" href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20an%20Instant%20Quote%20for%2010%20x%20Custom%20Branded%20T-Shirt.%20Estimation%20NGN%2065%2C000." class="btn btn-primary" target="_blank" rel="noopener">Send this quote on WhatsApp</a>
                     <a href="products.html" class="btn btn-outline-primary ms-2">See all 127 products</a>
@@ -504,7 +540,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="t-shirts.html">Custom Branded T-Shirt</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;6,500</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Cotton • Sizes M to XXXL • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -544,7 +581,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="paper-bag-printing.html">Custom Paper Bags</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;1,500</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Art card paper • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -583,7 +621,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="branded-box-printing-printing.html">Gift Packaging Boxes</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;6,500</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Corrugated cardboard boxes • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -621,8 +660,9 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-business-cards.html">Custom Business Cards</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;15,000</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;15,000 for 100</h6>
+                                        <p class="card-option small text-muted mb-2">Art card 350GSM • Price for 100 cards • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -661,7 +701,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="nylon-shopping-bag-print-printing.html">Custom Polybag Nylon</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;280</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Plastic nylon material</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -700,7 +741,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-face-cap.html">Branded Face Cap</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;4,500</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Standard face cap • Sizes M to XXXL • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -710,7 +752,7 @@ Main content START -->
                         </div>
                     </div>
                     <!-- Card item END --><!-- Card item START -->
-                    <div class="col-6 col-lg-4 grid-item branding packaging" data-name="courier nylon bag" data-price="250" data-cat="packaging">
+                    <div class="col-6 col-lg-4 grid-item branding packaging" data-name="courier nylon bag" data-price="8350" data-cat="packaging">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
@@ -738,18 +780,19 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="courier-shopping-bag-print-printing.html">Courier Nylon Bag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;250</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;8,350 per 100</h6>
+                                        <p class="card-option small text-muted mb-2">Plastic nylon bag • Per 100 • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="courier-shopping-bag-print-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Courier%20Nylon%20Bag.%20Starting%20at%20NGN%20250." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
+                                            <a href="courier-shopping-bag-print-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Courier%20Nylon%20Bag.%20Starting%20at%20NGN%208%2C350." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
                                         </div>
                         </div>
                     </div>
                     <!-- Card item END --><!-- Card item START -->
-                    <div class="col-6 col-lg-4 grid-item souvenir event-items promotional office" data-name="custom wall calendar" data-price="5500" data-cat="office">
+                    <div class="col-6 col-lg-4 grid-item souvenir event-items promotional office" data-name="custom wall calendar" data-price="4050" data-cat="office">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
@@ -777,13 +820,14 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="wall-calendar-printing.html">Custom Wall Calendar</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;5,500</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;4,050</h6>
+                                        <p class="card-option small text-muted mb-2">Gloss card paper • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="wall-calendar-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20Wall%20Calendar.%20Starting%20at%20NGN%205%2C500." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
+                                            <a href="wall-calendar-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20Wall%20Calendar.%20Starting%20at%20NGN%204%2C050." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
                                         </div>
                         </div>
                     </div>
@@ -817,7 +861,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="bifold-product-printing.html">Bi-fold Brochure</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;600</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Art Paper 175GSM • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -856,7 +901,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="throw-pillow-printing.html">Customized Throw Pillow</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;15,000.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Polyester fabric with fiber filling • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -895,7 +941,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="flyer-printing-printing.html">Promotional Flyers</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;25,000.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Art/Matte Paper 150GSM • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -934,7 +981,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-pen.html">Custom Branded Pens</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;600.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Plastic pen NGN 600 • Metallic pen NGN 1,400</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -973,7 +1021,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="brochure-company-profile-printing-printing.html">Custom Company Profile</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;3,500.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Art Paper • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1012,7 +1061,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-office-wall-branding-printing.html">Custom Glass Signage</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;155,000.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Vinyl/PVC material • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1050,8 +1100,9 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="nylon-shopping-bag-print-printing.html">Custom Singlet Nylon Bags</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;28,000.00</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;28,000 per piece</h6>
+                                        <p class="card-option small text-muted mb-2">Plastic nylon material • Per piece • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1061,7 +1112,7 @@ Main content START -->
                         </div>
                     </div>
                     <!-- Card item END --><!-- Card item START -->
-                    <div class="col-6 col-lg-4 grid-item branding promotional large-format" data-name="custom vehicle branding" data-price="230000" data-cat="large-format">
+                    <div class="col-6 col-lg-4 grid-item branding promotional large-format" data-name="custom vehicle branding" data-price="230575" data-cat="large-format">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
@@ -1089,13 +1140,14 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="vehicle-branding-printing.html">Custom Vehicle Branding</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;230,000.00</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;230,575</h6>
+                                        <p class="card-option small text-muted mb-2">Cast vinyl wrap with installation • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="vehicle-branding-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20Vehicle%20Branding.%20Starting%20at%20NGN%20230%2C000." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
+                                            <a href="vehicle-branding-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20Vehicle%20Branding.%20Starting%20at%20NGN%20230%2C575." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1129,7 +1181,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-polo-tshirt.html">Custom Polo T-shirt</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;8,500.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Cotton • Sizes M to XXXL • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1168,7 +1221,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-gazebo-canopy-tent-printing-printing.html">Exhibition Gazebo Tent</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;350,000.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Polyester/nylon fabric • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1207,7 +1261,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-promotional-counter-table-printing-printing.html">Promotional Counter Table</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;158,000.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Metal frame with vinyl wrap • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1246,7 +1301,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="branded-keyholder-printing.html">Customized Keyholder</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;2,500.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Metal, Plastic and leather • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1286,7 +1342,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="custom-lanyard.html">Lanyard (ID Card Rope)</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;1,800.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">100% Satin material • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1296,7 +1353,7 @@ Main content START -->
                         </div>
                     </div>
                     <!-- Card item END --><!-- Card item START -->
-                    <div class="col-6 col-lg-4 grid-item event-items souvenir packaging" data-name="funeral paper bag" data-price="1400" data-cat="packaging">
+                    <div class="col-6 col-lg-4 grid-item event-items souvenir packaging" data-name="funeral paper bag" data-price="1500" data-cat="packaging">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
@@ -1324,14 +1381,15 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="paper-bag-printing.html">Funeral Paper Bag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,400.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;1,500</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Art card paper • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="paper-bag-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Funeral%20Paper%20Bag.%20Starting%20at%20NGN%201%2C400." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
+                                            <a href="paper-bag-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Funeral%20Paper%20Bag.%20Starting%20at%20NGN%201%2C500." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
                                         </div>
                         </div>
                     </div>
@@ -1366,7 +1424,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="button-down-polo-tshirt-printing-printing.html">Corporate Button-Down T-shirt</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;18,000.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">100% Combed cotton pique fabric • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1406,7 +1465,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="wedding-invitation-card-printing-printing.html">Wedding Invitation Card</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;1,200.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Premium cardstock 300GSM • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1446,7 +1506,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="logo-neon-signage-printing.html">Indoor Circle Led Signage</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;35,000.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">LED flex neon / acrylic backing • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1486,7 +1547,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="roll-up-banner-printing.html">Custom Roll Up Banner</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;58,000.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Flex banner and aluminum stand • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1526,7 +1588,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="office-file-folder-print-printing.html">File Folder Jacket</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;3,000.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Cardstock 230GSM • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1566,7 +1629,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="snapback-cap-printing.html">Custom Snapback Cap</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;7,000.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Cotton twill cap • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1606,7 +1670,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="funeral-program-print-printing.html">Funeral Brochure</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;3,500.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Gloss cardstock 200GSM • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1646,7 +1711,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="custom-clothing-hang-tag-label-cards-printing.html">Clothing Hang tags</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;18,000.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Cardstock 350GSM with string • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1686,7 +1752,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="mugs-printing.html">Branded Mugs</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;4,000.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Grade A Ceramic • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1726,7 +1793,8 @@ Main content START -->
                                             <h5 class="card-title"><a href="notepad-jotter-printing-printing.html">Journal Notebook</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;5,500.00</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Bond paper 75GSM with cover • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1764,9 +1832,10 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="branded-paper-coffee-cup-printing.html">Branded Paper Coffee Cup</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;400.00</h6>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;400 per one</h6>
                                             
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Food-grade paper board • Per one • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1805,7 +1874,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="bottle-shaped-umbrella-printing.html">Custom Bottle Shape Umbrella</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;6,500</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Polyester canopy and plastic bottle case • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1844,7 +1914,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-pizza-box-printing.html">Custom Pizza Box</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;2,500</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Food-grade kraft/cardboard • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1883,7 +1954,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-mirror-lid-mug-printing.html">Custom Mirror Lid Mug</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;5,500</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Grade A Ceramic with mirror lid • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1922,7 +1994,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-wedding-access-card-printing.html">Custom Wedding Access Card</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;350</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">350GSM art card / PVC • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1961,7 +2034,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="logo-neon-signage-printing.html">Logo Neon Signage</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;35,000</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">LED flex neon / acrylic backing • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -1971,7 +2045,7 @@ Main content START -->
                         </div>
                     </div>
                     <!-- Card item END --><!-- Card item START -->
-                    <div class="col-6 col-lg-4 grid-item event-items events" data-name="plastic event handtag" data-price="450" data-cat="events">
+                    <div class="col-6 col-lg-4 grid-item event-items events" data-name="plastic event handtag" data-price="150" data-cat="events">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
@@ -1999,18 +2073,19 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="plastic-event-handtag-printing.html">Plastic Event Handtag</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;450.00</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;150</h6>
+                                        <p class="card-option small text-muted mb-2">Durable PVC plastic • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="plastic-event-handtag-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Plastic%20Event%20Handtag.%20Starting%20at%20NGN%20450." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
+                                            <a href="plastic-event-handtag-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Plastic%20Event%20Handtag.%20Starting%20at%20NGN%20150." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
                                         </div>
                         </div>
                     </div>
                     <!-- Card item END --><!-- Card item START -->
-                    <div class="col-6 col-lg-4 grid-item souvenir promotional branding gifts" data-name="custom usb flashdrive" data-price="6500" data-cat="gifts">
+                    <div class="col-6 col-lg-4 grid-item souvenir promotional branding gifts" data-name="custom usb flashdrive" data-price="6345" data-cat="gifts">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
@@ -2038,13 +2113,14 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-flash-drive-printing.html">Custom USB Flashdrive</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,500</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;6,345</h6>
+                                        <p class="card-option small text-muted mb-2">Metal and plastic casing • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="custom-flash-drive-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20USB%20Flashdrive.%20Starting%20at%20NGN%206%2C500." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
+                                            <a href="custom-flash-drive-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20USB%20Flashdrive.%20Starting%20at%20NGN%206%2C345." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
                                         </div>
                         </div>
                     </div>
@@ -2078,7 +2154,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="tyvek-paper-handtag-printing.html">Tyvek Paper Handtag</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;280.00</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Tyvek paper (tear-resistant) • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -2117,7 +2194,8 @@ Main content START -->
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="custom-umbrella-printing.html">Custom Umbrella Print</a></h5>
                                             <h6 class="mb-0 text-primary">Starting at &#8358;6,800</h6>
-                                        </div>
+                                        <p class="card-option small text-muted mb-2">Polyester canopy and metal frame • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
@@ -2127,7 +2205,7 @@ Main content START -->
                         </div>
                     </div>
                     <!-- Card item END --><!-- Card item START -->
-                    <div class="col-6 col-lg-4 grid-item souvenir promotional office" data-name="custom table calendar" data-price="3800" data-cat="office">
+                    <div class="col-6 col-lg-4 grid-item souvenir promotional office" data-name="custom table calendar" data-price="3500" data-cat="office">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
@@ -2155,18 +2233,19 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="table-calendar-printing.html">Custom Table Calendar</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,800</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;3,500</h6>
+                                        <p class="card-option small text-muted mb-2">Cardstock with desktop stand • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="table-calendar-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20Table%20Calendar.%20Starting%20at%20NGN%203%2C800." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
+                                            <a href="table-calendar-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20Table%20Calendar.%20Starting%20at%20NGN%203%2C500." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
                                         </div>
                         </div>
                     </div>
                     <!-- Card item END --><!-- Card item START -->
-                    <div class="col-6 col-lg-4 grid-item branding marketing" data-name="custom sticker label" data-price="150" data-cat="marketing">
+                    <div class="col-6 col-lg-4 grid-item branding marketing" data-name="custom sticker label" data-price="15000" data-cat="marketing">
                         <div class="card mb-4 border p-2">
                             <!-- Card img -->
                             <div class="card-fold position-relative">
@@ -2194,13 +2273,14 @@ Main content START -->
                                             </div>
                                             <!-- Title -->
                                             <h5 class="card-title"><a href="sticker-label-printing.html">Custom Sticker Label</a></h5>
-                                            <h6 class="mb-0 text-primary">Starting at &#8358;150.00</h6>
-                                        </div>
+                                            <h6 class="mb-0 text-primary">Starting at &#8358;15,000</h6>
+                                        <p class="card-option small text-muted mb-2">Vinyl sticker or label paper 130GSM • Bulk price drops at 50+</p>
+                                            </div>
 
                                         <!-- Card footer -->
                                         <div class="text-start p-0">
                                             <!-- Button -->
-                                            <a href="sticker-label-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20Sticker%20Label.%20Starting%20at%20NGN%20150." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
+                                            <a href="sticker-label-printing.html" class="btn btn-sm btn-primary-soft mb-0"><i class="bi bi-cart me-2"></i>Place Order</a> <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20order%20Custom%20Sticker%20Label.%20Starting%20at%20NGN%2015%2C000." class="btn btn-sm btn-success mb-0" target="_blank" rel="noopener">WhatsApp Order</a>
                                         </div>
                         </div>
                     </div>
@@ -2653,7 +2733,7 @@ JS libraries, plugins and custom scripts -->
 <script>
 (function(){
   function fmt(n){ return 'NGN ' + n.toLocaleString('en-NG'); }
-  /* Sort */
+  /* Sort, unchanged from Step 1 */
   var sortSel = document.getElementById('sortProducts');
   var container = document.querySelector('.filter-container');
   if (sortSel && container) {
@@ -2669,32 +2749,111 @@ JS libraries, plugins and custom scripts -->
       try { if (window.Isotope && Isotope.data) { var iso = Isotope.data(container); if (iso) { iso.reloadItems(); iso.layout(); } } } catch(e){}
     });
   }
-  /* Instant Quote */
+  /* Instant Quote with quantity tiers from each product page */
   var sel = document.getElementById('quoteProduct');
   var qty = document.getElementById('quoteQty');
   var detail = document.getElementById('quoteDetail');
+  var wrap = document.getElementById('quoteOptionWrap');
   var result = document.getElementById('quoteResult');
+  var hint = document.getElementById('quoteTierHint');
   var waBtn = document.getElementById('quoteWhatsApp');
+  var bounds = [1, 50, 100, 200, 500, 1000];
+  var labels = ['1-49 pcs', '50-99 pcs', '100-199 pcs', '200-499 pcs', '500-999 pcs', '1,000+ pcs'];
+  function tierIndex(q){
+    var idx = 0;
+    for (var i = 0; i < bounds.length; i++) { if (q >= bounds[i]) idx = i; }
+    return idx;
+  }
+  function fillOptions(){
+    if (!sel || !detail || !wrap) return;
+    var opt = sel.options[sel.selectedIndex];
+    var sizes = opt ? opt.getAttribute('data-sizes') : null;
+    var altLabel = opt ? opt.getAttribute('data-alt-label') : null;
+    detail.innerHTML = '';
+    var none = document.createElement('option');
+    none.value = ''; none.textContent = 'No size or finish needed';
+    detail.appendChild(none);
+    if (sizes) {
+      sizes.split(',').forEach(function(s){
+        var o = document.createElement('option');
+        o.value = s; o.textContent = 'Size: ' + s; detail.appendChild(o);
+      });
+      wrap.style.display = '';
+    } else if (altLabel) {
+      var o1 = document.createElement('option');
+      o1.value = 'Plastic pen'; o1.textContent = 'Plastic pen';
+      var o2 = document.createElement('option');
+      o2.value = 'Metallic pen'; o2.textContent = 'Metallic pen';
+      detail.appendChild(o1); detail.appendChild(o2);
+      wrap.style.display = '';
+    } else {
+      wrap.style.display = 'none';
+    }
+  }
   function calc(){
     if (!sel || !qty || !result) return;
-    var price = parseFloat(sel.value) || 0;
-    var q = parseInt(qty.value, 10); if (!q || q < 1) q = 1;
     var opt = sel.options[sel.selectedIndex];
     var name = opt ? opt.getAttribute('data-name') : '';
-    var total = price * q;
-    result.textContent = 'Estimation: ' + fmt(total) + ' for ' + q + ' x ' + name;
+    var unitNote = opt ? opt.getAttribute('data-unit') : null;
+    var q = parseInt(qty.value, 10); if (!q || q < 1) { q = 1; qty.value = 1; }
+    var tiers = opt && opt.getAttribute('data-tiers') ? opt.getAttribute('data-tiers').split(',').map(function(x){ return parseFloat(x); }) : [parseFloat(sel.value) || 0];
+    var idx = tiers.length > 1 ? tierIndex(q) : 0;
+    var unit = tiers[Math.min(idx, tiers.length - 1)];
+    var chosen = detail ? detail.value : '';
+    var detailText = '';
+    if (chosen === 'Metallic pen' && opt && opt.getAttribute('data-alt-price')) {
+      unit = parseFloat(opt.getAttribute('data-alt-price'));
+      detailText = 'Metallic pen';
+    } else if (chosen) {
+      detailText = chosen;
+    }
+    var total = unit * q;
+    var text = 'Estimation: ' + fmt(total) + ' for ' + q + ' x ' + name;
+    if (detailText) text += ' (' + detailText + ')';
+    result.textContent = text;
+    if (hint) {
+      var h = 'Unit ' + fmt(unit) + ' per one.';
+      if (tiers.length > 1) h += ' ' + labels[idx] + ' tier.';
+      if (unitNote) h += ' Price is ' + unitNote + '.';
+      if (chosen === 'Metallic pen') h += ' Metallic price is a starting price, tiers are for plastic pens.';
+      hint.textContent = h;
+    }
     if (waBtn) {
-      var msg = 'Hello Yumarib Prints, I want an Instant Quote for ' + q + ' x ' + name + '. Estimation ' + fmt(total) + '.';
-      if (detail && detail.value.trim()) { msg += ' Size or finish: ' + detail.value.trim() + '.'; }
+      var msg = 'Hello Yumarib Prints, I want an Instant Quote for ' + q + ' x ' + name + '. Estimation ' + fmt(total) + ' at ' + fmt(unit) + ' per one.';
+      if (detailText) msg += ' Size or finish: ' + detailText + '.';
       waBtn.href = 'https://wa.me/2349133654044?text=' + encodeURIComponent(msg);
     }
   }
-  if (sel) sel.addEventListener('change', calc);
+  if (sel) sel.addEventListener('change', function(){ fillOptions(); calc(); });
   if (qty) qty.addEventListener('input', calc);
-  if (detail) detail.addEventListener('input', calc);
-  calc();
+  if (detail) detail.addEventListener('change', calc);
+  var minus = document.getElementById('qtyMinus');
+  var plus = document.getElementById('qtyPlus');
+  if (minus) minus.addEventListener('click', function(){ var q = parseInt(qty.value, 10) || 1; if (q > 1) { qty.value = q - 1; calc(); } });
+  if (plus) plus.addEventListener('click', function(){ var q = parseInt(qty.value, 10) || 1; qty.value = q + 1; calc(); });
+  fillOptions(); calc();
+  /* 3D tilt on product cards, desktop with a mouse only, no tilt on touch. */
+  var fine = window.matchMedia && window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (fine && !reduced) {
+    var cards = document.querySelectorAll('.filter-container .grid-item .card');
+    Array.prototype.forEach.call(cards, function(card){
+      card.addEventListener('mousemove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = 'translateY(-4px) rotateY(' + (x * 4).toFixed(1) + 'deg) rotateX(' + (-y * 4).toFixed(1) + 'deg)';
+      });
+      card.addEventListener('mouseleave', function(){ card.style.transform = ''; });
+    });
+  }
 })();
 </script>
+
+<div class="yumarib-sticky-bar d-md-none">
+    <a href="https://wa.me/2349133654044?text=Hello%20Yumarib%20Prints%2C%20I%20want%20to%20place%20an%20order." class="btn btn-success" target="_blank" rel="noopener"><i class="fab fa-whatsapp me-2"></i>WhatsApp</a>
+    <a href="#instant-quote" class="btn btn-primary">Instant Quote</a>
+</div>
 </body>
 
 </html>
