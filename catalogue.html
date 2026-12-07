@@ -47,9 +47,60 @@ s0.parentNode.insertBefore(s1,s0);
 </script>
 <!-- Google Search Console: add your verification meta below after verifying ownership -->
 <!-- <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE" /> -->
+<!-- STEP5 ADDITIONS START -->
+<style>
+.step5-gimg{width:100%;height:420px;object-fit:cover;border-radius:.75rem}
+.step5-thumb{width:84px;height:84px;object-fit:cover;border-radius:.5rem;border:2px solid #e9ecef;cursor:pointer}
+.step5-thumb.active{border-color:#fd7e14}
+.step5-tier tr.active{background:#fff4e8}
+.step5-sizebtn.active,.step5-penbtn.active{background:#fd7e14;color:#fff;border-color:#fd7e14}
+.step5-btn{background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step5-btn:hover{background:#e56a00;color:#fff}
+@media(max-width:767px){
+.step5-gimg{height:240px!important}
+.step5-thumb{width:56px;height:56px}
+.step5-add,.step5-whats{flex:1 1 45%;white-space:nowrap;font-size:.9rem;padding:.5rem .4rem;text-align:center}
+.step5-sizebtn{font-size:.85rem;padding:.35rem .6rem}
+.bg-dark .display-2{font-size:2.1rem!important}
+}
+</style>
+<!-- STEP5 ADDITIONS END -->
+<!-- STEP7 START -->
+<style>
+.step7-frame{background:#fff;border:1px solid #e9ecef;border-radius:1rem;box-shadow:0 4px 18px rgba(25,26,31,.08)}
+.step7-main{width:100%;height:420px;object-fit:cover;border-radius:.75rem;display:block}
+.step7-thumb{width:84px;height:84px;object-fit:cover;border-radius:.5rem;border:2px solid #e9ecef;cursor:pointer}
+.step7-thumb.active{border-color:#fd7e14}
+.step4-hthumb{width:84px;height:84px;object-fit:cover;border-radius:.5rem;border:2px solid #e9ecef;cursor:pointer}
+.step4-hthumb.active{border-color:#fd7e14}
+.step7-config{background:#fff;border:1px solid #e9ecef;border-radius:1rem;box-shadow:0 4px 18px rgba(25,26,31,.08)}
+.step7-config h3{color:#191a1f}
+.step7-btn{background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step7-btn:hover{background:#e56a00;color:#fff}
+.step5-btn{background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step5-btn:hover{background:#e56a00;color:#fff}
+.step5-tier tr.active{background:#fff4e8}
+.step5-sizebtn.active,.step5-penbtn.active,.step4-sizebtn.active,.step6-optbtn.active{background:#fd7e14;color:#fff;border-color:#fd7e14}
+.step4-qtybtn{width:38px;height:38px;border-radius:50%}
+#step5Unit{font-size:20px;font-weight:700}
+#step5Total{font-size:19px;font-weight:700}
+#step4HoodUnit{font-size:20px;font-weight:700}
+#step4HoodTotal{font-size:19px;font-weight:700}
+h1{font-size:22px!important}
+.step7-relcard{border:1px solid #e9ecef;border-radius:.75rem;overflow:hidden;background:#fff;height:100%}
+.step7-relcard:hover{border-color:#fd7e14;box-shadow:0 4px 14px rgba(253,126,20,.18)}
+.step7-relcard img{width:100%;height:170px;object-fit:cover;display:block}
+.step7-relname{color:#191a1f;font-weight:600}
+.step7-floatcart{position:fixed;right:16px;bottom:16px;z-index:1500;border-radius:2rem;box-shadow:0 4px 14px rgba(0,0,0,.25);background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step7-floatcart:hover{background:#e56a00;color:#fff}
+.step7-steps span{display:inline-block;background:#fff4e8;color:#191a1f;border:1px solid #ffe1bd;border-radius:2rem;padding:.2rem .7rem;margin:.15rem .2rem 0 0;font-size:.85rem}
+@media(max-width:767px){ h1{font-size:20px!important} .step7-main{height:260px!important} .step7-thumb,.step4-hthumb{width:56px;height:56px} .step7-relcard img{height:130px} }
+</style>
+<!-- STEP7 END -->
 </head>
 
 <body>
+
 
     <header class="navbar-light navbar-sticky header-static">
         <!-- Logo Nav START -->
@@ -402,7 +453,8 @@ Header END -->
     <!-- **************** MAIN CONTENT END **************** -->
 <!-- =======================
 Footer START -->
-    <footer class="bg-dark pt-5">
+    
+<footer class="bg-dark pt-5">
         <div class="container">
             <!-- About and Newsletter START -->
             <div class="row pt-3 pb-4">
@@ -540,6 +592,66 @@ JS libraries, plugins and custom scripts -->
 <!-- Template Functions -->
 <script src="assets/js/functions.js"></script>
 
+<!-- STEP5 ADDITIONS START -->
+<div id="step5CartDrawer" style="display:none;position:fixed;top:0;right:0;width:min(360px,92vw);height:100%;background:#fff;z-index:2000;box-shadow:-4px 0 16px rgba(0,0,0,.2);padding:1rem;overflow:auto"><div class="d-flex justify-content-between"><h5>Your Cart</h5><button class="btn btn-sm btn-outline-secondary" onclick="document.getElementById('step5CartDrawer').style.display='none'">Close</button></div><div id="step5CartItems"></div><p class="fw-bold mt-2">Total: <span id="step5CartTotal">NGN 0</span></p><a class="btn step5-btn w-100" id="step5CartWhats" href="https://wa.me/2349133654044" target="_blank" rel="noopener">Checkout on WhatsApp</a></div>
+<script>
+(function(){
+var TIERS=[[1, 0]];
+var NAME="Yumarib Prints";
+var UNIT0=0;
+var HAS_SIZE=false;
+var IS_PEN=false;
+var size='Medium'; var pen='Plastic';
+function fmt(n){ return 'NGN ' + Number(n).toLocaleString('en-NG'); }
+function getCart(){ try{ return JSON.parse(localStorage.getItem('yumaribCart')||'[]'); }catch(e){ return []; } }
+function saveCart(c){ try{ localStorage.setItem('yumaribCart', JSON.stringify(c)); }catch(e){} }
+function cartCount(){ var c=getCart(); var n=0; c.forEach(function(i){ n+=i.qty; }); document.querySelectorAll('.step5-cartcount').forEach(function(x){ x.textContent=n; }); }
+window.step5OpenCart=function(){
+  var c=getCart(); var box=document.getElementById('step5CartItems'); var total=0; var lines=[];
+  if(!c.length){ box.innerHTML='<p>Your cart is empty.</p>'; }
+  else{ box.innerHTML=c.map(function(i,ix){ total+=i.price*i.qty; return '<p>'+i.qty+' x '+i.name+' - '+fmt(i.price*i.qty)+' <button class="btn btn-sm btn-outline-danger" onclick="step5Remove('+ix+')">Remove</button></p>'; }).join(''); }
+  document.getElementById('step5CartTotal').textContent=fmt(total);
+  var msg='Hi Yumarib Prints! I want to order: ' + c.map(function(i){ return i.qty+' x '+i.name+' at '+fmt(i.price)+' each'; }).join(', ') + '. Total '+fmt(total)+'.';
+  document.getElementById('step5CartWhats').href='https://wa.me/2349133654044?text='+encodeURIComponent(msg);
+  document.getElementById('step5CartDrawer').style.display='block';
+};
+window.step5Remove=function(ix){ var c=getCart(); c.splice(ix,1); saveCart(c); cartCount(); window.step5OpenCart(); };
+function tierFor(qty){
+  var t=TIERS[0];
+  TIERS.forEach(function(r){ if(qty>=r[0]) t=r; });
+  return t;
+}
+function cur(){
+  var q=document.getElementById('step5Qty'); var qty=q?Math.max(1,parseInt(q.value,10)||1):1;
+  var unit=IS_PEN && pen==='Metallic' ? 1400 : tierFor(qty)[1];
+  return {qty:qty, unit:unit};
+}
+function upd(){
+  var c=cur();
+  var u=document.getElementById('step5Unit'); if(u) u.textContent=fmt(c.unit);
+  var t=document.getElementById('step5Total'); if(t) t.textContent=fmt(c.unit*c.qty);
+  var d=document.getElementById('step5Detail'); if(d) d.textContent=c.qty+' pcs at '+fmt(c.unit)+' each. Total '+fmt(c.unit*c.qty)+'. Estimation only, delivery is separate.';
+  var rows=document.querySelectorAll('.step5-tier tr[data-step5min]');
+  rows.forEach(function(tr){ tr.classList.toggle('active', parseInt(tr.getAttribute('data-step5min'),10)===(TIERS.filter(function(r){ return c.qty>=r[0]; }).pop()||TIERS[0])[0]); });
+  var label='Hi Yumarib Prints! I want to order '+NAME+': '+c.qty+' pcs' + (HAS_SIZE ? ', size '+size : '') + (IS_PEN ? ', '+pen+' pen' : '') + ', at '+fmt(c.unit)+' each, total '+fmt(c.unit*c.qty)+'.';
+  var w=document.getElementById('step5Whats'); if(w) w.href='https://wa.me/2349133654044?text='+encodeURIComponent(label);
+}
+document.addEventListener('click', function(e){
+  var th=e.target.closest('[data-step5img]'); if(th){ var m=document.getElementById('step5Main'); if(m) m.src=th.getAttribute('data-step5img'); document.querySelectorAll('.step5-thumb').forEach(function(x){ x.classList.remove('active'); }); th.classList.add('active'); return; }
+  var sb=e.target.closest('[data-step5size]'); if(sb){ size=sb.getAttribute('data-step5size'); document.querySelectorAll('.step5-sizebtn').forEach(function(x){ x.classList.remove('active'); }); sb.classList.add('active'); upd(); return; }
+  var pb=e.target.closest('[data-step5pen]'); if(pb){ pen=pb.getAttribute('data-step5pen'); document.querySelectorAll('.step5-penbtn').forEach(function(x){ x.classList.remove('active'); }); pb.classList.add('active'); upd(); return; }
+  if(e.target.closest('#step5Add')){ var c=cur(); var cart=getCart(); cart.push({name:NAME+(HAS_SIZE?' ('+size+')':'')+(IS_PEN?' ('+pen+')':''), price:c.unit, qty:c.qty, url:location.pathname.split('/').pop()}); saveCart(cart); cartCount(); alert('Added to cart: '+c.qty+' x '+NAME+', '+fmt(c.unit*c.qty)+'. See your cart on the homepage.'); return; }
+});
+document.addEventListener('DOMContentLoaded', function(){
+  var q=document.getElementById('step5Qty'); if(q) q.addEventListener('input', upd);
+  var mn=document.getElementById('step5Minus'); if(mn) mn.addEventListener('click', function(){ q.value=Math.max(1,(parseInt(q.value,10)||1)-1); upd(); });
+  var pl=document.getElementById('step5Plus'); if(pl) pl.addEventListener('click', function(){ q.value=(parseInt(q.value,10)||1)+1; upd(); });
+  cartCount(); upd();
+});
+})();
+</script>
+<!-- STEP5 ADDITIONS END -->
+<!-- STEP7 START --><button class="btn btn-primary step7-floatcart" type="button" onclick="step5OpenCart()">Cart (<span class="step5-cartcount">0</span>)</button><!-- STEP7 END -->
 </body>
 
 </html>
