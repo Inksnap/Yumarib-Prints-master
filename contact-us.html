@@ -99,18 +99,6 @@ h1{font-size:22px!important}
 <!-- STEP7 END -->
 <!-- STEP8 START -->
 <style>
-.step8-strip{background:#191a1f;color:#fff;font-size:.82rem}
-.step8-strip a{color:#ffb26b;text-decoration:none}
-.step8-strip .container{display:flex;flex-wrap:wrap;gap:.25rem 1rem;justify-content:space-between;padding-top:.3rem;padding-bottom:.3rem}
-.step8-shopbar{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #e8eaee}
-.step8-shopbar .container{display:flex;align-items:center;gap:.75rem;padding-top:.55rem;padding-bottom:.55rem}
-.step8-brand{font-weight:800;color:#191a1f;text-decoration:none;font-size:1.05rem;white-space:nowrap}
-.step8-brand b{color:#fd7e14}
-.step8-shopbar .spacer{flex:1}
-.step8-shopbar-phone{color:#191a1f;text-decoration:none;font-weight:600;white-space:nowrap}
-.step8-shopbar-wa{color:#fff;background:#25d366;text-decoration:none;font-weight:700;border-radius:999px;padding:.35rem .8rem;white-space:nowrap}
-.step8-cartbtn{background:#fd7e14;border:1px solid #fd7e14;color:#fff;border-radius:999px;padding:.35rem .9rem;font-weight:700;cursor:pointer;text-decoration:none;white-space:nowrap}
-.step8-cartbtn:hover{background:#e56a00;color:#fff}
 .step8-gal{position:relative;transform-style:preserve-3d;will-change:transform}
 .step8-arrow{position:absolute;top:38%;z-index:5;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.75);backdrop-filter:blur(8px);color:#191a1f;font-size:1.4rem;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(25,26,31,.18)}
 .step8-arrow.prev{left:10px}
@@ -154,7 +142,6 @@ h1{font-size:22px!important}
 .step4-catmenu a:hover{background:#fff4e8;color:#fd7e14}
 .filter-container .card{margin-bottom:.75rem!important}
 .filter-container .card-img{height:150px;object-fit:cover}
-#step4deals .card-img{height:150px;object-fit:cover}
 .step8-reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 html:not(.step8-js) .step8-reveal{opacity:1;transform:none}
 .step8-reveal.in{opacity:1;transform:none}
@@ -175,12 +162,110 @@ html:not(.step8-js) .step8-reveal{opacity:1;transform:none}
 .step8-toast.show{transform:translate(-50%,0);opacity:1}
 </style>
 <!-- STEP8 END -->
+<script>/* Step 12 dark default (black): apply the saved theme before first paint, so the page never flashes white. No saved choice means dark. */(function(){try{var s=null;try{s=localStorage.getItem('yumaribTheme');}catch(e){}if(s!=='light'){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
 </head>
 
 <body>
+<style id="yumarib-step12-dark">
+/* Step 12 dark mode + mobile fixes for the Step 8 pages. Default dark (black):
+   the page loads dark unless the visitor saved light
+   (html[data-theme="dark"]). Product images are untouched. The only invert
+   rule below targets the hamburger icon (.navbar-toggler-icon), a CSS icon,
+   not an image. */
+.yumarib-theme-toggle{display:inline-flex;align-items:center;gap:6px;background:#191a1f;color:#fff;border:0;border-radius:8px;padding:9px 12px;font-weight:700;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.yumarib-theme-toggle .yumarib-theme-icon{font-size:15px;line-height:1}
+html[data-theme="dark"] body{background:#121316;color:#f2f3f5}
+html[data-theme="dark"] header.navbar-light,html[data-theme="dark"] .navbar{background:#191a1f!important}
+html[data-theme="dark"] .nav-link,html[data-theme="dark"] .navbar-nav .nav-link{color:#f2f3f5!important}
+html[data-theme="dark"] .nav-link.active{color:#fd7e14!important}
+html[data-theme="dark"] .dropdown-menu{background:#1e2026;border-color:#2c2f38}
+html[data-theme="dark"] .dropdown-item{color:#f2f3f5}
+html[data-theme="dark"] .dropdown-item:hover{background:#2c2f38;color:#f2f3f5}
+html[data-theme="dark"] .navbar-toggler{border-color:#2c2f38}
+html[data-theme="dark"] .navbar-toggler-icon{filter:invert(1)}
+html[data-theme="dark"] .navbar-brand-item{background:#fff;border-radius:8px;padding:2px 6px}
+html[data-theme="dark"] .yumarib-theme-toggle{background:#fd7e14;color:#fff}
+html[data-theme="dark"] .card,html[data-theme="dark"] .step8-card{background:#1e2026!important;border-color:#2c2f38!important;color:#f2f3f5}
+html[data-theme="dark"] .card-body,html[data-theme="dark"] .card-title{color:#f2f3f5}
+html[data-theme="dark"] .step8-price{color:#f2f3f5}
+html[data-theme="dark"] .step8-cat{color:#fd7e14}
+html[data-theme="dark"] .text-muted{color:#b8bcc6!important}
+html[data-theme="dark"] .text-body{color:#f2f3f5!important}
+html[data-theme="dark"] .bg-light{background:#1e2026!important;color:#f2f3f5}
+html[data-theme="dark"] section,html[data-theme="dark"] main{background:#121316}
+html[data-theme="dark"] h1,html[data-theme="dark"] h2,html[data-theme="dark"] h3,html[data-theme="dark"] h4,html[data-theme="dark"] h5,html[data-theme="dark"] h6{color:#f2f3f5}
+html[data-theme="dark"] p{color:#dfe2e8}
+html[data-theme="dark"] .btn-primary{background:#fd7e14!important;border-color:#fd7e14!important}
+html[data-theme="dark"] .form-control,html[data-theme="dark"] .form-select{background:#1e2026;color:#f2f3f5;border-color:#2c2f38}
+html[data-theme="dark"] .form-control::placeholder{color:#b8bcc6}
+html[data-theme="dark"] .step8-chip{background:#1e2026;border-color:#2c2f38;color:#f2f3f5}
+html[data-theme="dark"] .step8-toolbar{background:#191a1f}
+html[data-theme="dark"] .step7-floatcart{background:#fd7e14;border-color:#fd7e14;color:#fff}
+html[data-theme="dark"] .step8-buybar{background:#191a1f!important;border-color:#2c2f38;color:#f2f3f5}
+html[data-theme="dark"] footer{background:#121316!important;color:#f2f3f5}
+html[data-theme="dark"] footer a{color:#b8bcc6}
+html[data-theme="dark"] footer .text-muted{color:#b8bcc6!important}
+/* --- Step 12 text audit fixes: dark text that had no dark override, plus the
+   light backgrounds it sits on. Light text on a light card would be just as
+   invisible, so background and text are fixed together. --- */
+html[data-theme="dark"] .step7-config{background:#1e2026!important;border-color:#2c2f38}
+html[data-theme="dark"] .step7-config h3{color:#f2f3f5}
+html[data-theme="dark"] .step7-relcard{background:#1e2026;border-color:#2c2f38}
+html[data-theme="dark"] .step7-relname{color:#f2f3f5}
+html[data-theme="dark"] .step7-steps span{background:#1e2026;border-color:#2c2f38;color:#f2f3f5}
+html[data-theme="dark"] .step8-arrow{background:#1e2026;border-color:#2c2f38;color:#f2f3f5}
+html[data-theme="dark"] .step8-trust span{background:#1e2026;border-color:#2c2f38;color:#f2f3f5}
+html[data-theme="dark"] .step8-hiwcard{background:#1e2026;border-color:#2c2f38}
+html[data-theme="dark"] .step8-hiwcard h3{color:#f2f3f5}
+html[data-theme="dark"] .step8-buybar-name{color:#f2f3f5}
+html[data-theme="dark"] .step8-buybar-total{color:#f2f3f5}
+html[data-theme="dark"] .step4-catmenu a{color:#f2f3f5}
+html[data-theme="dark"] .step4-catmenu a:hover{background:#1e2026}
+html[data-theme="dark"] .step8-glance{background:#1e2026;border-color:#2c2f38}
+html[data-theme="dark"] .step8-glance h3{color:#f2f3f5}
+html[data-theme="dark"] .step8-noimg{background:#1e2026;color:#b8bcc6}
+html[data-theme="dark"] .step8-pimg{background:#1e2026}
+html[data-theme="dark"] .step8-faq details{background:#1e2026;border-color:#2c2f38}
+html[data-theme="dark"] .step8-faq summary{color:#f2f3f5}
+html[data-theme="dark"] .step8-cat{background:#1e2026;border-color:#2c2f38}
+html[data-theme="dark"] .step5-tier tr.active{background:#2b1d10}
+html[data-theme="dark"] #step5CartDrawer{background:#1e2026!important;color:#f2f3f5}
+html[data-theme="dark"] #step5CartDrawer .btn-outline-secondary{color:#b8bcc6!important;border-color:#2c2f38}
+html[data-theme="dark"] #step5CartDrawer .btn-outline-secondary:hover{background:#2c2f38;color:#f2f3f5}
+html[data-theme="dark"] #step5CartDrawer .btn-outline-danger{color:#ea868f!important;border-color:#ea868f}
+html[data-theme="dark"] .step7-frame{background:#1e2026;border-color:#2c2f38}
+/* Bootstrap utilities (external Bootstrap CSS): its light-mode blues/greens
+   are too dark on a black page, so use Bootstrap's own dark-theme values. */
+html[data-theme="dark"] .text-primary{color:#6ea8fe!important}
+html[data-theme="dark"] .text-success{color:#75b798!important}
+html[data-theme="dark"] .text-dark{color:#f2f3f5!important}
+/* --- Mobile fixes --- */
+@media(max-width:767px){
+  .step7-floatcart{bottom:86px}
+  #tawkchat-container{bottom:86px!important}
+}
+@media(max-width:520px){
+  html,body{overflow-x:clip}
+  header .container-fluid{padding-left:10px;padding-right:10px}
+  .navbar-brand-item{max-width:160px;height:auto}
+  .navbar-toggler{padding:4px 8px}
+  .yumarib-theme-toggle{padding:8px 10px;font-size:13px}
+  .step8-pcard{flex:0 0 50%!important;max-width:50%!important}
+  #step8ProdGrid{--bs-gutter-x:.75rem;--bs-gutter-y:.75rem}
+  .step8-pimg{height:140px}
+  section{padding-top:1.25rem!important;padding-bottom:1.25rem!important}
+  .py-5{padding-top:1.25rem!important;padding-bottom:1.25rem!important}
+  .mb-5{margin-bottom:1.25rem!important}
+  .mt-5{margin-top:1.25rem!important}
+}
+@media(max-width:390px){
+  .navbar-brand-item{max-width:140px}
+  .yumarib-theme-toggle .yumarib-theme-label{display:none}
+  .step8-pimg{height:130px}
+}
+</style>
+
 <!-- STEP8 START -->
-<div class="step8-strip"><div class="container"><span>34 Oguntolu Street, Shomolu, Lagos</span><span>Free digital proof before print</span><span><a href="tel:+2349133654044">+234 913 365 4044</a></span></div></div>
-<div class="step8-shopbar"><div class="container"><a class="step8-brand" href="../index.html">Yumarib <b>Prints</b></a><span class="spacer"></span><a class="step8-shopbar-phone" href="tel:+2349133654044">+234 913 365 4044</a><a class="step8-shopbar-wa" href="https://wa.me/2349133654044" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="step8-cartbtn" onclick="step5OpenCart()">Cart (<span class="step5-cartcount">0</span>)</button></div></div>
 <!-- STEP8 END -->
 
 
@@ -473,7 +558,7 @@ html:not(.step8-js) .step8-reveal{opacity:1;transform:none}
                        </ul></div>
                 <!-- Main navbar END -->
 <!-- Logo START -->
-<a class="navbar-brand" href="index.html">
+<button type="button" class="yumarib-theme-toggle" id="yumaribThemeToggle" aria-label="Light mode" aria-pressed="true" title="Light mode"><span class="yumarib-theme-icon" aria-hidden="true">☀️</span><span class="yumarib-theme-label">Light mode</span></button><a class="navbar-brand" href="index.html">
     <img class="navbar-brand-item me-2" src="assets/logo&favicon/yumarib-concept-brand-logo-light-mode.png" alt="yumarib concept print logo" title="Yumarib Prints" loading="lazy">
 </a>
 <!-- Logo END -->
@@ -909,6 +994,14 @@ try {
 })();
 </script>
 <!-- STEP8 END -->
+<script>
+/* Step 12 dark mode: saved choice in localStorage key yumaribTheme (dark/light). Default dark (black). */
+(function(){try{var k='yumaribTheme';var s=null;try{s=localStorage.getItem(k);}catch(e){}
+if(s!=='light'){document.documentElement.setAttribute('data-theme','dark');}
+var b=document.getElementById('yumaribThemeToggle');
+function paint(){var d=document.documentElement.getAttribute('data-theme')==='dark';var ic=b?b.querySelector('.yumarib-theme-icon'):null;if(ic){ic.textContent=d?'☀️':'🌙';}if(b){b.setAttribute('aria-pressed',d?'true':'false');b.setAttribute('aria-label',d?'Light mode':'Dark mode');b.title=d?'Light mode':'Dark mode';}}
+if(b){paint();b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')!=='dark';if(d){document.documentElement.setAttribute('data-theme','dark');}else{document.documentElement.removeAttribute('data-theme');}try{localStorage.setItem(k,d?'dark':'light');}catch(e){}paint();});}}catch(e){}})();
+</script>
 </body>
 
 </html>
