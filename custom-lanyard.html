@@ -80,8 +80,174 @@ s0.parentNode.insertBefore(s1,s0);
 </script>
 <!-- Google Search Console: add your verification meta below after verifying ownership -->
 <!-- <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE" /> -->
+<script>/* Step 12 dark default (black): apply the saved theme before first paint, so the page never flashes white. No saved choice means dark. */(function(){try{var s=null;try{s=localStorage.getItem('yumaribTheme');}catch(e){}if(s!=='light'){document.documentElement.classList.add('y12-dark');}}catch(e){}})();</script>
 </head>
 <body>
+<style id="y12-dark">
+/* Step 12 dark mode + mobile fixes. Default dark (black): the page loads
+   dark unless the visitor saved light (html.y12-dark). Product images are
+   untouched. */
+.y12-theme-toggle{display:inline-flex;align-items:center;gap:6px;background:#191a1f;color:#fff;border:0;border-radius:8px;padding:9px 12px;font-weight:700;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.y12-theme-toggle .y12-theme-icon{font-size:15px;line-height:1}
+/* Step 12 text fix: cart-drawer and logo-upload text used inline color:#777.
+   The inline colour is removed from the markup and cart JS; these rules keep
+   light mode exactly #777, and the dark rules below switch it to #b8bcc6. */
+.y11-ditems p{color:#777}
+.y11-dfoot p{color:#777}
+.y11-ditem span{color:#777}
+#y11LogoName{color:#777}
+/* --- Dark theme (opt-in only) --- */
+html.y12-dark body{background:#121316;color:#f2f3f5}
+html.y12-dark .y11{background:#121316;color:#f2f3f5}
+html.y12-dark .y11 a{color:#f2f3f5}
+html.y12-dark .y11 h1,html.y12-dark .y11 h2,html.y12-dark .y11 h3{color:#f2f3f5}
+html.y12-dark .y11-header{background:#191a1f}
+html.y12-dark .y11-hlinks a{color:#f2f3f5}
+html.y12-dark .y11-hlinks a small{color:#b8bcc6}
+html.y12-dark .y11-search input{background:#1e2026;color:#f2f3f5;border-color:#fd7e14}
+html.y12-dark .y11-search input::placeholder{color:#b8bcc6}
+html.y12-dark .y12-theme-toggle{background:#fd7e14;color:#fff}
+html.y12-dark .y11-cartbtn{background:#fd7e14}
+html.y12-dark .y11-chips{background:#191a1f}
+html.y12-dark .y11-chips a{background:#1e2026;border-color:#2c2f38;color:#f2f3f5}
+html.y12-dark .y11-side{background:#1e2026;border-color:#2c2f38}
+html.y12-dark .y11-side h3{background:#121316}
+html.y12-dark .y11-side a{border-color:#2c2f38}
+html.y12-dark .y11-hero{background:#1e2026}
+html.y12-dark .y11-slide p{color:#b8bcc6}
+html.y12-dark .y11-slide .y11-price small{color:#b8bcc6}
+html.y12-dark .y11-slide .y11-stext{color:#f2f3f5}
+html.y12-dark .y11-slide h2{color:#f2f3f5}
+html.y12-dark .y11-arrow{background:#1e2026;color:#f2f3f5}
+html.y12-dark .y11-sec h2{color:#f2f3f5}
+html.y12-dark .y11-sec .y11-sub{color:#b8bcc6}
+html.y12-dark .y11-timer{background:#121316}
+html.y12-dark .y11-card{background:#1e2026;border-color:#2c2f38}
+html.y12-dark .y11-card h3 a{color:#f2f3f5}
+html.y12-dark .y11-card .y11-pr small{color:#b8bcc6}
+html.y12-dark .y11-card .y11-pimg{background:#121316}
+html.y12-dark .y11-card .y11-add{background:#fd7e14}
+html.y12-dark .y11-checker{background:#1e2026;border-color:#2c2f38}
+html.y12-dark .y11-checker p{color:#b8bcc6}
+html.y12-dark .y11-checker h2{color:#f2f3f5}
+html.y12-dark .y11-checker select,html.y12-dark .y11-checker input[type=number]{background:#121316;color:#f2f3f5;border-color:#2c2f38}
+html.y12-dark .y11-stepper{background:#121316;border-color:#2c2f38}
+html.y12-dark .y11-stepper button{background:#2c2f38;color:#f2f3f5}
+html.y12-dark .y11-stepper input{background:#121316;color:#f2f3f5}
+html.y12-dark .y11-totalbox{background:#1e2026}
+html.y12-dark .y11-totalbox .y11-unit{color:#b8bcc6}
+html.y12-dark .y11-totalbox .y11-note{color:#b8bcc6}
+html.y12-dark .y11-step,html.y12-dark .y11-why div,html.y12-dark .y11-rev,html.y12-dark .y11-faq details{background:#1e2026;border-color:#2c2f38}
+html.y12-dark .y11-step p,html.y12-dark .y11-why p,html.y12-dark .y11-rev small,html.y12-dark .y11-faq p{color:#b8bcc6}
+html.y12-dark .y11-step b,html.y12-dark .y11-why b,html.y12-dark .y11-rev p,html.y12-dark .y11-faq summary{color:#f2f3f5}
+html.y12-dark .y11-news input{background:#121316;color:#f2f3f5}
+html.y12-dark .y11-news p{color:#b8bcc6}
+html.y12-dark .y11-drawer{background:#1e2026}
+html.y12-dark .y11-drawer .y11-dhead{border-color:#2c2f38}
+html.y12-dark .y11-drawer .y11-dhead b{color:#f2f3f5}
+html.y12-dark .y11-drawer .y11-dhead button{color:#f2f3f5}
+html.y12-dark .y11-ditem{border-color:#2c2f38}
+html.y12-dark .y11-drawer .y11-dfoot{border-color:#2c2f38}
+html.y12-dark .y11-drawer .y11-dfoot .y11-dtotal{color:#f2f3f5}
+html.y12-dark .y11-toast{background:#f2f3f5;color:#121316}
+html.y12-dark .y11-mainimg{background:#1e2026;border-color:#2c2f38}
+html.y12-dark .y11-thumbs button{background:#1e2026;border-color:#2c2f38}
+html.y12-dark .y11-buybox h1{color:#f2f3f5}
+html.y12-dark .y11-pricebox{background:#1e2026}
+html.y12-dark .y11-pricebox .y11-unit{color:#b8bcc6}
+html.y12-dark .y11-pricebox .y11-big small{color:#b8bcc6}
+html.y12-dark .y11-tier{background:#1e2026;border-color:#2c2f38;color:#f2f3f5}
+html.y12-dark .y11-tier.y11-on{background:#2b1d10;border-color:#fd7e14}
+html.y12-dark .y11-tier .y11-save{color:#4ade80}
+html.y12-dark .y11-pill{background:#1e2026;border-color:#2c2f38;color:#f2f3f5}
+html.y12-dark .y11-file{color:#f2f3f5}
+html.y12-dark .y11-deliv{background:#1e2026;color:#b8bcc6}
+html.y12-dark .y11-trust{color:#b8bcc6}
+html.y12-dark .y11-tabs button{color:#f2f3f5}
+html.y12-dark .y11-tabpane{color:#dfe2e8}
+html.y12-dark .y11-tabpane th,html.y12-dark .y11-tabpane td{border-color:#2c2f38}
+html.y12-dark .y11-tabpane th{background:#121316;color:#f2f3f5}
+html.y12-dark .y11-break .y11-bar{background:#2c2f38}
+html.y12-dark .y11-mobilebar{background:#191a1f;border-color:#2c2f38}
+html.y12-dark .y11-mobilebar .y11-mprice small{color:#b8bcc6}
+html.y12-dark footer.y11-footer{background:#121316!important}
+html.y12-dark footer.y11-footer .text-muted{color:#b8bcc6!important}
+/* --- Step 12 text audit fixes: dark text that had no dark override --- */
+html.y12-dark .y11-noresult{color:#b8bcc6}
+html.y12-dark .y11-ditem .y11-rm{color:#b8bcc6}
+html.y12-dark .y11-crumb{color:#b8bcc6}
+html.y12-dark .y11-ditems p{color:#b8bcc6}
+html.y12-dark .y11-dfoot p{color:#b8bcc6}
+html.y12-dark .y11-ditem span{color:#b8bcc6}
+html.y12-dark #y11LogoName{color:#b8bcc6}
+/* --- Mobile fixes: header fits 390px, gallery, tiers, sticky bar, gaps --- */
+@media(max-width:900px){
+  html body:has(.y11 .y11-mobilebar){padding-bottom:76px}
+  #tawkchat-container{bottom:86px!important}
+  .y11 .y11-mobilebar{padding:8px 10px;gap:8px}
+  .y11 .y11-mobilebar .y11-mprice{font-size:14px}
+  .y11 .y11-mobilebar button,.y11 .y11-mobilebar a{padding:10px 4px;font-size:13px;min-width:0}
+  .y11 .y11-gal{flex-direction:column;gap:10px}
+  .y11 .y11-mainimg{order:1;width:100%;flex:none}
+  .y11 .y11-thumbs{order:2;flex-direction:row;flex-wrap:wrap;gap:8px}
+  .y11 .y11-thumbs button{width:60px;height:60px}
+}
+@media(max-width:520px){
+  .y11{overflow-x:clip}
+  .y11 .y11-wrap{padding-left:10px;padding-right:10px}
+  .y11 .y11-header .y11-wrap{flex-wrap:wrap;gap:8px;padding-top:8px;padding-bottom:8px}
+  .y11 .y11-logo img{height:30px}
+  .y11 .y11-search{order:3;flex:1 1 100%;max-width:none;margin:0}
+  .y11 .y11-search input{padding:9px 10px;font-size:13px}
+  .y11 .y11-search button{padding:0 12px;font-size:13px}
+  .y11 .y11-hlinks{gap:8px;margin-left:auto}
+  .y11 .y11-hlinks a[href="contact-us.html"]{display:none}
+  .y11 .y11-cartbtn{padding:8px 10px;font-size:13px}
+  .y11 .y11-wabtn{padding:8px 10px;font-size:13px}
+  .y11 .y12-theme-toggle{padding:8px 10px;font-size:13px}
+  .y11 .y11-hero-wrap{padding:10px 10px 0;gap:10px}
+  .y11 .y11-hero{min-height:0}
+  .y11 .y11-slide .y11-simg{height:170px}
+  .y11 .y11-slide .y11-stext{padding:4px 16px 28px}
+  .y11 .y11-sec{padding:16px 10px 2px}
+  .y11 .y11-sec h2{font-size:19px}
+  .y11 .y11-crumb{padding:12px 10px 0}
+  .y11 .y11-pdp{padding:12px 10px 4px;gap:14px}
+  .y11 .y11-buybox h1{font-size:23px}
+  .y11 .y11-pricebox{padding:12px;margin-bottom:12px}
+  .y11 .y11-pricebox .y11-big{font-size:24px}
+  .y11 .y11-tiers{margin:10px 0}
+  .y11 .y11-tier{padding:8px 10px;font-size:13px;gap:8px}
+  .y11 .y11-tier b{font-size:13.5px}
+  .y11 .y11-opt{margin-bottom:10px}
+  .y11 .y11-stepper button{width:34px;height:36px}
+  .y11 .y11-stepper input{width:52px}
+  .y11 .y11-buyrow{gap:8px}
+  .y11 .y11-buyrow .y11-addcart{min-width:0;padding:12px 10px;font-size:14px}
+  .y11 .y11-buyrow .y11-waorder{padding:12px;font-size:14px}
+  .y11 .y11-deliv{margin-top:10px;padding:10px}
+  .y11 .y11-tabs{padding:0 10px}
+  .y11 .y11-tabpane{padding:16px 10px}
+  .y11 .y11-tabpane table{font-size:13px}
+  .y11 .y11-tabpane th,.y11 .y11-tabpane td{padding:7px 8px}
+  .y11 .y11-checker{padding:14px;gap:12px}
+  .y11 .y11-totalbox{padding:12px}
+  .y11 .y11-totalbox .y11-total{font-size:24px}
+  .y11 .y11-news{padding:16px 0}
+  .y11 .y11-news input{min-width:0;flex:1}
+}
+@media(max-width:390px){
+  .y11 .y11-search input{font-size:13px}
+  .y11 .y11-mobilebar .y11-mprice{font-size:13px}
+  .y11 .y11-mobilebar button,.y11 .y11-mobilebar a{font-size:12.5px}
+  .y11 .y11-tier{font-size:12.5px}
+  .y11 .y11-buybox h1{font-size:22px}
+  .y11 .y11-hlinks{gap:6px}
+  .y11 .y12-theme-toggle{padding:7px 8px;font-size:12px}
+  .y11 .y12-theme-toggle .y12-theme-label{display:inline}
+  .y11 .y11-cartbtn,.y11 .y11-wabtn{padding:7px 8px;font-size:12px}
+}
+</style>
 <style>
 /* Step 11 Yumarib shop styles. Orange #fd7e14, dark #191a1f, Rubik/Nunito Sans. */
 .y11{font-family:'Rubik',sans-serif;color:#191a1f;background:#fff}
@@ -311,7 +477,7 @@ footer.y11-footer .text-muted{color:#9a9a9a!important}
 <div class="y11-hlinks">
 <a href="contact-us.html"><span class="y11-hlinktxt">Help</span><small>Contact us</small></a>
 <a href="https://wa.me/2349133654044?text=Hi%20Yumarib%20Prints!%20I%20need%20help%20with%20my%20order."><span class="y11-hlinktxt">Account</span><small>Chat on WhatsApp</small></a>
-<button type="button" class="y11-cartbtn" id="y11CartBtn" aria-label="Open cart">Cart <span class="y11-count" id="y11CartCount">0</span></button>
+<button type="button" class="y12-theme-toggle" id="y12ThemeToggle" aria-label="Light mode" aria-pressed="true" title="Light mode"><span class="y12-theme-icon" aria-hidden="true">☀️</span><span class="y12-theme-label">Light mode</span></button><button type="button" class="y11-cartbtn" id="y11CartBtn" aria-label="Open cart">Cart <span class="y11-count" id="y11CartCount">0</span></button>
 <a class="y11-wabtn" href="https://wa.me/2349133654044">WhatsApp</a>
 </div>
 </div></header>
@@ -333,7 +499,7 @@ footer.y11-footer .text-muted{color:#9a9a9a!important}
 
 <div class="y11-opt y11-file"><span>Your logo (optional)</span>
 <input type="file" id="y11LogoFile" accept="image/*,.pdf,.ai,.eps,.svg">
-<small id="y11LogoName" style="color:#777">No file selected yet. Send your logo on WhatsApp after ordering.</small></div>
+<small id="y11LogoName">No file selected yet. Send your logo on WhatsApp after ordering.</small></div>
 <label class="y11-rush"><input type="checkbox" id="y11Rush"> Rush delivery on request</label>
 <div class="y11-buyrow" style="margin-top:14px">
 <button type="button" class="y11-addcart" id="y11AddCart">Add to Cart</button>
@@ -561,10 +727,10 @@ footer.y11-footer .text-muted{color:#9a9a9a!important}
 <div class="y11-overlay" id="y11Overlay"></div>
 <aside class="y11-drawer" id="y11Drawer" aria-label="Shopping cart">
 <div class="y11-dhead"><b>Your Cart</b><button type="button" id="y11DrawerClose" aria-label="Close cart">&times;</button></div>
-<div class="y11-ditems" id="y11CartItems"><p style="color:#777;font-size:14px">Your cart is empty. Add a product to get started.</p></div>
+<div class="y11-ditems" id="y11CartItems"><p style="font-size:14px">Your cart is empty. Add a product to get started.</p></div>
 <div class="y11-dfoot"><div class="y11-dtotal"><span>Total</span><span id="y11CartTotal">NGN 0</span></div>
 <a class="y11-cta" id="y11CheckoutWa" style="display:block;text-align:center" href="https://wa.me/2349133654044">Order via WhatsApp</a>
-<p style="font-size:12px;color:#777;margin:10px 0 0">Pay on order via WhatsApp, nationwide delivery.</p></div>
+<p style="font-size:12px;margin:10px 0 0">Pay on order via WhatsApp, nationwide delivery.</p></div>
 </aside>
 <div class="y11-toast" id="y11Toast"></div>
 <script>
@@ -580,12 +746,12 @@ function renderCart(){
   if(badge)badge.textContent=n;
   var box=document.getElementById('y11CartItems');if(!box)return;
   var total=0;
-  if(!c.length){box.innerHTML='<p style="color:#777;font-size:14px">Your cart is empty. Add a product to get started.</p>';}
+  if(!c.length){box.innerHTML='<p style="font-size:14px">Your cart is empty. Add a product to get started.</p>';}
   else{
     box.innerHTML=c.map(function(it,idx){
       total+=Number(it.price)*Number(it.qty);
       var det=[it.color,it.size,it.print].filter(Boolean).join(' | ');
-      return '<div class="y11-ditem"><img src="'+it.img+'" alt=""><div><b>'+it.name+'</b><br><span style="color:#777">'+det+'</span><br>'+fmt(it.price)+' x '+it.qty+' = <b>'+fmt(it.price*it.qty)+'</b></div><button type="button" class="y11-rm" data-rm="'+idx+'">Remove</button></div>';
+      return '<div class="y11-ditem"><img src="'+it.img+'" alt=""><div><b>'+it.name+'</b><br><span>'+det+'</span><br>'+fmt(it.price)+' x '+it.qty+' = <b>'+fmt(it.price*it.qty)+'</b></div><button type="button" class="y11-rm" data-rm="'+idx+'">Remove</button></div>';
     }).join('');
   }
   document.getElementById('y11CartTotal').textContent=fmt(total);
@@ -689,6 +855,14 @@ var mac=document.getElementById('y11MAdd');if(mac)mac.addEventListener('click',a
 var mwa=document.getElementById('y11MWa');if(mwa)mwa.addEventListener('click',function(){document.getElementById('y11WaOrder').click();});
 update();
 })();
+</script>
+<script>
+/* Step 12 dark mode: saved choice in localStorage key yumaribTheme (dark/light). Default dark (black). */
+(function(){try{var k='yumaribTheme';var s=null;try{s=localStorage.getItem(k);}catch(e){}
+if(s!=='light'){document.documentElement.classList.add('y12-dark');}
+var b=document.getElementById('y12ThemeToggle');
+function paint(){var d=document.documentElement.classList.contains('y12-dark');var ic=b?b.querySelector('.y12-theme-icon'):null;if(ic){ic.textContent=d?'☀️':'🌙';}var lb=b?b.querySelector('.y12-theme-label'):null;if(lb){lb.textContent=d?'Light mode':'Dark mode';}if(b){b.setAttribute('aria-pressed',d?'true':'false');b.setAttribute('aria-label',d?'Light mode':'Dark mode');b.title=d?'Light mode':'Dark mode';}}
+if(b){paint();b.addEventListener('click',function(){var d=document.documentElement.classList.toggle('y12-dark');try{localStorage.setItem(k,d?'dark':'light');}catch(e){}paint();});}}catch(e){}})();
 </script>
 </body>
 </html>
