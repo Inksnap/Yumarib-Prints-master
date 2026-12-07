@@ -44,6 +44,7 @@ s0.parentNode.insertBefore(s1,s0);
 html.y12-dark body{background:#121316;color:#f2f3f5}
 html.y12-dark .y11{background:#121316;color:#f2f3f5}
 html.y12-dark .y11 a{color:#f2f3f5}
+html.y12-dark .y11 h1,html.y12-dark .y11 h2,html.y12-dark .y11 h3{color:#f2f3f5}
 html.y12-dark .y11-header{background:#191a1f}
 html.y12-dark .y11-hlinks a{color:#f2f3f5}
 html.y12-dark .y11-hlinks a small{color:#b8bcc6}
@@ -148,7 +149,6 @@ html.y12-dark #y11LogoName{color:#b8bcc6}
   .y11 .y11-cartbtn{padding:8px 10px;font-size:13px}
   .y11 .y11-wabtn{padding:8px 10px;font-size:13px}
   .y11 .y12-theme-toggle{padding:8px 10px;font-size:13px}
-  .y11 .y12-theme-toggle .y12-theme-label{display:none}
   .y11 .y11-hero-wrap{padding:10px 10px 0;gap:10px}
   .y11 .y11-hero{min-height:0}
   .y11 .y11-slide .y11-simg{height:170px}
@@ -187,6 +187,9 @@ html.y12-dark #y11LogoName{color:#b8bcc6}
   .y11 .y11-tier{font-size:12.5px}
   .y11 .y11-buybox h1{font-size:22px}
   .y11 .y11-hlinks{gap:6px}
+  .y11 .y12-theme-toggle{padding:7px 8px;font-size:12px}
+  .y11 .y12-theme-toggle .y12-theme-label{display:inline}
+  .y11 .y11-cartbtn,.y11 .y11-wabtn{padding:7px 8px;font-size:12px}
 }
 </style>
 <style>
@@ -685,7 +688,7 @@ update();
 (function(){try{var k='yumaribTheme';var s=null;try{s=localStorage.getItem(k);}catch(e){}
 if(s!=='light'){document.documentElement.classList.add('y12-dark');}
 var b=document.getElementById('y12ThemeToggle');
-function paint(){var d=document.documentElement.classList.contains('y12-dark');var ic=b?b.querySelector('.y12-theme-icon'):null;if(ic){ic.textContent=d?'☀️':'🌙';}if(b){b.setAttribute('aria-pressed',d?'true':'false');b.setAttribute('aria-label',d?'Light mode':'Dark mode');b.title=d?'Light mode':'Dark mode';}}
+function paint(){var d=document.documentElement.classList.contains('y12-dark');var ic=b?b.querySelector('.y12-theme-icon'):null;if(ic){ic.textContent=d?'☀️':'🌙';}var lb=b?b.querySelector('.y12-theme-label'):null;if(lb){lb.textContent=d?'Light mode':'Dark mode';}if(b){b.setAttribute('aria-pressed',d?'true':'false');b.setAttribute('aria-label',d?'Light mode':'Dark mode');b.title=d?'Light mode':'Dark mode';}}
 if(b){paint();b.addEventListener('click',function(){var d=document.documentElement.classList.toggle('y12-dark');try{localStorage.setItem(k,d?'dark':'light');}catch(e){}paint();});}}catch(e){}})();
 </script>
 </body>
