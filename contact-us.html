@@ -97,9 +97,91 @@ h1{font-size:22px!important}
 @media(max-width:767px){ h1{font-size:20px!important} .step7-main{height:260px!important} .step7-thumb,.step4-hthumb{width:56px;height:56px} .step7-relcard img{height:130px} }
 </style>
 <!-- STEP7 END -->
+<!-- STEP8 START -->
+<style>
+.step8-strip{background:#191a1f;color:#fff;font-size:.82rem}
+.step8-strip a{color:#ffb26b;text-decoration:none}
+.step8-strip .container{display:flex;flex-wrap:wrap;gap:.25rem 1rem;justify-content:space-between;padding-top:.3rem;padding-bottom:.3rem}
+.step8-shopbar{background:rgba(255,255,255,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid #e8eaee}
+.step8-shopbar .container{display:flex;align-items:center;gap:.75rem;padding-top:.55rem;padding-bottom:.55rem}
+.step8-brand{font-weight:800;color:#191a1f;text-decoration:none;font-size:1.05rem;white-space:nowrap}
+.step8-brand b{color:#fd7e14}
+.step8-shopbar .spacer{flex:1}
+.step8-shopbar-phone{color:#191a1f;text-decoration:none;font-weight:600;white-space:nowrap}
+.step8-shopbar-wa{color:#fff;background:#25d366;text-decoration:none;font-weight:700;border-radius:999px;padding:.35rem .8rem;white-space:nowrap}
+.step8-cartbtn{background:#fd7e14;border:1px solid #fd7e14;color:#fff;border-radius:999px;padding:.35rem .9rem;font-weight:700;cursor:pointer;text-decoration:none;white-space:nowrap}
+.step8-cartbtn:hover{background:#e56a00;color:#fff}
+.step8-gal{position:relative;transform-style:preserve-3d;will-change:transform}
+.step8-arrow{position:absolute;top:38%;z-index:5;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.75);backdrop-filter:blur(8px);color:#191a1f;font-size:1.4rem;line-height:1;cursor:pointer;box-shadow:0 4px 14px rgba(25,26,31,.18)}
+.step8-arrow.prev{left:10px}
+.step8-arrow.next{right:10px}
+.step8-arrow:hover{background:#fd7e14;color:#fff;border-color:#fd7e14}
+.step7-config{background:rgba(255,255,255,.88)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(253,126,20,.25)!important;box-shadow:0 10px 30px rgba(25,26,31,.10)!important}
+#step5CartDrawer{background:rgba(255,255,255,.94)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.step8-trust{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0}
+.step8-trust span{display:inline-block;background:#fff4e8;color:#191a1f;border:1px solid #ffe1bd;border-radius:999px;padding:.25rem .7rem;font-size:.83rem;font-weight:600}
+.step8-reviews{font-size:.9rem;margin:.25rem 0 .5rem}
+.step8-reviews .stars{color:#fd7e14;letter-spacing:.1rem}
+.step8-hiw{padding-top:1.5rem;padding-bottom:1.5rem}
+.step8-hiwcard{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #e8eaee;border-radius:16px;padding:1rem;height:100%;box-shadow:0 10px 30px rgba(25,26,31,.08)}
+.step8-hiwcard .num{display:inline-flex;width:34px;height:34px;border-radius:50%;background:#fd7e14;color:#fff;font-weight:800;align-items:center;justify-content:center;margin-bottom:.5rem}
+.step8-hiwcard h3{font-size:1rem;color:#191a1f}
+.step8-stage{position:relative;border-radius:24px;overflow:hidden;background:radial-gradient(120% 120% at 20% 10%,#2a2d36 0%,#191a1f 60%);min-height:200px;margin-bottom:1rem}
+.step8-stage3d{position:absolute;inset:0}
+.step8-stage3d canvas{width:100%!important;height:100%!important;display:block}
+.step8-stagecap{position:absolute;left:16px;bottom:16px;right:16px;max-width:420px;padding:14px 18px;background:rgba(255,255,255,.14);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.35);border-radius:16px;color:#fff}
+.step8-stagecap strong{display:block;font-size:1.05rem}
+.step8-stagecap span{font-size:.9rem;color:rgba(255,255,255,.8)}
+.step8-buybar{display:none}
+@media(max-width:767px){
+  .step8-buybar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:1600;align-items:center;gap:.5rem;padding:.55rem .75rem calc(.55rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #e8eaee;box-shadow:0 -4px 18px rgba(25,26,31,.14)}
+  .step8-buybar-info{flex:1;min-width:0}
+  .step8-buybar-name{display:block;font-size:.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#191a1f}
+  .step8-buybar-total{font-size:.85rem;font-weight:800;color:#191a1f}
+  .step8-buybar-add{background:#fd7e14;border:1px solid #fd7e14;color:#fff;border-radius:999px;padding:.5rem .9rem;font-weight:700;cursor:pointer;white-space:nowrap}
+  .step8-buybar-wa{background:#25d366;color:#fff;border-radius:999px;padding:.5rem .9rem;font-weight:700;text-decoration:none;white-space:nowrap}
+  body{padding-bottom:64px}
+}
+h1{font-size:22px!important}
+#step5Unit,#step4HoodUnit{font-size:20px;font-weight:700}
+#step5Total,#step4HoodTotal{font-size:19px;font-weight:700}
+.step7-relcard{transition:transform .25s ease,box-shadow .25s ease}
+.step7-relcard:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(253,126,20,.20)}
+#step4cats .step4-tile img{border-radius:50%;width:96px;height:96px;object-fit:cover;border:3px solid #fff;box-shadow:0 8px 20px rgba(25,26,31,.14);margin:0 auto}
+#step4cats .step4-tile{transition:transform .25s ease}
+#step4cats .step4-tile:hover{transform:translateY(-4px)}
+.step4-catmenu a{display:block;border-radius:999px;padding:.35rem .8rem;margin:.2rem 0;color:#191a1f;text-decoration:none}
+.step4-catmenu a:hover{background:#fff4e8;color:#fd7e14}
+.filter-container .card{margin-bottom:.75rem!important}
+.filter-container .card-img{height:150px;object-fit:cover}
+#step4deals .card-img{height:150px;object-fit:cover}
+.step8-reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+html:not(.step8-js) .step8-reveal{opacity:1;transform:none}
+.step8-reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.step8-reveal{opacity:1!important;transform:none!important;transition:none!important}}
+.step8-toolbar{background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #e8eaee;border-radius:16px;padding:1rem;margin-bottom:1rem;box-shadow:0 10px 30px rgba(25,26,31,.08)}
+.step8-chip{display:inline-block;border:1.5px solid #e8eaee;background:#fff;color:#191a1f;border-radius:999px;padding:.35rem .85rem;margin:.2rem .25rem .2rem 0;font-size:.85rem;font-weight:600;cursor:pointer}
+.step8-chip:hover{border-color:#191a1f}
+.step8-chip.active{background:#fd7e14;color:#fff;border-color:#fd7e14}
+.step8-card{transition:transform .25s ease,box-shadow .25s ease}
+.step8-card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(253,126,20,.20)}
+.step8-price{font-weight:800;color:#191a1f;font-size:1rem}
+.step8-cat{display:inline-block;background:#fff4e8;color:#191a1f;border:1px solid #ffe1bd;border-radius:999px;padding:.15rem .6rem;font-size:.78rem;font-weight:600}
+.step8-hide{display:none!important}
+.step8-glance{background:rgba(255,255,255,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #e8eaee;border-radius:16px;padding:1rem;height:100%;box-shadow:0 10px 30px rgba(25,26,31,.08)}
+.step8-glance h3{font-size:1rem;color:#191a1f}
+.step8-glance a{color:#fd7e14}
+.step8-toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,80px);background:#191a1f;color:#fff;padding:12px 20px;border-radius:999px;font-weight:600;opacity:0;transition:all .3s ease;z-index:1700;pointer-events:none;max-width:92vw;text-align:center}
+.step8-toast.show{transform:translate(-50%,0);opacity:1}
+</style>
+<!-- STEP8 END -->
 </head>
 
 <body>
+<!-- STEP8 START -->
+<div class="step8-strip"><div class="container"><span>34 Oguntolu Street, Shomolu, Lagos</span><span>Free digital proof before print</span><span><a href="tel:+2349133654044">+234 913 365 4044</a></span></div></div>
+<div class="step8-shopbar"><div class="container"><a class="step8-brand" href="../index.html">Yumarib <b>Prints</b></a><span class="spacer"></span><a class="step8-shopbar-phone" href="tel:+2349133654044">+234 913 365 4044</a><a class="step8-shopbar-wa" href="https://wa.me/2349133654044" target="_blank" rel="noopener">WhatsApp</a><button type="button" class="step8-cartbtn" onclick="step5OpenCart()">Cart (<span class="step5-cartcount">0</span>)</button></div></div>
+<!-- STEP8 END -->
 
 
     <header class="navbar-light navbar-sticky header-static">
@@ -435,6 +517,9 @@ Contact info START -->
                 <div class="row">
                     <div class="col-xl-9 mx-auto">
                         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1981.939768079648!2d3.3700357382361097!3d6.536894063138281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8dd62f7166ab%3A0x8c77301c0ef88d8a!2sYumarib%20concept!5e0!3m2!1sen!2sng!4v1687454547298!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+<!-- STEP8 START -->
+<div class="row g-3 mt-4"><div class="col-sm-6 col-lg-4"><div class="step8-glance"><h3>Visit us</h3><p class="small text-muted mb-0">34, Oguntolu Street, Shomolu, Lagos, Nigeria.</p></div></div><div class="col-sm-6 col-lg-4"><div class="step8-glance"><h3>Call us</h3><p class="small text-muted mb-0"><a href="tel:+2349133654044">+234 913 365 4044</a></p></div></div><div class="col-sm-6 col-lg-4"><div class="step8-glance"><h3>Email us</h3><p class="small text-muted mb-0"><a href="mailto:yumaribprints@gmail.com">yumaribprints@gmail.com</a></p></div></div><div class="col-sm-6 col-lg-4"><div class="step8-glance"><h3>Opening hours</h3><p class="small text-muted mb-0">Monday to Saturday<br>9:00 am to 7:30 pm</p></div></div><div class="col-sm-6 col-lg-4"><div class="step8-glance"><h3>Chat on WhatsApp</h3><p class="small text-muted mb-0"><a href="https://wa.me/2349133654044" target="_blank" rel="noopener">wa.me/2349133654044</a></p></div></div><div class="col-sm-6 col-lg-4"><div class="step8-glance"><h3>Areas we serve</h3><p class="small text-muted mb-0">Shomolu, Yaba, Surulere, Ikeja, Lekki and other Lagos locations.</p></div></div></div>
+<!-- STEP8 END -->
 
 
                         <div class="row mt-5">
@@ -442,8 +527,8 @@ Contact info START -->
                                 <h3 class="text-primary">For Media Queries</h3>
                                 <p>Get in touch with us for your enquiries.</p>
                                 <address>34, Oguntolu Street Shomolu, Lagos.</address>
-                                <p>Call: <a href="#" class="text-reset"><u>+234 913 2501 449</u></a></p>
-                                <p>Email: <a href="#" class="text-reset"><u>yumaribconcepts@gmail.com</u></a></p>
+                                <p>Call: <a href="tel:+2349133654044" class="text-reset"><u>+234 913 365 4044</u></a></p>
+                                <p>Email: <a href="mailto:yumaribprints@gmail.com" class="text-reset"><u>yumaribprints@gmail.com</u></a></p>
                                 <p>Working time: Monday to Saturday
                                     <br> 9:00 am to 7:30pm
                                 </p>
@@ -504,7 +589,9 @@ Contact info END -->
 <!-- =======================
 Footer START -->
     
-<footer class="bg-dark pt-5">
+<!-- STEP8 START -->
+<section class="step8-stagewrap"><div class="container"><div class="step8-stage"><div class="step8-stage3d" id="step8Stage3d" aria-hidden="true"></div><div class="step8-stagecap"><strong>Printed in Lagos. Delivered nationwide.</strong><span>Free digital proof before print. You approve the proof, then we print.</span></div></div></div></section>
+<!-- STEP8 END --><footer class="bg-dark pt-5">
         <div class="container">
             <!-- About and Newsletter START -->
             <div class="row pt-3 pb-4">
@@ -592,7 +679,6 @@ Footer START -->
                     <h5 class="mb-4 text-white">Contact us</h5>
                 <ul class="nav flex-column mb-4 text-primary-hover">
                     <li class="nav-item"><a class="nav-link">34, Oguntolu Street, Shomolu Lagos, Nigeria.</a></li>
-                    <li class="nav-item"><a class="nav-link" href="tel:+2349037501449">+234 903 750 1449 </a></li>
                     <li class="nav-item"><a class="nav-link" href="mailto:yumaribprints@gmail.com">yumaribprints@gmail.com</a></li>
                     <li class="nav-item"><a class="nav-link"><span>Mon - Fri:</span> 09:00am - 7:00pm.<span><br>Sun:</span> Closed
                     </a> </li>
@@ -703,6 +789,126 @@ document.addEventListener('DOMContentLoaded', function(){
 </script>
 <!-- STEP5 ADDITIONS END -->
 <!-- STEP7 START --><button class="btn btn-primary step7-floatcart" type="button" onclick="step5OpenCart()">Cart (<span class="step5-cartcount">0</span>)</button><!-- STEP7 END -->
+<!-- STEP8 START -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
+<script type="module">
+try {
+  const THREE = await import('three');
+  const box = document.getElementById('step8Stage3d');
+  if (box && window.WebGLRenderingContext && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const isMobile = window.innerWidth < 640;
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, isMobile ? 1.5 : 2));
+    renderer.setSize(box.clientWidth, box.clientHeight);
+    box.appendChild(renderer.domElement);
+    const scene = new THREE.Scene();
+    const cam = new THREE.PerspectiveCamera(45, box.clientWidth / box.clientHeight, .1, 100);
+    cam.position.z = 6;
+    scene.add(new THREE.AmbientLight(0xffffff, .7));
+    const key = new THREE.DirectionalLight(0xfd7e14, 2);
+    key.position.set(3, 4, 5);
+    scene.add(key);
+    const mesh = new THREE.Mesh(
+      new THREE.TorusKnotGeometry(1.1, .32, 120, 24),
+      new THREE.MeshStandardMaterial({ color: 0xfd7e14, metalness: .6, roughness: .25 })
+    );
+    scene.add(mesh);
+    let running = true, drag = false, px = 0;
+    box.addEventListener('pointerdown', function (e) { drag = true; px = e.clientX; });
+    window.addEventListener('pointerup', function () { drag = false; });
+    box.addEventListener('pointermove', function (e) { if (drag) { mesh.rotation.y += (e.clientX - px) * .01; px = e.clientX; } });
+    new IntersectionObserver(function (es) { running = es[0].isIntersecting; }).observe(box);
+    (function loop() {
+      requestAnimationFrame(loop);
+      if (!running) return;
+      if (!drag) mesh.rotation.y += .006;
+      mesh.rotation.x += .002;
+      renderer.render(scene, cam);
+    })();
+    window.addEventListener('resize', function () {
+      cam.aspect = box.clientWidth / box.clientHeight;
+      cam.updateProjectionMatrix();
+      renderer.setSize(box.clientWidth, box.clientHeight);
+    });
+  }
+} catch (e) { /* 3D is decorative only; the page works without it. */ }
+</script>
+<script>
+(function () {
+  document.documentElement.classList.add('step8-js');
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var finePointer = window.matchMedia('(pointer: fine)').matches;
+  /* Gallery arrows: cycle the original thumbs, reusing the Step 7 swap handler. */
+  function thumbs() {
+    return Array.prototype.slice.call(document.querySelectorAll('[data-step5img], [data-step4himg]'));
+  }
+  document.addEventListener('click', function (e) {
+    var arrow = e.target.closest('.step8-arrow');
+    if (!arrow) return;
+    var list = thumbs();
+    if (!list.length) return;
+    var cur = 0;
+    list.forEach(function (t, i) { if (t.classList.contains('active')) cur = i; });
+    var next = (cur + (arrow.getAttribute('data-step8dir') === '-1' ? list.length - 1 : 1)) % list.length;
+    list[next].click();
+  });
+  /* Subtle tilt on the gallery frame (fine pointers only, never on reduced motion). */
+  if (finePointer && !reduceMotion) {
+    document.querySelectorAll('.step8-gal').forEach(function (el) {
+      el.addEventListener('mousemove', function (ev) {
+        var r = el.getBoundingClientRect();
+        var x = (ev.clientX - r.left) / r.width - .5, y = (ev.clientY - r.top) / r.height - .5;
+        el.style.transform = 'perspective(800px) rotateY(' + (x * 4) + 'deg) rotateX(' + (-y * 4) + 'deg)';
+      });
+      el.addEventListener('mouseleave', function () { el.style.transform = ''; });
+    });
+  }
+  /* Sticky mobile buy bar: mirror the live total and WhatsApp link. */
+  var totalEl = document.getElementById('step5Total') || document.getElementById('step4HoodTotal');
+  var barTotal = document.getElementById('step8BarTotal');
+  var waEl = document.getElementById('step5Whats') || document.getElementById('step4HoodWhats');
+  var barWa = document.getElementById('step8BarWhats');
+  var addEl = document.getElementById('step5Add') || document.getElementById('step4HoodAdd');
+  function syncBar() {
+    if (totalEl && barTotal) barTotal.textContent = totalEl.textContent;
+    if (waEl && barWa) barWa.href = waEl.href;
+  }
+  if (totalEl && barTotal) {
+    syncBar();
+    new MutationObserver(syncBar).observe(totalEl, { childList: true, characterData: true, subtree: true });
+  }
+  if (barWa) barWa.addEventListener('click', syncBar);
+  var barAdd = document.getElementById('step8BarAdd');
+  if (barAdd && addEl) barAdd.addEventListener('click', function () { addEl.click(); });
+  /* Homepage shop bar cart button opens the existing drawer button. */
+  var shopCart = document.getElementById('step8CartBtn');
+  if (shopCart) shopCart.addEventListener('click', function () {
+    var b = document.getElementById('step4CartBtn');
+    if (b) b.click();
+  });
+  /* Reveal on scroll: GSAP if it loaded, else IntersectionObserver. */
+  var targets = document.querySelectorAll('.step7-relcard, .step8-hiwcard, #step4cats .step4-tile');
+  targets.forEach(function (el) { el.classList.add('step8-reveal'); });
+  if (!reduceMotion && window.gsap && window.ScrollTrigger && targets.length) {
+    try {
+      gsap.registerPlugin(ScrollTrigger);
+      targets.forEach(function (el) {
+        el.classList.add('in');
+        gsap.from(el, { opacity: 0, y: 18, duration: .6, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 92%' } });
+      });
+    } catch (e) { targets.forEach(function (el) { el.classList.add('in'); }); }
+  } else if (targets.length) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: .12 });
+    targets.forEach(function (el) { io.observe(el); });
+  }
+})();
+</script>
+<!-- STEP8 END -->
 </body>
 
 </html>
