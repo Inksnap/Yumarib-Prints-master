@@ -77,9 +77,137 @@ s0.parentNode.insertBefore(s1,s0);
 </script>
 <!-- Google Search Console: add your verification meta below after verifying ownership -->
 <!-- <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE" /> -->
+
+<!-- STEP4 ADDITIONS START -->
+<style>
+.step4-search{max-width:420px}
+.step4-search input{border-radius:2rem 0 0 2rem}
+.step4-search button{border-radius:0 2rem 2rem 0;background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step4-cartbtn{border-radius:2rem}
+.step4-hero{background:#f7f8f9;border-radius:1rem;overflow:hidden}
+.step4-heroimg{height:300px;object-fit:cover;width:100%;border-radius:.75rem}
+.step4-catmenu{background:#fff;border:1px solid #e9ecef;border-radius:.75rem}
+.step4-catmenu a{display:block;padding:.55rem .9rem;color:#191a1f;text-decoration:none;border-bottom:1px solid #f7f8f9}
+.step4-catmenu a:hover{background:#fff4e8;color:#fd7e14}
+.step4-tile img{width:84px;height:84px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.step4-tile{text-decoration:none;color:#191a1f}
+.step4-tile:hover{color:#fd7e14}
+.step4-deals{background:#fff;border:1px solid #e9ecef;border-radius:1rem}
+.step4-price{color:#fd7e14;font-weight:700}
+.step4-save{background:#e8f7ee;color:#157347;font-size:.75rem;border-radius:2rem;padding:.15rem .6rem}
+.step4-addbtn{border-radius:2rem}
+@media(min-width:1200px){.filter-container .grid-item{flex:0 0 20%;max-width:20%}}
+@media(min-width:992px) and (max-width:1199px){.filter-container .grid-item{flex:0 0 25%;max-width:25%}}
+@media(max-width:767px){.filter-container{display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:.5rem}.filter-container .grid-item{flex:0 0 68%;max-width:68%}}
+/* STEP4 MOBILE FIX: slim strip, shop bar and hero fit 320 to 390px. Desktop unchanged. */
+@media(max-width:767px){
+html,body{overflow-x:hidden}
+.step4-search{flex:1 1 100%!important;order:3;max-width:none;min-width:0}
+.step4-search input,.step4-search button{font-size:.85rem}
+.step4-cartbtn{font-size:.85rem;padding:.35rem .6rem;white-space:nowrap}
+.step4-cartbtn .step4-cart-label{display:none}
+.step4-wa-btn{font-size:.85rem;padding:.35rem .6rem;white-space:nowrap}
+.step4-wa-btn .step4-wa-label{display:none}
+.step4-hero{max-height:430px;padding:.75rem!important}
+.step4-hero h2{font-size:1.25rem!important;line-height:1.25;margin-bottom:.35rem}
+.step4-hero p{font-size:.85rem}
+.step4-hero-badges,.step4-hero-slides{display:none!important}
+.step4-heroimg{height:150px!important}
+.step4-hero .btn{font-size:.85rem;padding:.4rem .7rem;white-space:nowrap}
+.tiny-slider .display-5{font-size:1.6rem}
+.tiny-slider img{max-height:220px;object-fit:cover;width:100%}
+}
+.step4-drawer{position:fixed;top:0;right:0;height:100%;width:min(380px,92vw);background:#fff;z-index:1050;box-shadow:-4px 0 24px rgba(0,0,0,.2);padding:1.25rem;overflow-y:auto;display:none}
+.step4-drawer.open{display:block}
+.step4-overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:1040;display:none}
+.step4-overlay.open{display:block}
+.step4-qtybtn{width:38px;height:38px;border-radius:50%}
+</style>
+<!-- STEP4 ADDITIONS END -->
+<!-- STEP5 ADDITIONS START -->
+<style>
+.step5-carousel{position:relative;overflow:hidden;border-radius:.75rem;height:300px;background:#191a1f}
+.step5-slide{position:absolute;inset:0;opacity:0;transition:opacity .6s ease;pointer-events:none}
+.step5-slide.active{opacity:1;pointer-events:auto}
+.step5-slide img{width:100%;height:300px;object-fit:cover;display:block}
+.step5-slidecap{position:absolute;left:0;right:0;bottom:0;padding:.8rem 1rem;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.step5-slidecap strong{font-size:1.05rem}
+.step5-slidecap span{font-size:.9rem}
+.step5-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.9);border:none;border-radius:50%;width:38px;height:38px;font-size:1.4rem;line-height:1;color:#191a1f;cursor:pointer;z-index:2}
+.step5-prev{left:.6rem}.step5-next{right:.6rem}
+.step5-dots{position:absolute;bottom:.5rem;left:50%;transform:translateX(-50%);display:flex;gap:.35rem;z-index:2}
+.step5-dot{width:9px;height:9px;border-radius:50%;border:none;background:rgba(255,255,255,.6);cursor:pointer;padding:0}
+.step5-dot.active{background:#fd7e14}
+.step5-btn{background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step5-btn:hover{background:#e56a00;color:#fff}
+.step5-social a{display:inline-flex;align-items:center;gap:.4rem;color:#fff;font-size:1.1rem;margin-right:1rem}
+.step5-social i{font-size:1.8rem}
+@media(max-width:767px){
+.step5-carousel{height:190px}
+.step5-slide img{height:190px}
+.step5-slidecap strong{font-size:.95rem}
+.step5-arrow{width:32px;height:32px}
+}
+</style>
+<!-- STEP5 FIX START: carousel pictures with no box or frame, per Oladipo 2026-12-06 -->
+<style>
+/* Carousel images: no box, no frame, no border, no rounded corners, no background box. */
+.step4-hero{background:transparent!important;border:none!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;padding:0!important}
+.step5-carousel{position:relative;overflow:hidden;border:none!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding:0!important;margin:0!important}
+.step5-slide img{width:100%;height:300px;object-fit:cover;display:block;border:none!important;border-radius:0!important;box-shadow:none!important;outline:none!important;padding:0!important;margin:0!important}
+.step5-slidecap{background:none!important;box-shadow:none!important;border:none!important;text-shadow:0 1px 6px rgba(0,0,0,.85),0 0 3px rgba(0,0,0,.6)}
+.step5-slidecap strong,.step5-slidecap span{text-shadow:0 1px 6px rgba(0,0,0,.85)}
+@media(max-width:767px){
+.step4-hero{max-height:none!important;padding:0!important}
+.step5-carousel{height:190px}
+.step5-slide img{height:190px}
+}
+/* Edited product pages links, right under the carousel */
+.step5-edited{padding:1rem 0 .5rem}
+.step5-edited h2{font-size:1.25rem;margin-bottom:.25rem}
+.step5-edited .step5-edited-btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.7rem}
+.step5-edited .step5-edited-btns a{flex:1 1 45%;text-align:center;padding:.9rem .6rem;border-radius:.6rem;background:#fd7e14;color:#fff;text-decoration:none;font-weight:700;line-height:1.3}
+.step5-edited .step5-edited-btns a span{display:block;font-weight:400;font-size:.85rem;opacity:.95}
+@media(min-width:768px){.step5-edited .step5-edited-btns a{flex:1 1 22%}}
+</style>
+<!-- STEP5 FIX END -->
+<!-- STEP7 START -->
+<style>
+.step7-frame{background:#fff;border:1px solid #e9ecef;border-radius:1rem;box-shadow:0 4px 18px rgba(25,26,31,.08)}
+.step7-main{width:100%;height:420px;object-fit:cover;border-radius:.75rem;display:block}
+.step7-thumb{width:84px;height:84px;object-fit:cover;border-radius:.5rem;border:2px solid #e9ecef;cursor:pointer}
+.step7-thumb.active{border-color:#fd7e14}
+.step4-hthumb{width:84px;height:84px;object-fit:cover;border-radius:.5rem;border:2px solid #e9ecef;cursor:pointer}
+.step4-hthumb.active{border-color:#fd7e14}
+.step7-config{background:#fff;border:1px solid #e9ecef;border-radius:1rem;box-shadow:0 4px 18px rgba(25,26,31,.08)}
+.step7-config h3{color:#191a1f}
+.step7-btn{background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step7-btn:hover{background:#e56a00;color:#fff}
+.step5-btn{background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step5-btn:hover{background:#e56a00;color:#fff}
+.step5-tier tr.active{background:#fff4e8}
+.step5-sizebtn.active,.step5-penbtn.active,.step4-sizebtn.active,.step6-optbtn.active{background:#fd7e14;color:#fff;border-color:#fd7e14}
+.step4-qtybtn{width:38px;height:38px;border-radius:50%}
+#step5Unit{font-size:20px;font-weight:700}
+#step5Total{font-size:19px;font-weight:700}
+#step4HoodUnit{font-size:20px;font-weight:700}
+#step4HoodTotal{font-size:19px;font-weight:700}
+h1{font-size:22px!important}
+.step7-relcard{border:1px solid #e9ecef;border-radius:.75rem;overflow:hidden;background:#fff;height:100%}
+.step7-relcard:hover{border-color:#fd7e14;box-shadow:0 4px 14px rgba(253,126,20,.18)}
+.step7-relcard img{width:100%;height:170px;object-fit:cover;display:block}
+.step7-relname{color:#191a1f;font-weight:600}
+.step7-floatcart{position:fixed;right:16px;bottom:16px;z-index:1500;border-radius:2rem;box-shadow:0 4px 14px rgba(0,0,0,.25);background:#fd7e14;border-color:#fd7e14;color:#fff}
+.step7-floatcart:hover{background:#e56a00;color:#fff}
+.step7-steps span{display:inline-block;background:#fff4e8;color:#191a1f;border:1px solid #ffe1bd;border-radius:2rem;padding:.2rem .7rem;margin:.15rem .2rem 0 0;font-size:.85rem}
+@media(max-width:767px){ h1{font-size:20px!important} .step7-main{height:260px!important} .step7-thumb,.step4-hthumb{width:56px;height:56px} .step7-relcard img{height:130px} }
+</style>
+<!-- STEP7 END -->
 </head>
 
 <body>
+
+<!-- STEP7: duplicate Step 4 top shop bar removed, original header kept -->
 
 
     <header class="navbar-light navbar-sticky header-static">
@@ -170,6 +298,22 @@ s0.parentNode.insertBefore(s1,s0);
         </nav>
         <!-- Logo Nav END -->
     </header>
+
+<!-- STEP4 ADDITIONS START -->
+<section class="pt-3 pb-2"><div class="container"><div class="row g-3">
+<div class="col-lg-3 d-none d-lg-block"><div class="step4-catmenu p-2"><strong class="d-block px-2 py-2">Shop by Category</strong><a href="#step4deals" data-step4cat="Apparel">Apparel</a><a href="#step4deals" data-step4cat="Marketing">Marketing</a><a href="#step4deals" data-step4cat="Packaging">Packaging</a><a href="#step4deals" data-step4cat="Large Format">Large Format</a><a href="#step4deals" data-step4cat="Office">Office</a><a href="#step4deals" data-step4cat="Events">Events</a><a href="#step4deals" data-step4cat="Gifts">Gifts</a><a href="#step4deals" data-step4cat="All">All products</a></div></div>
+<div class="col-lg-9"><div class="step4-hero p-3 p-md-4"><div class="row g-3 align-items-center"><div class="col-md-6"><p class="mb-1 text-muted small">Yumarib Prints, Shomolu, Lagos</p><h2 class="h3">Print it. Brand it. Deliver it nationwide.</h2><p class="mb-3">Custom t-shirts, business cards, banners, packaging and gifts, printed with a free digital proof first.</p><p class="mb-3 step4-hero-badges"><span class="badge bg-light text-dark border me-1">Rated 4.9 out of 5</span><span class="badge bg-light text-dark border">Free digital proof</span></p><a class="btn btn-primary me-2" href="#step4deals">Shop Best Sellers</a><a class="btn btn-outline-secondary" href="#step4quote">Instant Quote</a></div><div class="col-md-6"><!-- STEP5 ADDITIONS START -->
+<div class="step5-carousel" id="step5Carousel"><div class="step5-slide active" data-step5slideidx="0"><img src="assets/products/custom-tshirt-high-quality-t-shirt-printing-personalized-tshirt-print-in-lagos-nigeria.jpg" alt="Custom T-Shirts printing in Lagos"><div class="step5-slidecap"><strong>Custom T-Shirts</strong><span>Starting from NGN 6,500</span><a class="btn btn-sm step5-btn" href="t-shirts.html">Shop T-Shirts</a></div></div>
+<div class="step5-slide" data-step5slideidx="1"><img src="assets/products/custom-gift-boxes-print.jpg" alt="Gift Packaging Boxes printing in Lagos"><div class="step5-slidecap"><strong>Gift Packaging Boxes</strong><span>Starting from NGN 6,500</span><a class="btn btn-sm step5-btn" href="branded-box-printing-printing.html">Shop Gift Boxes</a></div></div>
+<div class="step5-slide" data-step5slideidx="2"><img src="assets/products/business-card-design-and-printing-in-lagos.jpg" alt="Business Cards printing in Lagos"><div class="step5-slidecap"><strong>Business Cards</strong><span>Starting from NGN 15,000</span><a class="btn btn-sm step5-btn" href="custom-business-cards.html">Shop Business Cards</a></div></div>
+<div class="step5-slide" data-step5slideidx="3"><img src="assets/products/roll-up-banner-print-custom-roll-up-retractable-banner-printing.jpg" alt="Roll-Up Banners printing in Lagos"><div class="step5-slidecap"><strong>Roll-Up Banners</strong><span>Starting from NGN 58,000</span><a class="btn btn-sm step5-btn" href="roll-up-banner-printing.html">Shop Banners</a></div></div>
+<div class="step5-slide" data-step5slideidx="4"><img src="assets/products/customized-paper-bag-high-quality-paper-bag-printing-in-lagos-nigeria.jpg" alt="Custom Paper Bags printing in Lagos"><div class="step5-slidecap"><strong>Custom Paper Bags</strong><span>Starting from NGN 1,500</span><a class="btn btn-sm step5-btn" href="paper-bag-printing.html">Shop Paper Bags</a></div></div><button type="button" class="step5-arrow step5-prev" data-step5arrow="-1" aria-label="Previous slide">&#8249;</button><button type="button" class="step5-arrow step5-next" data-step5arrow="1" aria-label="Next slide">&#8250;</button><div class="step5-dots"><button type="button" class="step5-dot active" data-step5dot="0" aria-label="Slide 1"></button><button type="button" class="step5-dot" data-step5dot="1" aria-label="Slide 2"></button><button type="button" class="step5-dot" data-step5dot="2" aria-label="Slide 3"></button><button type="button" class="step5-dot" data-step5dot="3" aria-label="Slide 4"></button><button type="button" class="step5-dot" data-step5dot="4" aria-label="Slide 5"></button></div></div>
+<!-- STEP5 ADDITIONS END --></div></div></div></div>
+</div></div></section>
+<!-- STEP4 ADDITIONS END -->
+<!-- STEP5 FIX START: Edited product pages, right under the carousel -->
+<section class="step5-edited"><div class="container"><h2>Edited product pages</h2><p class="mb-0">Tap a button to open the edited product details page. Each page has its own pictures, quantity tiers, live price, Add to Cart and Order on WhatsApp.</p><div class="step5-edited-btns"><a href="branded-hoodies-printing.html">Branded Hoodies<span>Starting from NGN 30,000</span></a><a href="custom-business-cards.html">Business Cards<span>Starting from NGN 15,000</span></a><a href="flyer-printing-printing.html">Flyers<span>Starting from NGN 25,000</span></a><a href="t-shirts.html">Custom Branded T-Shirt<span>Starting from NGN 6,500</span></a></div></div></section>
+<!-- STEP5 FIX END -->
     <!-- =======================
 Header END -->
 
@@ -197,7 +341,7 @@ Main hero START -->
 
                                         <!-- Image -->
                                         <div class="col-md-6 align-content-start float-md-start">
-                                            <img src="assets/products/Branding identity design and printing in lagos nigeria.png" alt="brand identity design and printing in lagos." title="brand identity in lagos nigeria" loading="lazy">
+                                            <img src="assets/products/business-card-design-and-printing-in-lagos.jpg" alt="Business cards printing in Lagos" title="Business cards printing in Lagos" loading="lazy">
                                         </div>
                                     </div>
                                 </div>
@@ -287,6 +431,20 @@ Main hero END -->
         <!-- Local SEO / Why Us END -->
 
         <!---filter starts-->
+
+<!-- STEP4 ADDITIONS START -->
+<section class="py-3" id="step4cats"><div class="container"><h2 class="h4 mb-3">Shop by Category</h2><div class="d-flex flex-wrap gap-3 justify-content-between">
+<a class="step4-tile text-center" href="#step4deals" data-step4cat="Apparel"><img src="assets/products/custom-tshirt-high-quality-t-shirt-printing-personalized-tshirt-print-in-lagos-nigeria.jpg" alt="Apparel printing in Lagos" loading="lazy"><span class="d-block mt-2 small fw-bold">Apparel</span></a>
+<a class="step4-tile text-center" href="#step4deals" data-step4cat="Marketing"><img src="assets/products/custom-gift-boxes-print.jpg" alt="Marketing printing in Lagos" loading="lazy"><span class="d-block mt-2 small fw-bold">Marketing</span></a>
+<a class="step4-tile text-center" href="#step4deals" data-step4cat="Packaging"><img src="assets/products/customized-paper-bag-high-quality-paper-bag-printing-in-lagos-nigeria.jpg" alt="Packaging printing in Lagos" loading="lazy"><span class="d-block mt-2 small fw-bold">Packaging</span></a>
+<a class="step4-tile text-center" href="#step4deals" data-step4cat="Large Format"><img src="assets/products/custom-glass-signage-office-wall-glass-signage-printing-in-lagos-nigeria.jpg" alt="Large Format printing in Lagos" loading="lazy"><span class="d-block mt-2 small fw-bold">Large Format</span></a>
+<a class="step4-tile text-center" href="#step4deals" data-step4cat="Office"><img src="assets/products/wall-calendar-print-high-quality-wall-calendar-design-and-print.jpg" alt="Office printing in Lagos" loading="lazy"><span class="d-block mt-2 small fw-bold">Office</span></a>
+<a class="step4-tile text-center" href="#step4deals" data-step4cat="Events"><img src="assets/products/custom-wedding-invitation-card-design-and-printing-wedding-invites-in-lagos-nigeria.jpg" alt="Events printing in Lagos" loading="lazy"><span class="d-block mt-2 small fw-bold">Events</span></a>
+<a class="step4-tile text-center" href="#step4deals" data-step4cat="Gifts"><img src="assets/products/customized-birthday-throw-pillow-printing-high-quality-throw-pillow.jpg" alt="Gifts printing in Lagos" loading="lazy"><span class="d-block mt-2 small fw-bold">Gifts</span></a>
+</div></div></section>
+<section class="py-3" id="step4deals"><div class="container"><div class="step4-deals p-3 p-md-4"><div class="d-flex flex-wrap justify-content-between align-items-center gap-2"><div><h2 class="h4 mb-1">Popular Deals and Best Sellers</h2><p class="text-muted mb-0" id="step4Count">Showing 44 of 44 products</p></div><div class="d-flex gap-2"><input id="step4GridSearch" class="form-control" style="max-width:240px" type="search" placeholder="Search these products"><select id="step4Sort" class="form-select" style="max-width:200px"><option value="featured">Sort: Featured</option><option value="name">Name A to Z</option><option value="low">Price low to high</option><option value="high">Price high to low</option></select></div></div><p class="text-muted small mt-2 mb-0">Prices are Starting at prices. Bulk prices drop as quantity grows. Tap a category above to filter.</p></div></div></section>
+<section class="py-3" id="step4quote"><div class="container"><div class="card p-3 p-md-4"><h2 class="h4">Instant Quote</h2><p class="text-muted">Pick a product and a quantity. The total is an estimation. Delivery is separate.</p><div class="row g-2"><div class="col-md-5"><label class="form-label" for="step4QuoteProduct">Product</label><select id="step4QuoteProduct" class="form-select"></select></div><div class="col-md-3"><label class="form-label" for="step4QuoteQty">Quantity</label><div class="input-group"><button class="btn btn-outline-secondary step4-qtybtn" type="button" id="step4QtyMinus">-</button><input id="step4QuoteQty" class="form-control text-center" type="number" value="10" min="1"><button class="btn btn-outline-secondary step4-qtybtn" type="button" id="step4QtyPlus">+</button></div></div><div class="col-md-4" id="step4SizeWrap" style="display:none"><label class="form-label" for="step4QuoteSize">Size</label><select id="step4QuoteSize" class="form-select"><option>Medium</option><option>Large</option><option>XL</option><option>XXL</option><option>XXXL</option></select></div><div class="col-md-4" id="step4PenWrap" style="display:none"><label class="form-label" for="step4QuotePen">Pen type</label><select id="step4QuotePen" class="form-select"><option value="600">Plastic pen NGN 600</option><option value="1400">Metallic pen NGN 1,400</option></select></div></div><p class="mt-3 mb-1">Unit price: <strong id="step4QuoteUnit">NGN 0</strong> <span class="text-muted" id="step4QuoteTier"></span></p><p class="mb-2">Total: <strong id="step4QuoteTotal">NGN 0</strong></p><a class="btn btn-primary" id="step4QuoteWhats" href="https://wa.me/2349133654044">Send this quote on WhatsApp</a></div></div></section>
+<!-- STEP4 ADDITIONS END -->
 <section class="pt-4 pb-3">
             <div class="container">
                 <div class="row">
@@ -2073,6 +2231,11 @@ Main content START -->
         <!-- =======================
 Best selling product END -->
 
+
+<!-- STEP4 ADDITIONS START -->
+<section class="py-4"><div class="container"><h2 class="h4 mb-3">How it works</h2><div class="row g-3"><div class="col-md-4"><div class="card h-100 p-3"><strong>1. Choose a product</strong><p class="mb-0 text-muted">Pick a product, a size where it applies, and a quantity.</p></div></div><div class="col-md-4"><div class="card h-100 p-3"><strong>2. Send your logo</strong><p class="mb-0 text-muted">Send your logo or idea on WhatsApp. We send a free digital proof first.</p></div></div><div class="col-md-4"><div class="card h-100 p-3"><strong>3. Approve and receive</strong><p class="mb-0 text-muted">Approve the proof, we print, and delivery runs in Lagos or nationwide.</p></div></div></div></div></section>
+<section class="py-4 bg-light"><div class="container"><h2 class="h4 mb-3">Why Yumarib Prints</h2><div class="row g-3"><div class="col-md-3"><div class="card h-100 p-3"><strong>Free digital proof</strong><p class="mb-0 text-muted">See it before we print it.</p></div></div><div class="col-md-3"><div class="card h-100 p-3"><strong>Fast in Lagos</strong><p class="mb-0 text-muted">Standard orders take 3 to 5 working days in Lagos. Rush is available on request.</p></div></div><div class="col-md-3"><div class="card h-100 p-3"><strong>Nationwide delivery</strong><p class="mb-0 text-muted">Delivery outside Lagos typically takes 5 to 7 working days.</p></div></div><div class="col-md-3"><div class="card h-100 p-3"><strong>Rated 4.9 out of 5</strong><p class="mb-0 text-muted">Visit us at 34, Oguntolu Street, Shomolu, Lagos, or call +234 913 365 4044.</p></div></div></div></div></section>
+<!-- STEP4 ADDITIONS END -->
         <!-- Homepage FAQ START -->
         <section class="py-5 bg-light" id="faq">
             <div class="container">
@@ -2108,7 +2271,8 @@ Best selling product END -->
     <!-- **************** MAIN CONTENT END **************** -->
 <!-- =======================
 Footer START -->
-    <footer class="bg-dark pt-5">
+    <!-- STEP7: duplicate Step 5 footer removed, original footer kept -->
+<footer class="bg-dark pt-5">
         <div class="container">
             <!-- About and Newsletter START -->
             <div class="row pt-3 pb-4">
@@ -2475,6 +2639,140 @@ JS libraries, plugins and custom scripts -->
 
 
 
+
+<!-- STEP4 ADDITIONS START -->
+<script>
+(function(){
+var QUOTE = [{"name": "Custom Branded T-Shirt", "url": "t-shirts.html", "unit": 6500, "tiers": [["1 - 49 pcs", 6500], ["50 - 99 pcs", 5700], ["100 - 199 pcs", 4700], ["200 - 499 pcs", 3900], ["500 - 999 pcs", 3100], ["1,000+ pcs", 2600]], "apparel": true, "pen": false, "img": "assets/products/custom-tshirt-high-quality-t-shirt-printing-personalized-tshirt-print-in-lagos-nigeria.jpg"}, {"name": "Custom Paper Bags", "url": "paper-bag-printing.html", "unit": 1500, "tiers": [["1 - 49 pcs", 1500], ["50 - 99 pcs", 1300], ["100 - 199 pcs", 1100], ["200 - 499 pcs", 900], ["500 - 999 pcs", 700], ["1,000+ pcs", 600]], "apparel": false, "pen": false, "img": "assets/products/customized-paper-bag-high-quality-paper-bag-printing-in-lagos-nigeria.jpg"}, {"name": "Gift Packaging Boxes", "url": "branded-box-printing-printing.html", "unit": 6500, "tiers": [["1 - 49 pcs", 6500], ["50 - 99 pcs", 5700], ["100 - 199 pcs", 4700], ["200 - 499 pcs", 3900], ["500 - 999 pcs", 3100], ["1,000+ pcs", 2600]], "apparel": false, "pen": false, "img": "assets/products/custom-gift-boxes-print.jpg"}, {"name": "Custom Business Cards", "url": "custom-business-cards.html", "unit": 15000, "tiers": [["1 - 49 pcs", 15000], ["50 - 99 pcs", 13200], ["100 - 199 pcs", 10800], ["200 - 499 pcs", 9000], ["500 - 999 pcs", 7200], ["1,000+ pcs", 6000]], "apparel": false, "pen": false, "img": "assets/products/business-card-design-and-printing-in-lagos.jpg"}, {"name": "Custom Polybag Nylon", "url": "nylon-shopping-bag-print-printing.html", "unit": 28000, "tiers": [["1 - 49 pcs", 28000], ["50 - 99 pcs", 24650], ["100 - 199 pcs", 20150], ["200 - 499 pcs", 16800], ["500 - 999 pcs", 13450], ["1,000+ pcs", 11200]], "apparel": false, "pen": false, "img": "assets/products/custom-poly-bag-nylon-printing-in-lagos-plastic-bag-printing-in-lagos.jpg"}, {"name": "Branded Face Cap", "url": "custom-face-cap.html", "unit": 4500, "tiers": [["1 - 49 pcs", 4500], ["50 - 99 pcs", 3950], ["100 - 199 pcs", 3250], ["200 - 499 pcs", 2700], ["500 - 999 pcs", 2150], ["1,000+ pcs", 1800]], "apparel": true, "pen": false, "img": "assets/products/high-quality-face-cap-custom-face-cap-print-in-lagos-nigeria.jpg"}, {"name": "Courier Nylon Bag", "url": "courier-shopping-bag-print-printing.html", "unit": 8350, "tiers": [["1 - 49 pcs", 8350], ["50 - 99 pcs", 7350], ["100 - 199 pcs", 6000], ["200 - 499 pcs", 5000], ["500 - 999 pcs", 4000], ["1,000+ pcs", 3350]], "apparel": false, "pen": false, "img": "assets/products/courier-mailer-bag.jpg"}, {"name": "Custom Wall Calendar", "url": "wall-calendar-printing.html", "unit": 4050, "tiers": [["1 - 49 pcs", 4050], ["50 - 99 pcs", 3550], ["100 - 199 pcs", 2900], ["200 - 499 pcs", 2450], ["500 - 999 pcs", 1950], ["1,000+ pcs", 1600]], "apparel": false, "pen": false, "img": "assets/products/wall-calendar-print-high-quality-wall-calendar-design-and-print.jpg"}, {"name": "Bi-fold Brochure", "url": "bifold-product-printing.html", "unit": 600, "tiers": [["1 - 49 pcs", 600], ["50 - 99 pcs", 550], ["100 - 199 pcs", 450], ["200 - 499 pcs", 350], ["500 - 999 pcs", 300], ["1,000+ pcs", 250]], "apparel": false, "pen": false, "img": "assets/products/bi-fold-brochure-design-and-printing-in-lagos.jpg"}, {"name": "Customized Throw Pillow", "url": "throw-pillow-printing.html", "unit": 15000, "tiers": [["1 - 49 pcs", 15000], ["50 - 99 pcs", 13200], ["100 - 199 pcs", 10800], ["200 - 499 pcs", 9000], ["500 - 999 pcs", 7200], ["1,000+ pcs", 6000]], "apparel": false, "pen": false, "img": "assets/products/customized-birthday-throw-pillow-printing-high-quality-throw-pillow.jpg"}, {"name": "Promotional Flyers", "url": "flyer-printing-printing.html", "unit": 25000, "tiers": [["1 - 49 pcs", 25000], ["50 - 99 pcs", 22000], ["100 - 199 pcs", 18000], ["200 - 499 pcs", 15000], ["500 - 999 pcs", 12000], ["1,000+ pcs", 10000]], "apparel": false, "pen": false, "img": "assets/products/custom-flyer-print-business-flyers-event-flyer-print.jpg"}, {"name": "Custom Branded Pens", "url": "custom-pen.html", "unit": 600, "tiers": [["1 - 49 pcs", 600], ["50 - 99 pcs", 550], ["100 - 199 pcs", 450], ["200 - 499 pcs", 350], ["500 - 999 pcs", 300], ["1,000+ pcs", 250]], "apparel": false, "pen": true, "img": "assets/products/customized-pen-plastic-pen-office-pen-print-in-lagos-nigeria.jpg"}, {"name": "Custom Company Profile", "url": "brochure-company-profile-printing-printing.html", "unit": 3500, "tiers": [["1 - 49 pcs", 3500], ["50 - 99 pcs", 3100], ["100 - 199 pcs", 2500], ["200 - 499 pcs", 2100], ["500 - 999 pcs", 1700], ["1,000+ pcs", 1400]], "apparel": false, "pen": false, "img": "assets/products/custom-company-profile-business-brochure-company-profile-printing-in-lagos-nigeria.jpg"}, {"name": "Custom Glass Signage", "url": "custom-office-wall-branding-printing.html", "unit": 155000, "tiers": [["1 - 49 pcs", 155000], ["50 - 99 pcs", 136400], ["100 - 199 pcs", 111600], ["200 - 499 pcs", 93000], ["500 - 999 pcs", 74400], ["1,000+ pcs", 62000]], "apparel": false, "pen": false, "img": "assets/products/custom-glass-signage-office-wall-glass-signage-printing-in-lagos-nigeria.jpg"}, {"name": "Custom Singlet Nylon Bags", "url": "nylon-shopping-bag-print-printing.html", "unit": 28000, "tiers": [["1 - 49 pcs", 28000], ["50 - 99 pcs", 24650], ["100 - 199 pcs", 20150], ["200 - 499 pcs", 16800], ["500 - 999 pcs", 13450], ["1,000+ pcs", 11200]], "apparel": false, "pen": false, "img": "assets/products/custom-singlet-nylon-bags-supermarket-nylon-bag-printing.jpg"}, {"name": "Custom Vehicle Branding", "url": "vehicle-branding-printing.html", "unit": 230600, "tiers": [["1 - 49 pcs", 230600], ["50 - 99 pcs", 202900], ["100 - 199 pcs", 166000], ["200 - 499 pcs", 138350], ["500 - 999 pcs", 110700], ["1,000+ pcs", 92250]], "apparel": false, "pen": false, "img": "assets/products/vehicle-car-branding-bus-branding-truck-branding-in-lagos-nigeria.jpg"}, {"name": "Custom Polo T-shirt", "url": "custom-polo-tshirt.html", "unit": 8500, "tiers": [["1 - 49 pcs", 8500], ["50 - 99 pcs", 7500], ["100 - 199 pcs", 6100], ["200 - 499 pcs", 5100], ["500 - 999 pcs", 4100], ["1,000+ pcs", 3400]], "apparel": true, "pen": false, "img": "assets/products/custom-branded-polo-tshirt-print-high-quality-polo-t-shirt-printing.jpg"}, {"name": "Exhibition Gazebo Tent", "url": "custom-gazebo-canopy-tent-printing-printing.html", "unit": 350000, "tiers": [["1 - 49 pcs", 350000], ["50 - 99 pcs", 308000], ["100 - 199 pcs", 252000], ["200 - 499 pcs", 210000], ["500 - 999 pcs", 168000], ["1,000+ pcs", 140000]], "apparel": false, "pen": false, "img": "assets/products/custom-gazebo-canopy-tent-exhibition-gazebo-tent-canopy-tent-printing.jpg"}, {"name": "Promotional Counter Table", "url": "custom-promotional-counter-table-printing-printing.html", "unit": 158000, "tiers": [["1 - 49 pcs", 158000], ["50 - 99 pcs", 139050], ["100 - 199 pcs", 113750], ["200 - 499 pcs", 94800], ["500 - 999 pcs", 75850], ["1,000+ pcs", 63200]], "apparel": false, "pen": false, "img": "assets/products/custom-promotional-counter-table-printing.jpg"}, {"name": "Customized Keyholder", "url": "branded-keyholder-printing.html", "unit": 2500, "tiers": [["1 - 49 pcs", 2500], ["50 - 99 pcs", 2200], ["100 - 199 pcs", 1800], ["200 - 499 pcs", 1500], ["500 - 999 pcs", 1200], ["1,000+ pcs", 1000]], "apparel": false, "pen": false, "img": "assets/products/custom-keyholder-high-quality-branded-keyholder-printing-in-lagos-nigeria.jpg"}, {"name": "Lanyard (ID Card Rope)", "url": "custom-lanyard.html", "unit": 1800, "tiers": [["1 - 49 pcs", 1800], ["50 - 99 pcs", 1600], ["100 - 199 pcs", 1300], ["200 - 499 pcs", 1100], ["500 - 999 pcs", 850], ["1,000+ pcs", 700]], "apparel": false, "pen": false, "img": "assets/products/customized-lanyard-branded-lanyard-id-card-rope-lanyard-print.jpg"}, {"name": "Funeral Paper Bag", "url": "paper-bag-printing.html", "unit": 1500, "tiers": [["1 - 49 pcs", 1500], ["50 - 99 pcs", 1300], ["100 - 199 pcs", 1100], ["200 - 499 pcs", 900], ["500 - 999 pcs", 700], ["1,000+ pcs", 600]], "apparel": false, "pen": false, "img": "assets/products/custom-funeral-paper-bag-high-quality-burial-funeral-paper-bag-print-in-lagos-nigeria.jpg"}, {"name": "Corporate Button-Down T-shirt", "url": "button-down-polo-tshirt-printing-printing.html", "unit": 18000, "tiers": [["1 - 49 pcs", 18000], ["50 - 99 pcs", 15850], ["100 - 199 pcs", 12950], ["200 - 499 pcs", 10800], ["500 - 999 pcs", 8650], ["1,000+ pcs", 7200]], "apparel": true, "pen": false, "img": "assets/products/custom-button-up-tshirt-corporate-button-down-tshirt-print-in-lagos-nigeria.jpg"}, {"name": "Wedding Invitation Card", "url": "wedding-invitation-card-printing-printing.html", "unit": 1200, "tiers": [["1 - 49 pcs", 1200], ["50 - 99 pcs", 1050], ["100 - 199 pcs", 850], ["200 - 499 pcs", 700], ["500 - 999 pcs", 600], ["1,000+ pcs", 500]], "apparel": false, "pen": false, "img": "assets/products/custom-wedding-invitation-card-design-and-printing-wedding-invites-in-lagos-nigeria.jpg"}, {"name": "Indoor Circle Led Signage", "url": "logo-neon-signage-printing.html", "unit": 35000, "tiers": [["1 - 49 pcs", 35000], ["50 - 99 pcs", 30800], ["100 - 199 pcs", 25200], ["200 - 499 pcs", 21000], ["500 - 999 pcs", 16800], ["1,000+ pcs", 14000]], "apparel": false, "pen": false, "img": "assets/products/custom-circle-led-signage-indoor-signage-with-light.jpg"}, {"name": "Custom Roll Up Banner", "url": "roll-up-banner-printing.html", "unit": 58000, "tiers": [["1 - 49 pcs", 58000], ["50 - 99 pcs", 51050], ["100 - 199 pcs", 41750], ["200 - 499 pcs", 34800], ["500 - 999 pcs", 27850], ["1,000+ pcs", 23200]], "apparel": false, "pen": false, "img": "assets/products/roll-up-banner-print-custom-roll-up-retractable-banner-printing.jpg"}, {"name": "File Folder Jacket", "url": "office-file-folder-print-printing.html", "unit": 3000, "tiers": [["1 - 49 pcs", 3000], ["50 - 99 pcs", 2650], ["100 - 199 pcs", 2150], ["200 - 499 pcs", 1800], ["500 - 999 pcs", 1450], ["1,000+ pcs", 1200]], "apparel": false, "pen": false, "img": "assets/products/ustom-file-folder-jacket-print-in-lagos.jpg"}, {"name": "Custom Snapback Cap", "url": "snapback-cap-printing.html", "unit": 7000, "tiers": [["1 - 49 pcs", 7000], ["50 - 99 pcs", 6150], ["100 - 199 pcs", 5050], ["200 - 499 pcs", 4200], ["500 - 999 pcs", 3350], ["1,000+ pcs", 2800]], "apparel": true, "pen": false, "img": "assets/products/custom-snapback-face-cap-printing-in-lagos-nigeria.jpg"}, {"name": "Funeral Brochure", "url": "funeral-program-print-printing.html", "unit": 3500, "tiers": [["1 - 49 pcs", 3500], ["50 - 99 pcs", 3100], ["100 - 199 pcs", 2500], ["200 - 499 pcs", 2100], ["500 - 999 pcs", 1700], ["1,000+ pcs", 1400]], "apparel": false, "pen": false, "img": "assets/products/custom-funeral-brochure-high-quality-burial-program-printing-in-lagos-nigeria.jpg"}, {"name": "Clothing Hang tags", "url": "custom-clothing-hang-tag-label-cards-printing.html", "unit": 18000, "tiers": [["1 - 49 pcs", 18000], ["50 - 99 pcs", 15850], ["100 - 199 pcs", 12950], ["200 - 499 pcs", 10800], ["500 - 999 pcs", 8650], ["1,000+ pcs", 7200]], "apparel": false, "pen": false, "img": "assets/products/custom-clothing-hang-tags-card-printing-clothing-tags.jpg"}, {"name": "Branded Mugs", "url": "mugs-printing.html", "unit": 4000, "tiers": [["1 - 49 pcs", 4000], ["50 - 99 pcs", 3500], ["100 - 199 pcs", 2900], ["200 - 499 pcs", 2400], ["500 - 999 pcs", 1900], ["1,000+ pcs", 1600]], "apparel": false, "pen": false, "img": "assets/products/custom-branded-mug-high-quality-personalized-mugs.jpg"}, {"name": "Journal Notebook", "url": "notepad-jotter-printing-printing.html", "unit": 5500, "tiers": [["1 - 49 pcs", 5500], ["50 - 99 pcs", 4850], ["100 - 199 pcs", 3950], ["200 - 499 pcs", 3300], ["500 - 999 pcs", 2650], ["1,000+ pcs", 2200]], "apparel": false, "pen": false, "img": "assets/products/custom-journal-notebooks-personalized-leather-cover-journal-notebook-print.jpg"}, {"name": "Branded Paper Coffee Cup", "url": "branded-paper-coffee-cup-printing.html", "unit": 400, "tiers": [["1 - 49 pcs", 400], ["50 - 99 pcs", 350], ["100 - 199 pcs", 300], ["200 - 499 pcs", 250], ["500 - 999 pcs", 200], ["1,000+ pcs", 150]], "apparel": false, "pen": false, "img": "assets/products/Branded-Paper-Coffee Cup-near-me.jpg"}, {"name": "Custom Bottle Shape Umbrella", "url": "bottle-shaped-umbrella-printing.html", "unit": 7000, "tiers": [["1 - 49 pcs", 7000], ["50 - 99 pcs", 6150], ["100 - 199 pcs", 5050], ["200 - 499 pcs", 4200], ["500 - 999 pcs", 3350], ["1,000+ pcs", 2800]], "apparel": false, "pen": false, "img": "assets/products/custom-bottle-shaped-umbrella-high-quality-bottle-shaped-umbrella-print.jpg"}, {"name": "Custom Pizza Box", "url": "custom-pizza-box-printing.html", "unit": 2500, "tiers": [["1 - 49 pcs", 2500], ["50 - 99 pcs", 2200], ["100 - 199 pcs", 1800], ["200 - 499 pcs", 1500], ["500 - 999 pcs", 1200], ["1,000+ pcs", 1000]], "apparel": false, "pen": false, "img": "assets/products/custom-pizza-box-high-quality-pizza-box-printing-in-lagos-nigeria.jpg"}, {"name": "Custom Mirror Lid Mug", "url": "custom-mirror-lid-mug-printing.html", "unit": 5500, "tiers": [["1 - 49 pcs", 5500], ["50 - 99 pcs", 4850], ["100 - 199 pcs", 3950], ["200 - 499 pcs", 3300], ["500 - 999 pcs", 2650], ["1,000+ pcs", 2200]], "apparel": false, "pen": false, "img": "assets/products/custom-mirror-lid-mug-branded-mirror-mug-printing.jpg"}, {"name": "Custom Wedding Access Card", "url": "custom-wedding-access-card-printing.html", "unit": 350, "tiers": [["1 - 49 pcs", 350], ["50 - 99 pcs", 300], ["100 - 199 pcs", 250], ["200 - 499 pcs", 200], ["500 - 999 pcs", 150], ["1,000+ pcs", 100]], "apparel": false, "pen": false, "img": "assets/products/wedding-access-card-marriage-access-card-print.jpg"}, {"name": "Logo Neon Signage", "url": "logo-neon-signage-printing.html", "unit": 35000, "tiers": [["1 - 49 pcs", 35000], ["50 - 99 pcs", 30800], ["100 - 199 pcs", 25200], ["200 - 499 pcs", 21000], ["500 - 999 pcs", 16800], ["1,000+ pcs", 14000]], "apparel": false, "pen": false, "img": "assets/products/custom-neon-signage-indoor-neon-sign-in-lagos.jpg"}, {"name": "Plastic Event Handtag", "url": "plastic-event-handtag-printing.html", "unit": 150, "tiers": [["1 - 49 pcs", 150], ["50 - 99 pcs", 100], ["100 - 199 pcs", 50], ["200 - 499 pcs", 50], ["500 - 999 pcs", 50], ["1,000+ pcs", 50]], "apparel": false, "pen": false, "img": "assets/products/custom-plastic-event-handtag-high-quality-event-handtag.jpg"}, {"name": "Custom USB Flashdrive", "url": "custom-flash-drive-printing.html", "unit": 6350, "tiers": [["1 - 49 pcs", 6350], ["50 - 99 pcs", 5600], ["100 - 199 pcs", 4550], ["200 - 499 pcs", 3800], ["500 - 999 pcs", 3050], ["1,000+ pcs", 2550]], "apparel": false, "pen": false, "img": "assets/products/customized-USB-flashdrive-branded-flashdrive-printing-in-lagos.jpg"}, {"name": "Tyvek Paper Handtag", "url": "tyvek-paper-handtag-printing.html", "unit": 300, "tiers": [["1 - 49 pcs", 300], ["50 - 99 pcs", 250], ["100 - 199 pcs", 200], ["200 - 499 pcs", 150], ["500 - 999 pcs", 100], ["1,000+ pcs", 50]], "apparel": false, "pen": false, "img": "assets/products/custom-event-paper-wristband-paper-handtag-for-event.jpg"}, {"name": "Custom Umbrella Print", "url": "custom-umbrella-printing.html", "unit": 6800, "tiers": [["1 - 49 pcs", 6800], ["50 - 99 pcs", 6000], ["100 - 199 pcs", 4900], ["200 - 499 pcs", 4100], ["500 - 999 pcs", 3250], ["1,000+ pcs", 2700]], "apparel": false, "pen": false, "img": "assets/products/customized-umbrella-branded-umbrella-print-top-quality-umbrella-in-lagos-nigeria.jpg"}, {"name": "Custom Table Calendar", "url": "table-calendar-printing.html", "unit": 3500, "tiers": [["1 - 49 pcs", 3500], ["50 - 99 pcs", 3100], ["100 - 199 pcs", 2500], ["200 - 499 pcs", 2100], ["500 - 999 pcs", 1700], ["1,000+ pcs", 1400]], "apparel": false, "pen": false, "img": "assets/products/custom-desk-calendar-print.jpg"}, {"name": "Custom Sticker Label", "url": "sticker-label-printing.html", "unit": 15000, "tiers": [["1 - 49 pcs", 15000], ["50 - 99 pcs", 13200], ["100 - 199 pcs", 10800], ["200 - 499 pcs", 9000], ["500 - 999 pcs", 7200], ["1,000+ pcs", 6000]], "apparel": false, "pen": false, "img": "assets/products/high-quality-sticker-label-print-in-lagos-nigeria.jpg"}, {"name": "Branded Hoodies", "url": "branded-hoodies-printing.html", "unit": 30000, "tiers": [["1 - 49 pcs", 30000], ["50 - 99 pcs", 26400], ["100 - 199 pcs", 21600], ["200 - 499 pcs", 18000], ["500 - 999 pcs", 14400], ["1,000+ pcs", 12000]], "apparel": true, "pen": false, "img": "assets/products/branded-hoodies-printing.jpeg"}];
+var BADGE = [{"url": "t-shirts.html", "save": 28}, {"url": "paper-bag-printing.html", "save": 27}, {"url": "branded-box-printing-printing.html", "save": 28}, {"url": "custom-business-cards.html", "save": 28}, {"url": "custom-face-cap.html", "save": 28}, {"url": "bifold-product-printing.html", "save": 25}, {"url": "throw-pillow-printing.html", "save": 28}, {"url": "flyer-printing-printing.html", "save": 28}, {"url": "custom-pen.html", "save": 25}, {"url": "brochure-company-profile-printing-printing.html", "save": 29}, {"url": "custom-office-wall-branding-printing.html", "save": 28}, {"url": "nylon-shopping-bag-print-printing.html", "save": 28}, {"url": "vehicle-branding-printing.html", "save": 28}, {"url": "custom-polo-tshirt.html", "save": 28}, {"url": "custom-gazebo-canopy-tent-printing-printing.html", "save": 28}, {"url": "custom-promotional-counter-table-printing-printing.html", "save": 28}, {"url": "branded-keyholder-printing.html", "save": 28}, {"url": "custom-lanyard.html", "save": 28}, {"url": "paper-bag-printing.html", "save": 27}, {"url": "button-down-polo-tshirt-printing-printing.html", "save": 28}, {"url": "wedding-invitation-card-printing-printing.html", "save": 29}, {"url": "logo-neon-signage-printing.html", "save": 28}, {"url": "roll-up-banner-printing.html", "save": 28}, {"url": "office-file-folder-print-printing.html", "save": 28}, {"url": "snapback-cap-printing.html", "save": 28}, {"url": "funeral-program-print-printing.html", "save": 29}, {"url": "custom-clothing-hang-tag-label-cards-printing.html", "save": 28}, {"url": "mugs-printing.html", "save": 28}, {"url": "notepad-jotter-printing-printing.html", "save": 28}, {"url": "branded-paper-coffee-cup-printing.html", "save": 25}, {"url": "bottle-shaped-umbrella-printing.html", "save": 28}, {"url": "custom-pizza-box-printing.html", "save": 28}, {"url": "custom-mirror-lid-mug-printing.html", "save": 28}, {"url": "custom-wedding-access-card-printing.html", "save": 29}, {"url": "logo-neon-signage-printing.html", "save": 28}, {"url": "custom-flash-drive-printing.html", "save": 28}, {"url": "tyvek-paper-handtag-printing.html", "save": 33}, {"url": "custom-umbrella-printing.html", "save": 28}, {"url": "table-calendar-printing.html", "save": 29}];
+var CAT = {"t-shirts.html": "Apparel", "paper-bag-printing.html": "Packaging", "branded-box-printing-printing.html": "Marketing", "custom-business-cards.html": "Marketing", "nylon-shopping-bag-print-printing.html": "Packaging", "custom-face-cap.html": "Apparel", "courier-shopping-bag-print-printing.html": "Packaging", "wall-calendar-printing.html": "Office", "bifold-product-printing.html": "Marketing", "throw-pillow-printing.html": "Gifts", "flyer-printing-printing.html": "Marketing", "custom-pen.html": "Office", "brochure-company-profile-printing-printing.html": "Marketing", "custom-office-wall-branding-printing.html": "Large Format", "vehicle-branding-printing.html": "Large Format", "custom-polo-tshirt.html": "Apparel", "custom-gazebo-canopy-tent-printing-printing.html": "Large Format", "custom-promotional-counter-table-printing-printing.html": "Large Format", "branded-keyholder-printing.html": "Office", "custom-lanyard.html": "Office", "button-down-polo-tshirt-printing-printing.html": "Apparel", "wedding-invitation-card-printing-printing.html": "Events", "logo-neon-signage-printing.html": "Large Format", "roll-up-banner-printing.html": "Marketing", "office-file-folder-print-printing.html": "Office", "snapback-cap-printing.html": "Apparel", "funeral-program-print-printing.html": "Events", "custom-clothing-hang-tag-label-cards-printing.html": "Marketing", "mugs-printing.html": "Gifts", "notepad-jotter-printing-printing.html": "Office", "branded-paper-coffee-cup-printing.html": "Gifts", "bottle-shaped-umbrella-printing.html": "Events", "custom-pizza-box-printing.html": "Packaging", "custom-mirror-lid-mug-printing.html": "Gifts", "custom-wedding-access-card-printing.html": "Events", "plastic-event-handtag-printing.html": "Events", "custom-flash-drive-printing.html": "Gifts", "tyvek-paper-handtag-printing.html": "Events", "custom-umbrella-printing.html": "Events", "table-calendar-printing.html": "Office", "sticker-label-printing.html": "Marketing"};
+var fmt = function(n){ return 'NGN ' + Number(n).toLocaleString('en-NG'); };
+var cart = [];
+try { cart = JSON.parse(localStorage.getItem('yumaribCart') || '[]'); } catch(e){ cart = []; }
+function saveCart(){ try { localStorage.setItem('yumaribCart', JSON.stringify(cart)); } catch(e){} renderCart(); }
+function cartTotal(){ return cart.reduce(function(s,i){ return s + i.price * i.qty; }, 0); }
+function renderCart(){
+  var c = document.getElementById('step4CartCount'); if(c) c.textContent = cart.reduce(function(s,i){ return s + i.qty; }, 0);
+  var box = document.getElementById('step4CartItems'); if(!box) return;
+  if(!cart.length){ box.innerHTML = '<p class="text-muted">Your cart is empty. Add a product to start.</p>'; }
+  else { box.innerHTML = cart.map(function(it,ix){ return '<div class="d-flex justify-content-between gap-2 py-2 border-bottom"><div><strong>'+it.name+'</strong><br><span class="text-muted small">'+fmt(it.price)+' each</span></div><div class="text-end"><button class="btn btn-sm btn-light border" data-step4dec="'+ix+'">-</button> '+it.qty+' <button class="btn btn-sm btn-light border" data-step4inc="'+ix+'">+</button><br><strong>'+fmt(it.price*it.qty)+'</strong></div></div>'; }).join(''); }
+  var t = document.getElementById('step4CartTotal'); if(t) t.textContent = fmt(cartTotal());
+  var w = document.getElementById('step4CartWhats');
+  if(w){ var msg = cart.length ? 'Hi Yumarib Prints! I want to order: ' + cart.map(function(i){ return i.qty + ' x ' + i.name + ' at ' + fmt(i.price); }).join(', ') + '. Total ' + fmt(cartTotal()) + '.' : 'Hi Yumarib Prints! I want to place an order.'; w.href = 'https://wa.me/2349133654044?text=' + encodeURIComponent(msg); }
+}
+function addToCart(name, price, url){ var f = cart.find(function(i){ return i.name === name && i.price === price; }); if(f) f.qty += 1; else cart.push({name:name, price:price, qty:1, url:url||''}); saveCart(); openDrawer(); }
+function openDrawer(){ var d=document.getElementById('step4Drawer'), o=document.getElementById('step4Overlay'); if(d) d.classList.add('open'); if(o) o.classList.add('open'); }
+function closeDrawer(){ var d=document.getElementById('step4Drawer'), o=document.getElementById('step4Overlay'); if(d) d.classList.remove('open'); if(o) o.classList.remove('open'); }
+document.addEventListener('click', function(e){
+  var b = e.target.closest('#step4CartBtn'); if(b){ openDrawer(); return; }
+  if(e.target.closest('#step4CartClose') || e.target.id === 'step4Overlay'){ closeDrawer(); return; }
+  var inc = e.target.closest('[data-step4inc]'); if(inc){ cart[+inc.getAttribute('data-step4inc')].qty += 1; saveCart(); return; }
+  var dec = e.target.closest('[data-step4dec]'); if(dec){ var it = cart[+dec.getAttribute('data-step4dec')]; it.qty -= 1; if(it.qty <= 0) cart.splice(+dec.getAttribute('data-step4dec'), 1); saveCart(); return; }
+  var add = e.target.closest('[data-step4add]'); if(add){ addToCart(add.getAttribute('data-step4add'), parseInt(add.getAttribute('data-step4price'), 10), add.getAttribute('data-step4url')); return; }
+  var sl = e.target.closest('[data-step4slide]'); if(sl){ showSlide(+sl.getAttribute('data-step4slide')); return; }
+  var cat = e.target.closest('[data-step4cat]'); if(cat){ filterCat(cat.getAttribute('data-step4cat')); return; }
+});
+var slides = [];
+var slideIx = 0;
+function showSlide(i){ var slides5=document.querySelectorAll('.step5-slide'); if(!slides5.length) return; var n=((i%slides5.length)+slides5.length)%slides5.length; slides5.forEach(function(s,ix){ s.classList.toggle('active', ix===n); }); document.querySelectorAll('.step5-dot').forEach(function(d,ix){ d.classList.toggle('active', ix===n); }); slideIx=n; }
+
+function tierFor(item, qty){ var t = item.tiers[0]; item.tiers.forEach(function(row){ var min = parseInt(row[0].split(' ')[0].replace(',',''), 10); if(qty >= min) t = row; }); if(item.pen){ var pen = document.getElementById('step4QuotePen'); if(pen && pen.value === '1400') return ['Metallic pen', 1400]; } return t; }
+function updateQuote(){
+  var sel = document.getElementById('step4QuoteProduct'); if(!sel) return;
+  var item = QUOTE[+sel.value]; var qty = Math.max(1, parseInt(document.getElementById('step4QuoteQty').value, 10) || 1);
+  var t = tierFor(item, qty);
+  document.getElementById('step4QuoteUnit').textContent = fmt(t[1]);
+  document.getElementById('step4QuoteTier').textContent = '(' + t[0] + ')';
+  document.getElementById('step4QuoteTotal').textContent = fmt(t[1] * qty);
+  document.getElementById('step4SizeWrap').style.display = item.apparel ? '' : 'none';
+  document.getElementById('step4PenWrap').style.display = item.pen ? '' : 'none';
+  var size = item.apparel ? (document.getElementById('step4QuoteSize').value + ', ') : '';
+  var msg = 'Hi Yumarib Prints! Quote please: ' + qty + ' x ' + item.name + ', ' + size + 'at ' + fmt(t[1]) + ' each, total ' + fmt(t[1] * qty) + ' (estimation, delivery separate).';
+  document.getElementById('step4QuoteWhats').href = 'https://wa.me/2349133654044?text=' + encodeURIComponent(msg);
+}
+function filterCat(cat){
+  var items = document.querySelectorAll('.filter-container .grid-item'); var n = 0;
+  items.forEach(function(it){
+    var link = it.querySelector('a[href]'); var url = link ? link.getAttribute('href') : '';
+    var show = (cat === 'All') || (CAT[url] === cat);
+    it.style.display = show ? '' : 'none'; if(show) n += 1;
+  });
+  var c = document.getElementById('step4Count'); if(c) c.textContent = 'Showing ' + n + ' of 44 products';
+  var d = document.getElementById('step4deals'); if(d) d.scrollIntoView({behavior:'smooth'});
+}
+function filterGrid(q){
+  var items = document.querySelectorAll('.filter-container .grid-item'); var n = 0;
+  items.forEach(function(it){ var t = (it.textContent || '').toLowerCase(); var show = !q || t.indexOf(q) !== -1; it.style.display = show ? '' : 'none'; if(show) n += 1; });
+  var c = document.getElementById('step4Count'); if(c) c.textContent = 'Showing ' + n + ' of 44 products';
+}
+function sortGrid(mode){
+  var cont = document.querySelector('.filter-container'); if(!cont) return;
+  var items = Array.prototype.slice.call(cont.querySelectorAll('.grid-item'));
+  function nameOf(it){ var a = it.querySelector('.card-title'); return a ? a.textContent.trim() : ''; }
+  function priceOf(it){ var m = (it.textContent || '').match(/(?:NGN|₦)\s*([\d,]+)/); return m ? parseInt(m[1].replace(/,/g,''), 10) : 0; }
+  if(mode === 'name') items.sort(function(a,b){ return nameOf(a).localeCompare(nameOf(b)); });
+  if(mode === 'low') items.sort(function(a,b){ return priceOf(a) - priceOf(b); });
+  if(mode === 'high') items.sort(function(a,b){ return priceOf(b) - priceOf(a); });
+  if(mode !== 'featured') items.forEach(function(it){ cont.appendChild(it); });
+}
+document.addEventListener('DOMContentLoaded', function(){
+  renderCart();
+  var sel = document.getElementById('step4QuoteProduct');
+  if(sel){ QUOTE.forEach(function(it, i){ var o = document.createElement('option'); o.value = i; o.textContent = it.name + ' from ' + fmt(it.unit); sel.appendChild(o); }); sel.value = QUOTE.findIndex(function(i){ return i.name === 'Branded Hoodies'; }); updateQuote(); sel.addEventListener('change', updateQuote); }
+  var q = document.getElementById('step4QuoteQty'); if(q) q.addEventListener('input', updateQuote);
+  var minus = document.getElementById('step4QtyMinus'); if(minus) minus.addEventListener('click', function(){ q.value = Math.max(1, (parseInt(q.value,10)||1) - 1); updateQuote(); });
+  var plus = document.getElementById('step4QtyPlus'); if(plus) plus.addEventListener('click', function(){ q.value = (parseInt(q.value,10)||1) + 1; updateQuote(); });
+  var sz = document.getElementById('step4QuoteSize'); if(sz) sz.addEventListener('change', updateQuote);
+  var pen = document.getElementById('step4QuotePen'); if(pen) pen.addEventListener('change', updateQuote);
+  var gs = document.getElementById('step4GridSearch'); if(gs) gs.addEventListener('input', function(){ filterGrid(this.value.trim().toLowerCase()); });
+  var so = document.getElementById('step4Sort'); if(so) so.addEventListener('change', function(){ sortGrid(this.value); });
+  var ts = document.getElementById('step4TopSearch'); if(ts) ts.addEventListener('input', function(){ var orig = document.getElementById('productSearch'); if(orig){ orig.value = this.value; orig.dispatchEvent(new Event('input', {bubbles:true})); } filterGrid(this.value.trim().toLowerCase()); });
+  var tb = document.getElementById('step4TopSearchBtn'); if(tb) tb.addEventListener('click', function(){ var d = document.getElementById('step4deals'); if(d) d.scrollIntoView({behavior:'smooth'}); });
+  // Add to Cart buttons and bulk save badges, from the price already shown on each card
+  var badgeByUrl = {}; BADGE.forEach(function(b){ badgeByUrl[b.url] = b.save; });
+  document.querySelectorAll('.filter-container .grid-item').forEach(function(it){
+    var link = it.querySelector('a[href]'); if(!link) return; var url = link.getAttribute('href');
+    var title = it.querySelector('.card-title'); var name = title ? title.textContent.trim() : 'Product';
+    var m = (it.textContent || '').match(/(?:NGN|₦)\s*([\d,]+)/); if(!m) return; var price = parseInt(m[1].replace(/,/g,''), 10);
+    if(badgeByUrl[url]){ var s = document.createElement('span'); s.className = 'step4-save'; s.textContent = 'Bulk save up to ' + badgeByUrl[url] + '% at 100 pcs'; var body = it.querySelector('.card-body'); if(body) body.insertBefore(s, body.firstChild); }
+    var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'btn btn-primary btn-sm w-100 mt-2 step4-addbtn'; btn.setAttribute('data-step4add', name); btn.setAttribute('data-step4price', price); btn.setAttribute('data-step4url', url); btn.textContent = 'Add to Cart';
+    var body2 = it.querySelector('.card-body'); if(body2) body2.appendChild(btn);
+  });
+});
+})();
+</script>
+<!-- STEP4 ADDITIONS END -->
+<!-- STEP5 ADDITIONS START -->
+<script>
+(function(){
+var cur=0, total=5, timer=null;
+function show(i){
+  cur=((i%total)+total)%total;
+  document.querySelectorAll('.step5-slide').forEach(function(s,ix){ s.classList.toggle('active', ix===cur); });
+  document.querySelectorAll('.step5-dot').forEach(function(d,ix){ d.classList.toggle('active', ix===cur); });
+}
+function start(){ stop(); timer=setInterval(function(){ show(cur+1); }, 5000); }
+function stop(){ if(timer) clearInterval(timer); }
+document.addEventListener('click', function(e){
+  var a=e.target.closest('[data-step5arrow]'); if(a){ show(cur+parseInt(a.getAttribute('data-step5arrow'),10)); start(); return; }
+  var d=e.target.closest('[data-step5dot]'); if(d){ show(parseInt(d.getAttribute('data-step5dot'),10)); start(); return; }
+});
+var car=document.getElementById('step5Carousel');
+if(car){
+  car.addEventListener('mouseenter', stop); car.addEventListener('mouseleave', start);
+  var sx=null;
+  car.addEventListener('touchstart', function(e){ sx=e.touches[0].clientX; }, {passive:true});
+  car.addEventListener('touchend', function(e){ if(sx===null) return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>40){ show(cur+(dx<0?1:-1)); start(); } sx=null; }, {passive:true});
+  start();
+}
+})();
+</script>
+<!-- STEP5 ADDITIONS END -->
+<!-- STEP7 START -->
+<div class="step4-overlay" id="step4Overlay"></div><aside class="step4-drawer" id="step4Drawer" aria-label="Shopping cart"><div class="d-flex justify-content-between align-items-center"><h3 class="h5 mb-0">Your Cart</h3><button class="btn btn-light" type="button" id="step4CartClose">Close</button></div><div id="step4CartItems" class="mt-3"></div><p class="mt-3 mb-1">Total: <strong id="step4CartTotal">NGN 0</strong></p><p class="text-muted small">Delivery is separate. Pay on WhatsApp checkout.</p><a class="btn btn-primary w-100" id="step4CartWhats" href="https://wa.me/2349133654044">Checkout on WhatsApp</a></aside>
+<!-- STEP4 ADDITIONS END -->
+<button class="btn btn-primary step7-floatcart" type="button" id="step4CartBtn">Cart (<span id="step4CartCount">0</span>)</button>
+<!-- STEP7 END -->
 </body>
 
 </html>
