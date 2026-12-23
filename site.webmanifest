@@ -1,0 +1,15 @@
+{
+  "name": "Yumarib Prints",
+  "short_name": "Yumarib Prints",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121316",
+  "theme_color": "#191a1f",
+  "icons": [
+    {
+      "src": "assets/logo&favicon/yumarib-favicon-logo.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}
