@@ -638,7 +638,7 @@ function update(){
     row.classList.toggle('y11-on',on);
   });
   var wa=document.getElementById('y11WaOrder');
-  wa.href=WA+'?text='+encodeURIComponent('Hi Yumarib Prints! I want to order Flyer Printing.\nQuantity: '+q+optText()+(sel.rush?'\nRush delivery on request':'')+'\nUnit price: '+fmt(u)+' per piece (minimum 100 pcs)'\nTotal: '+fmt(u*q)+'\nPlease send me a quote.');
+  wa.href=WA+'?text='+encodeURIComponent('Hi Yumarib Prints! I want to order Flyer Printing.\nQuantity: '+q+optText()+(sel.rush?'\nRush delivery on request':'')+'\nUnit price: '+fmt(u)+' per piece (minimum 100 pcs)'+'\nTotal: '+fmt(u*q)+'\nPlease send me a quote.');
 }
 document.querySelectorAll('.y11-tier').forEach(function(row){row.addEventListener('click',function(){qtyInput.value=row.getAttribute('data-min');update();});});
 document.querySelectorAll('#y11QtyMinus,#y11QtyPlus').forEach(function(b){b.addEventListener('click',function(){var v=curQty()+Number(b.getAttribute('data-dir'))*50;qtyInput.value=Math.max(100,v);update();});});
