@@ -79,3 +79,34 @@ html.y12-dark .y13-suggest .y13-all{color:var(--y13-orange)}
  .y11-header,.y11-mobilebar,.y13-top,.y13-wish,#tawkchat-container{display:none!important}
  body{background:#fff!important;color:#000!important}
 }
+/* Step 13.1 fix 2026-12-23: dark text invisible on white main (legacy Bootstrap
+   main background), hero pictures cut, arrows covering slide text. */
+html.y12-dark main{background:#121316!important;color:#f2f3f5}
+html.y12-dark .y11{background:#121316;color:#f2f3f5}
+html.y12-dark section,html.y12-dark .y11-sec{background:transparent}
+.y11 .y11-cta.dark{color:#fff!important;background:#191a1f}
+html.y12-dark .y11 .y11-cta.dark{color:#191a1f!important;background:#f2f3f5}
+.y11 .y11-tag,.y11 .y11-num{color:var(--y13-ink)!important;font-weight:800}
+.y11-cta{color:var(--y13-ink)!important}
+.y11-count{display:none!important}
+/* Pictures in full, never cut */
+.y11 .y11-slide img{width:100%!important;height:auto!important;max-height:430px;aspect-ratio:auto!important;object-fit:contain!important;background:#1e2026;border-radius:12px}
+.y11 .y11-card .y11-pimg img,.y11 .y11-pimg img{object-fit:contain!important;background:#1e2026}
+html:not(.y12-dark) .y11 .y11-slide img,html:not(.y12-dark) .y11 .y11-pimg img{background:#f7f8f9}
+.y13-recent-grid img{object-fit:contain;background:#1e2026}
+.step8-pimg{object-fit:contain!important;background:#1e2026}
+@media(max-width:640px){
+ .y11 .y11-slide img{max-height:320px!important}
+ .y11 .y11-stext{padding-left:46px;padding-right:46px}
+ .y11 .y11-arrow{width:40px;height:40px;min-width:40px;min-height:40px}
+}
+a.y11-cta,#y11CheckoutWa,#y11NewsForm button{color:var(--y13-ink)!important;font-weight:800}
+a.y11-cta.dark{color:#fff!important}
+html.y12-dark a.y11-cta.dark{color:#191a1f!important}
+.y11 .y11-pill.y11-on,.y11 .y11-chip.y11-on,.y11 .y11-catbtn.y11-on{background:var(--y13-orange)!important;color:var(--y13-ink)!important}
+.y11-addcart,.y11-madd,.btn-primary,.yumarib-theme-toggle{color:var(--y13-ink)!important;font-weight:800}
+.y11-waorder,.y11-mwa,.btn-success{color:#10251a!important;font-weight:800}
+.num,.pagination a,.pagination span{color:var(--y13-ink)!important;font-weight:800}
+.y11 .y11-simg{height:auto!important}
+#y11Countdown{display:none!important}
+@media(max-width:640px){.y11 .y11-stext{padding:10px 48px 34px!important}}
